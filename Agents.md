@@ -77,3 +77,12 @@ Jogo de bichinho virtual em português para criança de 4 anos, acessível mesmo
 
 - A Clareira Lunar usa o fundo quadrado e os atlas fornecidos no pacote V1. Preservar os oito quadros, os pivôs e os atlas de ida e volta.
 - Manter o gato preto e o lobisomem sobre a terra e o morcego na região superior do cenário. O ID do cenário é `clareira_lunar`.
+
+
+## Proposta Álbum V85 (branch de prévia, não publicada)
+- Preservar todos os 15 IDs anteriores do Álbum e save.decorations, sem migração destrutiva.
+- Novos itens: mini_dragon, axolotl, ghostling e mushroom; sprites originais em web/album-extra-v85.js.
+- Castelo (drum), casinha (instrument) e baú (gift) com nova arte; demais itens antigos preservados.
+- Interface em web/album-v85.css; cabeçalhos Mascotes e Objetos e magia, nomes visíveis e movimento reduzido.
+- Validar em 320/390/430 px, save antigo, colocação/remoção, toque e arrasto. Ver ALBUM_V85_REVISAO.md.
+- Mesclar em main somente após aprovação visual e verificação de regressões; não alterar PET, cenas ou mecânicas existentes.
