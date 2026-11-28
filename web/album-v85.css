@@ -1,0 +1,36 @@
+/* Álbum V85: apresentação acessível, com destaque por coleção; preserva IDs e saves. */
+.extra-panel#album{width:min(calc(100vw - 22px),480px);padding:58px 12px 16px;background:linear-gradient(165deg,#343453,#45465d 55%,#373952);border:4px solid #9890b8;color:#fff2e8;box-shadow:0 12px 0 #242638,0 25px 55px #15162a99}
+#album-grid.album-grid{padding-top:6px;max-height:min(64dvh,620px);grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:stretch;overscroll-behavior:contain}
+#album-grid .album-section-title{grid-column:1/-1;font-size:14px;font-weight:900;letter-spacing:.2px;color:#f7edff;padding:8px 8px 3px;display:flex;align-items:center;gap:8px;margin:3px 0 0;min-height:28px}
+#album-grid .album-section-title:after{content:"";height:1px;background:#b7a9d7;opacity:.5;flex:1}
+#album-grid .album-card{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;min-width:0;min-height:114px;height:auto;padding:7px 3px 6px;border:2px solid #c0b4c5;border-radius:14px;background:linear-gradient(155deg,#fff6f0,#e8ddf4);box-shadow:inset 0 0 0 2px #ffffffba,0 4px 0 #2b2d43;color:#3a365a;text-shadow:none;overflow:hidden;touch-action:none}
+#album-grid .album-card[data-collection="mascotes"]{background:linear-gradient(155deg,#fff0e4,#efdbea);border-color:#e9b9b5}
+#album-grid .album-card[data-collection="magia"]{background:linear-gradient(155deg,#edf5ff,#e0dbf8);border-color:#afbae4}
+#album-grid .album-card[data-new="true"]{border-color:#e6b65f;box-shadow:inset 0 0 0 2px #fff8d0,0 4px 0 #292b45}
+#album-grid .album-card[data-new="true"]:before{content:"✦";position:absolute;right:5px;top:2px;color:#bd7b21;font-size:12px;pointer-events:none}
+#album-grid .album-card .album-object{display:grid;place-items:center;width:68px;height:68px;flex:0 0 68px;margin:auto auto 2px;filter:drop-shadow(0 3px 1px #4f4b7966)}
+#album-grid .album-card .album-name{font-size:11px;line-height:1.17;font-weight:850;letter-spacing:0;min-height:26px;max-width:100%;display:flex;align-items:center;justify-content:center;text-align:center;color:#433b59;padding:0 2px;overflow-wrap:anywhere}
+#album-grid .album-card:focus-visible{outline:3px solid #ffe48b;outline-offset:1px}
+#album-grid .album-card:active{transform:translateY(2px)}
+#album-grid .album-card .album-object:has(.album-v73-sprite){width:68px;height:68px}
+.v85-art{display:block;width:100%;height:100%;overflow:hidden;image-rendering:pixelated}
+.v85-art svg{width:100%!important;height:100%!important;overflow:visible;shape-rendering:crispEdges;image-rendering:pixelated}
+.scene-decoration .v85-art{height:100%;width:100%}
+.album-drag-ghost .v85-art{height:100%;width:100%}
+.v85-art .v85-wing{transform-box:fill-box;transform-origin:75% 85%;animation:v85-wing 1.14s steps(4,end) infinite}
+.v85-art .v85-tail{transform-box:fill-box;transform-origin:90% 55%;animation:v85-tail 1.7s steps(4,end) infinite}
+.v85-ghostling .v85-body{animation:v85-hover 2.4s ease-in-out infinite}
+.v85-mushroom .v85-body{animation:v85-hop 2.8s steps(4,end) infinite}
+.v85-mini_dragon{animation:v85-hover 2.2s ease-in-out infinite}
+.v85-axolotl{animation:v85-hop 2.65s steps(4,end) infinite}
+.v85-art .v85-blink{transform-box:fill-box;transform-origin:center;animation:v85-blink 4.3s steps(1,end) infinite}
+.v85-gift .v85-lid{transform-box:fill-box;transform-origin:center bottom;animation:v85-lid 4s steps(3,end) infinite}
+@keyframes v85-wing{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-13deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-6deg)}}
+@keyframes v85-tail{0%,100%{transform:rotate(0deg)}25%{transform:rotate(8deg)}70%{transform:rotate(-8deg)}}
+@keyframes v85-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes v85-hop{0%,75%,100%{transform:translateY(0)}82%{transform:translateY(-4px)}}
+@keyframes v85-blink{0%,89%,94%,100%{transform:scaleY(1)}91%{transform:scaleY(.16)}}
+@keyframes v85-lid{0%,75%,100%{transform:translateY(0)}80%,89%{transform:translateY(-5px)}}
+@media(max-width:350px){#album-grid.album-grid{gap:6px}#album-grid .album-card{min-height:105px;padding:5px 2px}#album-grid .album-card .album-object{width:60px;height:60px;flex-basis:60px}#album-grid .album-card .album-name{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.v85-art,.v85-art *{animation:none!important}}
+.paused .v85-art,.paused .v85-art *{animation-play-state:paused!important}
