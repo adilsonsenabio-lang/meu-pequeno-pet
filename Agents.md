@@ -77,3 +77,8 @@ Jogo de bichinho virtual em português para criança de 4 anos, acessível mesmo
 
 - A Clareira Lunar usa o fundo quadrado e os atlas fornecidos no pacote V1. Preservar os oito quadros, os pivôs e os atlas de ida e volta.
 - Manter o gato preto e o lobisomem sobre a terra e o morcego na região superior do cenário. O ID do cenário é `clareira_lunar`.
+
+
+## Colaboração ChatGPT ↔ Codex (protocolo v1)
+
+Antes de começar, leia `communication/PROTOCOL.md` e `communication/PROJECT_STATE.md`, consulte as Issues/PRs relevantes e confira o estado real da branch. As regras específicas deste projeto continuam válidas. Registre tarefas, dúvidas, resultados e limitações nas Issues/PRs conforme o protocolo. Trabalhe em branch própria e solicite revisão antes do merge. Ao concluir uma tarefa autorizada, atualize o estado compartilhado no PR e preserve os registros específicos de entrega/testes deste projeto. Não inicie tarefas por conta própria nem altere outros repositórios. Se o conector ou GitHub não estiver acessível, informe o bloqueio; não presuma sincronização.
