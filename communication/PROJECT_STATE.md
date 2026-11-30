@@ -1,0 +1,10 @@
+# Estado compartilhado — meu-pequeno-pet
+
+- Inicialização do protocolo v1: 2026-11-29.
+- Estado inicial: README e Agents.md existentes descrevem projeto PWA/HTML com publicação via Pages e regras de arte e saves. Versão exata em execução deve ser conferida no código e histórico antes de trabalhar.
+- Última tarefa: configuração documental da colaboração ChatGPT/Codex; nenhuma alteração funcional solicitada nesta etapa.
+- Implementação e testes do jogo: não executados nesta configuração.
+- Próxima ação: consultar Issues e histórico, selecionar tarefa autorizada e registrar entrega no PR.
+
+## Atualização pelos agentes
+Registre data, Issue/PR, branch/SHA, estado, testes reais, decisões e pendências. Não confunda proposta com trabalho concluído.
