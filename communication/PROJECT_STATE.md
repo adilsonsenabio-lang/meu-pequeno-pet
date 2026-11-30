@@ -8,3 +8,6 @@
 
 ## Atualização pelos agentes
 Registre data, Issue/PR, branch/SHA, estado, testes reais, decisões e pendências. Não confunda proposta com trabalho concluído.
+
+## Colaboração v2
+Protocolo ampliado para ChatGPT, Work e Codex. Nenhuma tarefa de jogo foi executada por esta configuração. Autorizações já existentes permanecem válidas; novas tarefas Work exigem Issue própria autorizada. Sem gatilho automático configurado.
