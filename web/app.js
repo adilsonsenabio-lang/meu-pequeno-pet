@@ -1,4 +1,5 @@
 import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
+import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
 import {CUSTOM_PARTS,PART_PALETTE,MIN_PART_SCALE,MAX_PART_SCALE,MIN_MOUTH_OFFSET,MAX_MOUTH_OFFSET,mouthOffset,handPosition,partPosition,PART_POSITION_LIMITS,CARE,canPlay,MIN_ENERGY_TO_PLAY,OPTIONS,DEFAULT_APPEARANCE,ROOM_OPTIONS,MOMENTS,TOYS,AREAS,ACTIVITIES,EVENTS,nextDiscovery,noteMoment,toyAvailable,activityAvailable,createSave,hatch,advance,applyCare,beginSleep,restSleep,endSleep,noteInteraction,renamePet,lowestNeed,maybeEvolve,needStatus} from './core.js?v=74';
@@ -910,20 +911,35 @@ function activityPages(){
 }
 function diversaoPages(){return [TOYS.filter(key=>toyAvailable(key,save?.phase)),...activityPages()];}
 function renderActivityPanel(){
-  const pages=diversaoPages();activityPage=Math.min(activityPage,pages.length-1);
-  const current=pages[activityPage],isToys=activityPage===0,isEvent=!isToys&&current.every(key=>EVENTS.includes(key));
-  $('#activity-panel').dataset.kind=isToys?'toys':isEvent?'events':'activities';
-  const title=isToys?'Brinquedos':isEvent?'Surpresas':'Atividades';
-  $('#activity-panel').innerHTML=`<button id="activity-close" class="extra-close" type="button" aria-label="Voltar">×</button><div class="v66-fun-heading">★ Diversão · ${title}</div><div class="activity-options">${current.map(key=>`<button type="button" data-${isToys?'toy':isEvent?'event':'activity'}="${key}" data-decoration-kind="${key}" aria-label="${isToys?'Brincar com ':''}${key}">${isToys?TOY_ART[key]:isEvent?EVENT_ART[key]:ACTIVITY_ART[key]}</button>`).join('')}</div><div class="activity-nav"><button id="activity-prev" type="button" aria-label="Página anterior" ${activityPage===0?'disabled':''}>←</button><span class="activity-dots" aria-hidden="true">${pages.map((_,index)=>`<i class="${index===activityPage?'selected':''}"></i>`).join('')}</span><button id="activity-next" type="button" aria-label="Próxima página" ${activityPage===pages.length-1?'disabled':''}>→</button></div>`;
+ // A navegação legada permanece no código para retrocompatibilidade;
+ // a V89 mostra apenas as três experiências novas aprováveis.
+ const panel=$('#activity-panel');panel.dataset.kind='v89';
+ panel.innerHTML=renderV89Menu();
 }
 function openDiversao(){
  if(status==='ambient')cancelAmbient();
  if(status!=='ready'||!save||save.phase==='egg')return;
- if(!canPlay(save)){explainLowEnergy();updatePlayAvailability();return;}
+ // Energia baixa não bloqueia a ENTRADA no menu: só o início do minijogo.
  activityPage=0;renderActivityPanel();$('#extras-shade').hidden=false;$('#activity-panel').hidden=false;setStatus('activities');
 }
 function closeActivityPanel(){
   $('#activity-panel').hidden=true;$('#extras-shade').hidden=true;setStatus('ready');
+}
+function launchDiversaoV89(key){
+ if(!V89_KEYS.includes(key)||status!=='ready'||!save||save.phase==='egg')return;
+ if(!canPlay(save)){explainLowEnergy();updatePlayAvailability();return;}
+ save=noteInteraction(save);write();
+ const token=++flow;authorizedPlayToken=token;
+ setStatus('minigame');setMotion(playArt,'curious');clearEffect();
+ const targets=$('#mini-targets');targets.hidden=false;
+ const moment={bolhas:'bubbles',jardim:'flowers',festa:'party'}[key];
+ mountV89({
+   key,host:targets,
+   isActive:()=>flow===token&&status==='minigame',
+   react:motion=>{if(flow===token){setMotion(playArt,motion);sound([510,690]);}},
+   finish:()=>{if(flow===token)void finishActivity(token,moment);},
+   exit:()=>{if(flow===token)cancelFlow();}
+ });
 }
 async function launchActivity(key){
   if(!activityAvailable(key,save.phase)||status!=='ready')return;
@@ -1470,6 +1486,7 @@ function scheduleAmbient(){
   },7000+Math.random()*7000);
 }
 function cancelFlow(){
+  stopV89();
   stopGaze();
   if($('#pet-wrap'))delete $('#pet-wrap').dataset.bathing;
   selectedDecoration=null;decorationDrag=null;renderDecorations();
@@ -1544,6 +1561,11 @@ function bind(){
     if(event.target.closest('#activity-close')){closeActivityPanel();return;}
     if(event.target.closest('#activity-prev')){activityPage=Math.max(0,activityPage-1);renderActivityPanel();return;}
     if(event.target.closest('#activity-next')){activityPage=Math.min(diversaoPages().length-1,activityPage+1);renderActivityPanel();return;}
+    const v89=event.target.closest('[data-v89]');
+    if(v89&&status==='activities'){
+      const key=v89.dataset.v89;
+      closeActivityPanel();launchDiversaoV89(key);return;
+    }
     const option=event.target.closest('[data-toy],[data-activity],[data-event]');if(!option||status!=='activities')return;
     if(option.dataset.toy){const toy=option.dataset.toy;if(!toyAvailable(toy,save.phase))return;chosenToy=toy;save={...save,playToy:toy};write();closeActivityPanel();doCare('play');return;}
     const key=option.dataset.activity||option.dataset.event;closeActivityPanel();launchActivity(key).catch(error=>{console.error('Atividade interrompida:',error);cancelFlow();});
