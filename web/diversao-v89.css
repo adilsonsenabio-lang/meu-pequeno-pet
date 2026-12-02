@@ -48,3 +48,7 @@
  bottom:24%;
  left:50%!important;
 }
+
+@media(max-width:350px){
+ #world:has(#mini-targets.v89-active) #pet-wrap.pet-wrap{bottom:29%}
+}
