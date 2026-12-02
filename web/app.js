@@ -1,4 +1,4 @@
-import {ALBUM_LABELS,albumSprite} from './album-v73.js?v=73';
+import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
 import {CUSTOM_PARTS,PART_PALETTE,MIN_PART_SCALE,MAX_PART_SCALE,MIN_MOUTH_OFFSET,MAX_MOUTH_OFFSET,mouthOffset,handPosition,partPosition,PART_POSITION_LIMITS,CARE,canPlay,MIN_ENERGY_TO_PLAY,OPTIONS,DEFAULT_APPEARANCE,ROOM_OPTIONS,MOMENTS,TOYS,AREAS,ACTIVITIES,EVENTS,nextDiscovery,noteMoment,toyAvailable,activityAvailable,createSave,hatch,advance,applyCare,beginSleep,restSleep,endSleep,noteInteraction,renamePet,lowestNeed,maybeEvolve,needStatus} from './core.js?v=74';
@@ -78,7 +78,7 @@ const growthCharm=phase=>{
   }[phase]||'';
   return `<span class="growth-charm growth-${phase}" aria-label="Símbolo de crescimento: ${phaseLabel[phase]}"><svg viewBox="0 0 64 60" aria-hidden="true">${art}</svg></span>`;
 };
-const ALBUM_OBJECTS=['butterfly','ball','bubbles','kite','drum','car','rattle','book','plush','instrument','flowers','stars','rainbow','snow','gift'];
+const ALBUM_OBJECTS=['butterfly','ball','bubbles','kite','drum','car','rattle','book','plush','instrument','flowers','stars','rainbow','snow','gift','mini_dragon','axolotl','ghostling','mushroom'];
 const colorHex=Object.fromEntries(Object.entries(COLORS).map(([key,colors])=>[key,colors[0]]));
 const TEST_MODE=new URLSearchParams(location.search).get('teste')==='1';
 let creatingNew=new URLSearchParams(location.search).get('criar')==='1';
@@ -860,14 +860,14 @@ function showScreen(){
   syncNeedAlerts();
 }
 function drawAlbum(){
-  const labels={butterfly:'Borboleta',...ALBUM_LABELS};
+  const labels=ALBUM_V87_LABELS;
   const found=save.moments||[],alwaysAvailable=new Set(['butterfly','ball','bubbles']);
   $('#album-grid').innerHTML=ALBUM_OBJECTS.map(moment=>{
     const available=true;
-    return `<button type="button" class="album-card ${available?'found':'locked'}" data-album-moment="${moment}" aria-label="${labels[moment]}" ${available?'':'disabled'}><span class="album-object" data-decoration-kind="${moment}">${decorationArt(moment)}</span></button>`;
+    return `<button type="button" class="album-card ${available?'found':'locked'}" data-album-moment="${moment}" aria-label="${labels[moment]}" ${available?'':'disabled'}><span class="album-object" data-decoration-kind="${moment}">${decorationArt(moment)}</span><span class="album-name">${labels[moment]}</span></button>`;
   }).join('');
 }
-function decorationArt(kind){if(['birth','young','adult'].includes(kind)){const {sel,col}=selectionOf(save.appearance);return svg(pixelPet(sel,col,{stage:stageOf(kind==='birth'?'baby':kind),mood:'happy',outfit:save.appearance.outfit,shoes:save.appearance.shoes,partSizes:save.appearance.partSizes,partColors:save.appearance.partColors,mouthOffset:save.appearance.mouthOffset,hands:save.appearance.hands,handPosition:save.appearance.handPosition,partPositions:save.appearance.partPositions}));}return albumSprite(kind)||TOY_ART[kind]||ACTIVITY_ART[kind]||EVENT_ART[kind]||({butterfly:OBJECT_ART.butterfly,bedroom:OBJECT_ART.lamp,kitchen:OBJECT_ART.food,decor:roomOptionArt('bed',save.room?.bed||'cloud')})[kind]||item(({food:'food',water:'water',bath:'bath',play:'play'})[kind]||'play');}
+function decorationArt(kind){if(['birth','young','adult'].includes(kind)){const {sel,col}=selectionOf(save.appearance);return svg(pixelPet(sel,col,{stage:stageOf(kind==='birth'?'baby':kind),mood:'happy',outfit:save.appearance.outfit,shoes:save.appearance.shoes,partSizes:save.appearance.partSizes,partColors:save.appearance.partColors,mouthOffset:save.appearance.mouthOffset,hands:save.appearance.hands,handPosition:save.appearance.handPosition,partPositions:save.appearance.partPositions}));}return albumV87Sprite(kind)||TOY_ART[kind]||ACTIVITY_ART[kind]||EVENT_ART[kind]||({butterfly:OBJECT_ART.butterfly,bedroom:OBJECT_ART.lamp,kitchen:OBJECT_ART.food,decor:roomOptionArt('bed',save.room?.bed||'cloud')})[kind]||item(({food:'food',water:'water',bath:'bath',play:'play'})[kind]||'play');}
 function renderDecorations(){const layer=$('#decorations');if(!layer)return;layer.innerHTML=(save?.decorations||[]).map((d,index)=>d.area===area?`<button type="button" class="scene-decoration ${selectedDecoration===index?'selected':''}" data-decoration-index="${index}" data-decoration-kind="${d.kind}" aria-label="Selecionar lembrança" aria-pressed="${selectedDecoration===index}" style="left:${d.x}%;top:${d.y}%"><span class="decoration-art">${decorationArt(d.kind)}</span></button>`:'').join('');const hidden=selectedDecoration===null||!save?.decorations?.[selectedDecoration]||save.decorations[selectedDecoration].area!==area;for(const id of ['decoration-remove','decoration-use']){const button=$('#'+id);if(button)button.hidden=hidden;}const cancel=$('#decoration-cancel');if(cancel)cancel.hidden=hidden&&!chosenDecoration;}
 function updateDecoration(index,x,y,remove=false){
  if(!save?.decorations?.[index]||save.decorations[index].area!==area)return false;

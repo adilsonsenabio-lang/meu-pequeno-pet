@@ -1,0 +1,23 @@
+/* Meu Pequeno Pet — botões de 16 ações, V88.1, PNG RGBA, 48px e seis quadros de clique. */
+button.ui-v88-ready>.ui-v88-icon{display:block;flex:0 0 auto;width:34px;height:34px;max-width:100%;background:var(--v88-idle) no-repeat 0 0;background-size:100% 100%;image-rendering:pixelated;pointer-events:none}
+button.ui-v88-ready>svg,button.ui-v88-ready>.action-group-art{display:none!important}
+button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{
+ background-image:var(--v88-click);
+ background-size:600% 100%;
+ animation:ui-v88-click 595ms step-end 1 both;
+}
+@keyframes ui-v88-click{
+ 0%,16.65%{background-position:0% 0}
+ 16.67%,33.32%{background-position:20% 0}
+ 33.34%,49.99%{background-position:40% 0}
+ 50%,66.65%{background-position:60% 0}
+ 66.67%,83.32%{background-position:80% 0}
+ 83.34%,100%{background-position:100% 0}
+}
+#care-grid button.ui-v88-ready>.ui-v88-icon,#action-groups button.ui-v88-ready>.ui-v88-icon{width:36px;height:36px}
+#parents-open.ui-v88-ready>.ui-v88-icon{width:28px;height:28px}
+@media(max-width:350px){#care-grid button.ui-v88-ready>.ui-v88-icon{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){
+ button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{animation:none!important;background-image:var(--v88-idle)!important;background-size:100% 100%!important;background-position:0 0!important}
+}
+.paused button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{animation-play-state:paused!important}
