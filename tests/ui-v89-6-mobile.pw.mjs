@@ -28,7 +28,7 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
     return {id:b.dataset.needIndicator,icon:true,img:st.backgroundImage,size:st.backgroundSize,positionY:st.backgroundPositionY};
    });
   });
-  pass('Oito necessidades com iconografia V89.6',items.length===8&&items.every(x=>x.icon&&x.img.includes('needs_idle_8rows.png')&&x.size==='100% 800%'));
+  pass('Oito necessidades com arte e animação V88 restauradas',items.length===8&&items.every(x=>x.icon&&x.img.includes('ui-v88/idle_48/')&&x.size==='100% 100%'));
   await page.screenshot({path:dir+'/'+w+'-necessidades.png',fullPage:true,animations:'disabled'});
   await touch(page,'#action-groups button[data-action-group="fun"]');
   pass('Menu Diversão intacto',await page.locator('#activity-panel [data-v89]').count()===3);
@@ -75,7 +75,7 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   result.feedback=fx;
   pass('Balão de ação não interfere no botão Acenar',fx.effect.left>fx.wave.right+3);
   pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left&&fx.effect.right<=fx.world.right+2);
-  pass('Ação Amor usa sprite nova',fx.type==='love'&&fx.background.includes('needs_idle_8rows.png'));
+  pass('Balão de ação usa sprite V88 aprovada',fx.type==='love'&&fx.background.includes('ui-v88/idle_48/carinho.png'));
   await page.screenshot({path:dir+'/'+w+'-balao-direita.png',fullPage:true,animations:'disabled'});
   await page.locator('#world-effect.show').waitFor({state:'hidden',timeout:3500});
   pass('Balão some automaticamente após o cuidado',true);
