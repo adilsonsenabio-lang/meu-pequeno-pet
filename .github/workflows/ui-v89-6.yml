@@ -1,0 +1,62 @@
+name: QA V89.6 — HUD e novos balões mobile
+on:
+  push:
+    branches:
+      - feat/diversao-baloes-necessidades-v89-6
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificação de sprites, JavaScript e cache PWA
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 scripts/update_sw.py
+          python3 scripts/verify_pages.py
+          node --check web/app.js
+          node --check web/diversao-v89.js
+          node --test tests/ui-v89-6.test.mjs
+          npm run test:pwa
+      - name: Preparar Chromium mobile
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Servir PWA localmente
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/mpp-v896.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: Testar toque 320, 390, 430 e fotografar as telas
+        run: node tests/ui-v89-6-mobile.pw.mjs
+      - name: Guardar capturas e métricas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-v89-6-mobile-capturas
+          path: artifacts/v89-6-mobile/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Guardar SW atualizado para futura publicação
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-v89-6-offline-sw
+          path: web/sw.js
+          retention-days: 7
