@@ -1,0 +1,111 @@
+/* V89.5 — Organização do topo e respiro entre palco e necessidades.
+   O botão Mapa original passa a dividir o cabeçalho com Configurações.
+   Nenhuma interação, save ou cenário é modificado. */
+.game-header{
+  height:84px;
+  min-height:84px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:7px;
+  padding:6px 5px 6px 7px;
+}
+.game-header .brand{
+  flex:1 1 auto;
+  min-width:0;
+  gap:6px;
+  position:relative;
+  align-items:center;
+}
+.game-header .brand-star{
+  flex:0 0 auto;
+  font-size:clamp(20px,5.7vw,26px);
+}
+.game-header .brand-copy{
+  min-width:0;
+  justify-content:center;
+  gap:4px;
+}
+.game-header .brand-title{
+  font-size:clamp(15px,4.4vw,19px);
+  line-height:1.13;
+  white-space:nowrap;
+}
+.game-header #phase-line.phase-line{
+  margin:0;
+  height:26px;
+  padding:1px 6px;
+}
+.game-header .header-actions{
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:7px;
+}
+.game-header #header-map-slot{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.game-header #header-map-slot[hidden]{
+  display:none!important;
+}
+.game-header #header-map-slot #area-open,
+.game-header #parents-open{
+  display:grid;
+  place-items:center;
+  width:52px;
+  min-width:52px;
+  height:52px;
+  min-height:52px;
+  margin:0;
+  padding:2px;
+  border:3px solid #85818c;
+  border-radius:13px;
+  color:#fff1e5;
+  background:#515965;
+  box-shadow:0 3px 0 #353a45;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+.game-header #header-map-slot #area-open>.ui-v88-icon{
+  width:42px;
+  height:42px;
+  max-width:100%;
+  display:block;
+}
+.game-header #header-map-slot #area-open>svg{
+  width:34px;
+  height:34px;
+}
+.game-header #header-map-slot #area-open:focus-visible,
+.game-header #parents-open:focus-visible{
+  outline:3px solid #ffe4a1;
+  outline-offset:2px;
+}
+.game-header #header-map-slot #area-open:disabled{
+  opacity:.5;
+  cursor:default;
+}
+/* A barra antiga ficava centralizada em uma linha própria e criava vazio. */
+#play-screen > .area-bar:empty{
+  display:none!important;
+}
+/* Espaço visual real entre a moldura do cenário e os cuidados, inclusive
+   com a sombra inferior de 8px do palco. */
+#play-screen #needs-dashboard.needs-dashboard{
+  margin-top:18px!important;
+  margin-bottom:10px;
+}
+@media(max-width:350px){
+  .game-header{height:76px;min-height:76px;padding:5px 3px 5px 4px;gap:4px}
+  .game-header .brand{gap:4px}
+  .game-header .header-actions{gap:4px}
+  .game-header #header-map-slot #area-open,
+  .game-header #parents-open{
+    width:46px;min-width:46px;height:46px;min-height:46px;padding:1px
+  }
+  .game-header #header-map-slot #area-open>.ui-v88-icon{width:39px;height:39px}
+  #play-screen #needs-dashboard.needs-dashboard{margin-top:16px!important}
+}
