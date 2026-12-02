@@ -37,7 +37,7 @@ export function mountV89({key,host,isActive,react,finish,exit}){
  const later=(fn,ms)=>{const t=setTimeout(()=>{s.timers.delete(t);if(alive())fn();},ms);s.timers.add(t);};
  const title=GAMES.find(x=>x.id===key).name;
  host.innerHTML='<div class="v89-overlay">'+
-  '<div class="v89-toolbar"><span>'+title+'</span><button data-v89-exit type="button" aria-label="Voltar aos cuidados">←</button></div>'+
+  '<div class="v89-toolbar"><span>'+title+'</span><button data-v89-exit type="button" aria-label="Voltar aos cuidados" title="Voltar">←</button></div>'+
   '<div class="v89-field" aria-label="'+title+'"></div>'+
   '<div class="v89-bottom"><span class="v89-hint" role="status" aria-live="polite"></span><div class="v89-actions"></div></div>'+
   '</div>';
@@ -60,7 +60,7 @@ export function mountV89({key,host,isActive,react,finish,exit}){
   field().innerHTML=POS.map(([x,y],i)=>used.has(i)?'<span class="v89-bubble-gone" style="--x:'+x+'%;--y:'+y+'%">✦</span>':
    '<button class="v89-bubble" type="button" data-v89-pop="'+i+'" style="--x:'+x+'%;--y:'+y+'%" aria-label="Estourar bolha '+(i+1)+'">'+['✦','♡','✿','◇','★'][i]+'</button>').join('');
   hint(used.size===POS.length?'Que lindo! Vamos de novo?':'Toque nas bolhas coloridas');
-  actions().innerHTML='<button type="button" data-v89-again>Mais bolhas 🫧</button><button type="button" data-v89-done>Pronto! ✓</button>';
+  actions().innerHTML='<button type="button" data-v89-again title="Mais bolhas" aria-label="Mais bolhas">↻</button><button type="button" data-v89-done title="Terminar brincadeira" aria-label="Terminar brincadeira">✓</button>';
  }
  function renderGarden(){
   const pots=s.state.pots;
@@ -69,13 +69,13 @@ export function mountV89({key,host,isActive,react,finish,exit}){
    const desc=!p?'Plantar no vaso '+(i+1):p.stage===1?'Regar o vaso '+(i+1):'Replantar o vaso '+(i+1);
    return '<button class="v89-pot '+(p&&p.stage===2?'v89-grown':'')+'" type="button" data-v89-pot="'+i+'" aria-label="'+desc+'"><span>'+icon+'</span><small>'+(p?(p.stage===1?'💧':'✨'):'＋')+'</small></button>';
   }).join('')+'</div>';
-  actions().innerHTML=EMOJI.map((e,i)=>'<button type="button" data-v89-seed="'+i+'" aria-label="Escolher '+['flor','cogumelo','árvore'][i]+'" aria-pressed="'+(s.state.seed===i)+'">'+e+'</button>').join('')+'<button type="button" data-v89-done aria-label="Terminar brincadeira">✓</button>';
+  actions().innerHTML=EMOJI.map((e,i)=>'<button type="button" data-v89-seed="'+i+'" aria-label="Escolher '+['flor','cogumelo','árvore'][i]+'" aria-pressed="'+(s.state.seed===i)+'">'+e+'</button>').join('')+'<button type="button" data-v89-done title="Terminar brincadeira" aria-label="Terminar brincadeira">✓</button>';
   hint('Escolha uma semente e toque no vaso');
  }
  function renderParty(){
   field().innerHTML='<div class="v89-friends">'+FRIENDS.map(([id,name],i)=>
    '<button class="v89-friend '+(s.state.invited.has(id)?'v89-invited':'')+'" data-v89-friend="'+id+'" type="button" aria-pressed="'+s.state.invited.has(id)+'" aria-label="Convidar '+name+'">'+sticker(id)+'<small>'+(s.state.invited.has(id)?'♥':'＋')+'</small></button>').join('')+'</div>';
-  actions().innerHTML='<button type="button" data-v89-party>🎉 Festa!</button><button type="button" data-v89-done>Pronto! ✓</button>';
+  actions().innerHTML='<button type="button" data-v89-party title="Festa" aria-label="Festa dos amiguinhos">🎉</button><button type="button" data-v89-done title="Terminar brincadeira" aria-label="Terminar brincadeira">✓</button>';
   hint('Toque nos amiguinhos para brincar');
  }
  const render=()=>{if(key==='bolhas')renderBubbles();else if(key==='jardim')renderGarden();else renderParty();};
