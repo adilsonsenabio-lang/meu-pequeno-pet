@@ -1,0 +1,198 @@
+/* Meu Pequeno Pet V89.6: arte autoral Hi-Bit, necessidades, ação e HUD Diversão.
+   Todas as imagens são PNG com alpha e a faixa do balão nunca interfere no botão Acenar. */
+
+/* Oito ícones detalhados dentro dos indicadores: 48x48 e 6 quadros por ícone.
+   Atlas possui 8 LINHAS de 48px. CSS compartilha um PNG para economizar memória. */
+#needs-dashboard .need-symbol > .ui-v88-icon{
+ background-image:url("./assets/ui-v89-6/needs_idle_8rows.png")!important;
+ background-size:100% 800%!important;
+ background-position-x:0!important;
+ background-position-y:var(--v896-row,0%)!important;
+}
+#needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol > .ui-v88-icon{
+ background-image:url("./assets/ui-v89-6/needs_clique_6x8.png")!important;
+ background-size:600% 800%!important;
+ animation:v896-need-tap 595ms step-end 1 both!important;
+}
+@keyframes v896-need-tap{
+ 0%,16.65%{background-position-x:0%}
+ 16.67%,33.32%{background-position-x:20%}
+ 33.34%,49.99%{background-position-x:40%}
+ 50%,66.65%{background-position-x:60%}
+ 66.67%,83.32%{background-position-x:80%}
+ 83.34%,100%{background-position-x:100%}
+}
+/* O balão de pedido em cima do pet também usa as oito artes novas. */
+#need-cue.need-cue .need-cue-icon{
+ background-image:url("./assets/ui-v89-6/needs_idle_8rows.png")!important;
+ background-size:100% 800%!important;
+ background-position:0 var(--v896-row,0%)!important;
+}
+/* Balão de AÇÃO: jamais deslocar para a posição horizontal do pet.
+   Se ele estiver à direita, o balão sobe e não tapa o personagem. */
+#world #world-effect.world-effect{
+ position:absolute;
+ top:auto!important;
+ left:auto!important;
+ right:2%!important;
+ bottom:var(--v896-effect-bottom,11%)!important;
+ width:76px!important;
+ height:76px!important;
+ transform:none!important;
+ filter:none;
+ z-index:10;
+ pointer-events:none;
+ opacity:0;
+}
+#world-effect .v896-effect-badge{
+ display:block;position:absolute;inset:0;
+ background:url("./assets/ui-v89-6/action_bubble_idle_96.png") no-repeat 0 0/100% 100%;
+ image-rendering:pixelated;pointer-events:none;
+}
+#world-effect .v896-effect-icon{
+ display:block;position:absolute;
+ width:48px;height:48px;
+ left:50%;top:49%;
+ transform:translate(-50%,-50%);
+ background:url("./assets/ui-v89-6/needs_idle_8rows.png") no-repeat 0 var(--v896-row,0%) / 100% 800%;
+ image-rendering:pixelated;
+}
+#world #world-effect.world-effect.show{
+ animation:v896-action-bloom 1.45s ease-out 1 both!important;
+}
+#world-effect.show .v896-effect-badge{
+ animation:v896-frame-pop .54s step-end 1 both;
+}
+@keyframes v896-frame-pop{
+ 0%,24.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:0% 0}
+ 25%,49.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:33.33% 0}
+ 50%,74.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:66.67% 0}
+ 75%,99.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:100% 0}
+ 100%{background-image:url("./assets/ui-v89-6/action_bubble_idle_96.png");background-size:100% 100%;background-position:0 0}
+}
+@keyframes v896-action-bloom{
+ 0%{opacity:0;translate:0 10px;scale:.7}
+ 22%{opacity:1;translate:0 0;scale:1.04}
+ 65%{opacity:1;translate:0 -3px;scale:1}
+ 100%{opacity:0;translate:0 -16px;scale:.86}
+}
+/* Diversão: tirar barras persistentes de título e instrução do cenário.
+   Um Voltar discreto e controles de ícones junto à borda; acessibilidade
+   permanece por aria-label, title e anúncios ao leitor de tela. */
+#mini-targets.v89-active .v89-toolbar{
+ top:2%;left:auto;right:2%;width:48px;height:48px;min-height:0;
+ padding:0;margin:0;border:0;background:transparent;box-shadow:none;
+ display:block;
+}
+#mini-targets.v89-active .v89-toolbar>span{
+ position:absolute!important;width:1px!important;height:1px!important;
+ padding:0!important;margin:-1px!important;overflow:hidden!important;
+ clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;
+}
+#mini-targets.v89-active .v89-toolbar button{
+ min-width:48px;min-height:48px;width:48px;height:48px;
+ border:2px solid #67627c;border-radius:14px;
+ background:#f4e8fae8;box-shadow:0 3px 0 #42405b;
+ color:#493d68;font-size:26px;line-height:1;
+ display:grid;place-items:center;
+}
+#mini-targets.v89-active .v89-field{
+ inset:7% 0 9%;
+}
+#mini-targets.v89-active .v89-bottom{
+ position:absolute;z-index:3;left:auto;right:2%;bottom:2%;
+ width:auto;margin:0;padding:0;display:block;background:none;border:0;
+}
+#mini-targets.v89-active .v89-hint{
+ position:absolute!important;width:1px!important;height:1px!important;
+ padding:0!important;margin:-1px!important;overflow:hidden!important;
+ clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;
+}
+#mini-targets.v89-active .v89-actions{
+ display:flex;align-items:flex-end;justify-content:flex-end;flex-wrap:nowrap;
+ gap:6px;
+}
+#mini-targets.v89-active .v89-actions button{
+ min-width:46px;width:46px;min-height:46px;height:46px;
+ padding:0;display:grid;place-items:center;
+ border:2px solid #767092;border-radius:13px;
+ background:#f8eff9ef;color:#514466;
+ font-size:24px;font-weight:900;
+ box-shadow:0 2px 0 #49445d;
+ line-height:1;pointer-events:auto;
+}
+#mini-targets.v89-active button:focus-visible{
+ outline:3px solid #fff2af;outline-offset:2px;
+}
+@media(max-width:350px){
+ #world #world-effect.world-effect{width:66px!important;height:66px!important;right:2%!important}
+ #world-effect .v896-effect-icon{width:43px;height:43px}
+ #mini-targets.v89-active .v89-actions{gap:4px}
+ #mini-targets.v89-active .v89-actions button{min-width:44px;width:44px;min-height:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ #needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol > .ui-v88-icon{
+  animation:none!important;
+  background-image:url("./assets/ui-v89-6/needs_idle_8rows.png")!important;
+  background-size:100% 800%!important;
+  background-position:0 var(--v896-row,0%)!important;
+ }
+ #world #world-effect.world-effect.show{animation:none!important;opacity:1!important;translate:none!important;scale:1!important}
+ #world-effect.show .v896-effect-badge{
+  animation:none!important;
+  background-image:url("./assets/ui-v89-6/action_bubble_idle_96.png")!important;
+  background-size:100% 100%!important;
+  background-position:0 0!important;
+ }
+}
+.paused #world-effect.show,.paused #world-effect.show *{
+ animation-play-state:paused!important;
+}
+
+#needs-dashboard [data-need-indicator="food"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="food"] .need-cue-icon,
+#world-effect[data-care-effect="food"] .v896-effect-icon{
+ --v896-row:0%;
+}
+
+#needs-dashboard [data-need-indicator="water"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="water"] .need-cue-icon,
+#world-effect[data-care-effect="water"] .v896-effect-icon{
+ --v896-row:14.28571%;
+}
+
+#needs-dashboard [data-need-indicator="bath"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="clean"] .need-cue-icon,
+#world-effect[data-care-effect="bath"] .v896-effect-icon{
+ --v896-row:28.57143%;
+}
+
+#needs-dashboard [data-need-indicator="potty"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="potty"] .need-cue-icon,
+#world-effect[data-care-effect="potty"] .v896-effect-icon{
+ --v896-row:42.85714%;
+}
+
+#needs-dashboard [data-need-indicator="sleep"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="energy"] .need-cue-icon,
+#world-effect[data-care-effect="sleep"] .v896-effect-icon{
+ --v896-row:57.14286%;
+}
+
+#needs-dashboard [data-need-indicator="love"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="affection"] .need-cue-icon,
+#world-effect[data-care-effect="love"] .v896-effect-icon{
+ --v896-row:71.42857%;
+}
+
+#needs-dashboard [data-need-indicator="play"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="fun"] .need-cue-icon,
+#world-effect[data-care-effect="play"] .v896-effect-icon{
+ --v896-row:85.71429%;
+}
+
+#needs-dashboard [data-need-indicator="injection"] .need-symbol>.ui-v88-icon,
+#need-cue[data-cue-need="health"] .need-cue-icon,
+#world-effect[data-care-effect="injection"] .v896-effect-icon{
+ --v896-row:100%;
+}

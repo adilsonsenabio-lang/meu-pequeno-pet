@@ -1,5 +1,5 @@
 import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
-import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89';
+import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89.6';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
 import {CUSTOM_PARTS,PART_PALETTE,MIN_PART_SCALE,MAX_PART_SCALE,MIN_MOUTH_OFFSET,MAX_MOUTH_OFFSET,mouthOffset,handPosition,partPosition,PART_POSITION_LIMITS,CARE,canPlay,MIN_ENERGY_TO_PLAY,OPTIONS,DEFAULT_APPEARANCE,ROOM_OPTIONS,MOMENTS,TOYS,AREAS,ACTIVITIES,EVENTS,nextDiscovery,noteMoment,toyAvailable,activityAvailable,createSave,hatch,advance,applyCare,beginSleep,restSleep,endSleep,noteInteraction,renamePet,lowestNeed,maybeEvolve,needStatus} from './core.js?v=74';
@@ -716,7 +716,11 @@ function drawNeeds(){
   syncNeedAlerts();
 }
 function say(message){$('#care-message').textContent=message;}
-function clearEffect(){const el=$('#world-effect');el.classList.remove('show');el.innerHTML='';}
+let effectHideTimer=null;
+function clearEffect(){
+  clearTimeout(effectHideTimer);effectHideTimer=null;
+  const el=$('#world-effect');el.classList.remove('show');el.innerHTML='';
+}
 function renderGrowth(){
   if(!save)return;
   const room=save.room||{bed:'cloud',rug:'sun',toy:save.playToy||'ball'};
@@ -1036,8 +1040,20 @@ function finishCreation(){
   else commit();
 }
 function effect(type){
-  const el=$('#world-effect');el.style.left=`${currentX}%`;el.innerHTML=item(type==='bath'?'water':type==='potty'?'play':type);
+  // Balões de ação V89.6: sempre à direita, sem cobrir o botão Acenar à esquerda.
+  // Quando o pet está na metade direita, subir o balão para não esconder o corpo.
+  const el=$('#world-effect');
+  el.style.removeProperty('left');
+  el.style.setProperty('--v896-effect-bottom',currentX>58?'39%':'11%');
+  el.dataset.careEffect=type;
+  el.innerHTML='<span class="v896-effect-badge" aria-hidden="true"><span class="v896-effect-icon"></span></span>';
   el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
+  // Mesmo com 'reduzir movimento' no Android, o balão some depois da ação.
+  clearTimeout(effectHideTimer);
+  effectHideTimer=setTimeout(()=>{
+    el.classList.remove('show');el.innerHTML='';
+    effectHideTimer=null;
+  },1600);
 }
 function sceneObject(type,x){
   const el=$('#scene-object');el.style.left=`${type==='food'?75:x<50?12:88}%`;el.innerHTML=item(type);el.dataset.eaten='0';el.dataset.kind=type;el.classList.add('visible');
