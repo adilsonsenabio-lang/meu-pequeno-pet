@@ -33,11 +33,12 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
     const r=e.getBoundingClientRect(),w=document.querySelector('#world').getBoundingClientRect();
     const i=e.querySelector('.need-cue-icon');
     return {parent:e.parentElement.id,visible:!e.hidden&&getComputedStyle(e).visibility!=='hidden',
-      x:r.x,right:r.right,worldRight:w.right,img:i?getComputedStyle(i).backgroundImage:'',pos:getComputedStyle(i).backgroundPositionY};
+      x:r.x,top:r.top,right:r.right,bottom:r.bottom,worldLeft:w.left,worldTop:w.top,worldRight:w.right,worldBottom:w.bottom,img:i?getComputedStyle(i).backgroundImage:'',pos:getComputedStyle(i).backgroundPositionY};
   });
   result.requestCue=cue;
-  pass('Balão de pedido está ancorado no canto direito do cenário',cue.parent==='world'&&cue.visible&&cue.right<=cue.worldRight+1&&cue.right>=cue.worldRight-25);
+  pass('Balão de pedido está ancorado no canto direito do cenário',cue.parent==='world'&&cue.visible&&cue.x>=cue.worldLeft+6&&cue.right<=cue.worldRight-6&&cue.top>=cue.worldTop+6&&cue.bottom<=cue.worldBottom-6);
   pass('Balão de pedido também usa NOVO ícone',cue.img.includes('needs_idle_8rows.png'));
+  pass('Pedido não fica cortado na borda superior nem lateral',cue.top>=cue.worldTop+6&&cue.right<=cue.worldRight-6);
   await page.screenshot({path:dir+'/'+w+'-necessidades.png',fullPage:true,animations:'disabled'});
   await touch(page,'#action-groups button[data-action-group="fun"]');
   pass('Menu Diversão intacto',await page.locator('#activity-panel [data-v89]').count()===3);
@@ -83,7 +84,7 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   });
   result.feedback=fx;
   pass('Balão de ação não interfere no botão Acenar',fx.effect.left>fx.wave.right+3);
-  pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left&&fx.effect.right<=fx.world.right+2);
+  pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left+6&&fx.effect.right<=fx.world.right-6&&fx.effect.top>=fx.world.top+6&&fx.effect.bottom<=fx.world.bottom-6);
   pass('Balão de ação mostra o NOVO ícone exclusivo do balão',fx.type==='love'&&fx.background.includes('needs_idle_8rows.png'));
   await page.screenshot({path:dir+'/'+w+'-balao-direita.png',fullPage:true,animations:'disabled'});
   await page.locator('#world-effect.show').waitFor({state:'hidden',timeout:3500});
