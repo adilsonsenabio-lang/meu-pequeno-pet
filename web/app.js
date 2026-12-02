@@ -621,14 +621,18 @@ function explainLowEnergy(){
 }
 // Recalcular quando a barra de energia cai sem mudar a tela/status.
 function updatePlayAvailability(){
- const active=['ready','ambient'].includes(status),playable=canPlay(save),locked=!active||!playable;
+ const active=['ready','ambient'].includes(status);
+ const playable=canPlay(save);
+ // Não bloquear a entrada de Diversão somente por energia baixa:
+ // openDiversao/doCare já informam o motivo e preservam a regra de 30%.
+ const locked=!active||!save||save.phase==='egg'||Boolean(save.sleeping);
  for(const button of document.querySelectorAll('[data-action-group="fun"],#activity-open')){
   button.disabled=locked;
   button.setAttribute('aria-disabled',String(locked));
-  button.title=playable?'Brincar e se divertir':`Precisa de ${MIN_ENERGY_TO_PLAY}% de energia para brincar. Durma primeiro!`;
+  button.title=locked?'Aguarde o pet ficar acordado':playable?'Brincar e se divertir':`Toque para saber: o pet precisa de ${MIN_ENERGY_TO_PLAY}% de energia para brincar.`;
  }
  const funNeed=document.querySelector('[data-need-indicator="play"]');
- if(funNeed){funNeed.classList.toggle('is-unavailable',locked);funNeed.setAttribute('aria-disabled',String(locked));
+ if(funNeed){funNeed.classList.toggle('is-unavailable',locked||!playable);funNeed.setAttribute('aria-disabled',String(locked||!playable));
   funNeed.title=playable?'Diversão':`Energia baixa! Durma até ${MIN_ENERGY_TO_PLAY}% para brincar.`;}
  const legacyPlay=document.querySelector('#care-grid [data-care="play"]');
  if(legacyPlay)legacyPlay.disabled=locked;
