@@ -716,7 +716,11 @@ function drawNeeds(){
   syncNeedAlerts();
 }
 function say(message){$('#care-message').textContent=message;}
-function clearEffect(){const el=$('#world-effect');el.classList.remove('show');el.innerHTML='';}
+let effectHideTimer=null;
+function clearEffect(){
+  clearTimeout(effectHideTimer);effectHideTimer=null;
+  const el=$('#world-effect');el.classList.remove('show');el.innerHTML='';
+}
 function renderGrowth(){
   if(!save)return;
   const room=save.room||{bed:'cloud',rug:'sun',toy:save.playToy||'ball'};
@@ -1044,6 +1048,12 @@ function effect(type){
   el.dataset.careEffect=type;
   el.innerHTML='<span class="v896-effect-badge" aria-hidden="true"><span class="v896-effect-icon"></span></span>';
   el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
+  // Mesmo com 'reduzir movimento' no Android, o balão some depois da ação.
+  clearTimeout(effectHideTimer);
+  effectHideTimer=setTimeout(()=>{
+    el.classList.remove('show');el.innerHTML='';
+    effectHideTimer=null;
+  },1600);
 }
 function sceneObject(type,x){
   const el=$('#scene-object');el.style.left=`${type==='food'?75:x<50?12:88}%`;el.innerHTML=item(type);el.dataset.eaten='0';el.dataset.kind=type;el.classList.add('visible');
