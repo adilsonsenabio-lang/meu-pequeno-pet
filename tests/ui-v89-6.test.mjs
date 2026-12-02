@@ -76,7 +76,7 @@ test('minijogos mantêm funcionalidade e removem faixas de avisos visíveis',asy
  assert.ok(css.includes('#mini-targets.v89-active .v89-toolbar>span'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-actions'));
  assert.ok(html.includes('ui-v89-6.css?v=89.9'));
- assert.ok(html.includes('app.js?v=89.12'));
+ assert.ok(html.includes('app.js?v=89.13'));
  assert.ok(app.includes("from './diversao-v89.js?v=89.6'"));
  assert.ok(app.includes("from './core.js?v=89.7'"));
 });
@@ -95,7 +95,7 @@ test('V89.8: balões rosa responsivos com margem interna e sem tapar Acenar',asy
  assert.ok(app.includes("el.style.removeProperty('--v896-effect-bottom')"));
  assert.ok(app.includes("if(!cue.querySelector('.need-cue-bubble'))"),'Não reiniciar a animação ao atualizar barras');
  assert.ok(html.includes('ui-v89-6.css?v=89.9'));
- assert.ok(html.includes('app.js?v=89.12'));
+ assert.ok(html.includes('app.js?v=89.13'));
 });
 
  test('V89.9: ambos os balões ficam embaixo e o aviso legado perde a placa',async()=>{
