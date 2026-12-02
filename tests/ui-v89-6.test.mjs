@@ -19,29 +19,33 @@ test('novas sprites de necessidades e balões têm PNG com transparência real',
  }
 });
 
-test('oito botões usam de novo as artes V88 existentes, com animação de seis quadros',async()=>{
+test('oito botões usam V88; novos ícones V89.6 apenas nos balões de ação e pedido',async()=>{
  const css=await read('ui-v89-6.css');
  const old=await read('ui-v88.css');
  const cue=await read('need-cue-v89-4.css');
  const needs=['comida','agua','banho','banheiro','sono','carinho','diversao','saude'];
- assert.ok(!css.includes('needs_idle_8rows.png'), 'Remover override de idle criado por engano');
- assert.ok(!css.includes('needs_clique_6x8.png'), 'Remover override de clique criado por engano');
+ assert.ok(css.includes('needs_idle_8rows.png'), 'Novo atlas usado SOMENTE nos balões');
+ assert.ok(css.includes('needs_clique_6x8.png'), 'Novo atlas de clique usado SOMENTE nos balões');
  assert.ok(!css.includes('#needs-dashboard .need-symbol'), 'O V88 deve continuar sendo responsável pelas necessidades');
- assert.ok(!css.includes('#need-cue.need-cue .need-cue-icon'), 'O balão de pedido já usa V88 e não deve receber outro ícone');
+ assert.ok(!css.includes('#needs-dashboard button.ui-v88-ready'), 'Nenhuma animação V88 pode ser substituída');
+ assert.ok(css.includes('#world > #need-cue.need-cue .need-cue-icon'), 'O balão de pedido deve ter o novo ícone');
+ assert.ok(css.includes('#world > #need-cue.need-cue{'), 'O pedido fica no canto direito do cenário');
  assert.ok(old.includes('#needs-dashboard .need-symbol>.ui-v88-icon'));
  assert.ok(old.includes('animation:ui-v88-click 595ms'));
  assert.ok(cue.includes('background-image:var(--need-cue-icon)'));
  for(const [i,key] of needs.entries()){
   const type=['food','water','bath','potty','sleep','love','play','injection'][i];
-  assert.ok(css.includes('#world-effect[data-care-effect="'+type+'"]'));
+  assert.ok(css.includes('#world-effect[data-care-effect="'+type+'"] .v896-effect-icon'));
+  assert.ok(css.includes('#world > #need-cue[data-cue-need="'+['food','water','clean','potty','energy','affection','fun','health'][i]+'"] .need-cue-icon'));
   for(const [subpath,w,h] of [['idle_48/'+key+'.png',48,48],['clique_48/'+key+'_clique_6frames.png',288,48]]){
    const png=await readFile(new URL('../web/assets/ui-v88/'+subpath,import.meta.url));
    assert.equal(png.readUInt32BE(16),w);
    assert.equal(png.readUInt32BE(20),h);
   }
  }
- assert.ok(css.includes('background-image:var(--v896-effect-click)'));
- assert.ok(css.includes('animation:ui-v88-click 595ms'));
+ assert.ok(css.includes('animation:v897-balloon-icon-click 595ms'));
+ assert.ok(css.includes('needs_clique_6x8.png'));
+ assert.ok((await read('app.js')).includes("$('#world').append($('#need-cue'));"));
  assert.ok(css.includes('prefers-reduced-motion:reduce'));
 });
 
