@@ -1,0 +1,57 @@
+name: Hotfix V89.8 — baloes Android
+on:
+  push:
+    branches:
+      - fix/baloes-android-v89-8
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Sintaxe e regressões dos balões, sprites e sono
+        run: |
+          node --check web/app.js
+          node --check web/core.js
+          node --test tests/ui-v89-6.test.mjs tests/sono-20-v89-7.test.mjs
+      - name: Validar cache PWA e integridade das cenas
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 scripts/update_sw.py
+          python3 scripts/verify_pages.py
+          npm run test:pwa
+      - name: Preparar Android simulado (Chromium + toque)
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Servir PWA localmente
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/mpp-v898.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: Testar cliques, bordas e HUD em 320 / 390 / 430
+        run: node tests/ui-v89-6-mobile.pw.mjs
+      - name: Guardar capturas de evidência
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: baloes-v89-8-mobile
+          path: artifacts/v89-6-mobile/
+          if-no-files-found: warn
+          retention-days: 7

@@ -746,7 +746,8 @@ function renderGrowth(){
     cue.dataset.cueNeed=need;
     cue.setAttribute('aria-label','Atender pedido de '+NEED_CUE_LABEL[need]);
     cue.style.setProperty('--need-cue-icon',`url("./assets/ui-v88/idle_48/${NEED_CUE_ART[need]}.png")`);
-    cue.innerHTML='<span class="need-cue-bubble" aria-hidden="true"></span><span class="need-cue-icon" aria-hidden="true"></span>';
+    // Não recriar os quadros a cada atualização das barras: evita o pisca-pisca.
+    if(!cue.querySelector('.need-cue-bubble'))cue.innerHTML='<span class="need-cue-bubble" aria-hidden="true"></span><span class="need-cue-icon" aria-hidden="true"></span>';
     playArt.dataset.request=need;
     drawNeeds();
   }else $('#need-cue').hidden=true;
@@ -1044,7 +1045,7 @@ function effect(type){
   // Quando o pet está na metade direita, subir o balão para não esconder o corpo.
   const el=$('#world-effect');
   el.style.removeProperty('left');
-  el.style.setProperty('--v896-effect-bottom',currentX>58?'39%':'11%');
+  el.style.setProperty('--v896-effect-bottom',currentX>54?'43%':'13%');
   el.dataset.careEffect=type;
   el.innerHTML='<span class="v896-effect-badge" aria-hidden="true"><span class="v896-effect-icon"></span></span>';
   el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
