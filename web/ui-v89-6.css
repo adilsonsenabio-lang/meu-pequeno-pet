@@ -1,16 +1,16 @@
-/* Meu Pequeno Pet V89.8 — hotfix Android dos dois balões.
+/* Meu Pequeno Pet V89.9 — balões inferiores e objetos de cuidado.
    Preserva a arte PNG transparente, os botões V88 e os cuidados.
    Os balões ficam dentro da moldura, sem atravessar o pet ou Acenar. */
 
 /* Os botões do painel continuam com sprites V88; o balão de pedido e o
    balão de ação mostram os ícones V89.6, sem afetar a interface de necessidades. */
-/* Balão de ação: âncora independente do pet; sobe se o pet está à direita. */
+/* Pedido e confirmação compartilham a âncora inferior direita, nunca sobem. */
 #world #world-effect.world-effect{
  position:absolute;
  top:auto!important;
  left:auto!important;
  right:clamp(12px,4%,18px)!important;
- bottom:var(--v896-effect-bottom,13%)!important;
+ bottom:clamp(12px,4%,18px)!important;
  width:clamp(54px,18vw,66px)!important;
  height:clamp(54px,18vw,66px)!important;
  transform:none!important;
@@ -53,7 +53,8 @@
 /* Pedido em destaque na direita do palco, sem seguir o pet. */
 #world > #need-cue.need-cue{
  /* Os 12 px afastam inclusive a ponta do balão do corte da moldura. */
- top:clamp(12px,4%,18px)!important;
+ top:auto!important;
+ bottom:clamp(12px,4%,18px)!important;
  right:clamp(12px,4%,18px)!important;
  left:auto!important;
  width:clamp(54px,17vw,62px)!important;
@@ -81,10 +82,10 @@
  100%{background-image:url("./assets/ui-v89-4/need_cue_idle_96.png");background-size:100% 100%;background-position:0 0}
 }
 @keyframes v896-action-bloom{
- 0%{opacity:0;translate:0 10px;scale:.7}
+ 0%{opacity:0;translate:0 0;scale:.7}
  22%{opacity:1;translate:0 0;scale:1.04}
- 65%{opacity:1;translate:0 -3px;scale:1}
- 100%{opacity:0;translate:0 -16px;scale:.86}
+ 65%{opacity:1;translate:0 0;scale:1}
+ 100%{opacity:0;translate:0 0;scale:.86}
 }
 /* Diversão: tirar barras persistentes de título e instrução do cenário.
    Um Voltar discreto e controles de ícones junto à borda; acessibilidade
@@ -136,7 +137,7 @@
 }
 @media(max-width:350px){
  #world #world-effect.world-effect{width:56px!important;height:56px!important;right:12px!important}
- #world > #need-cue.need-cue{width:54px!important;height:54px!important;right:12px!important;top:12px!important}
+ #world > #need-cue.need-cue{width:54px!important;height:54px!important;right:12px!important;top:auto!important;bottom:12px!important}
  #world-effect .v896-effect-icon{width:64%;height:64%}
  #mini-targets.v89-active .v89-actions{gap:4px}
  #mini-targets.v89-active .v89-actions button{min-width:44px;width:44px;min-height:44px;height:44px}
@@ -199,3 +200,14 @@
 #world > #need-cue[data-cue-need="health"] .need-cue-icon{
  --v896-row:100%;
 }
+
+/* Um único balão por vez, sem mudar o estado de pedidos. */
+#world > #world-effect.show ~ #need-cue.need-cue{visibility:hidden;pointer-events:none}
+/* O aviso verde circulado no Android era um objeto legado de preparação, não um balão.
+   Mantém o objeto e a sequência de cuidado, mas usa arte V88 sem a placa antiga. */
+#world #scene-object:is([data-kind="food"],[data-kind="water"],[data-kind="bath"],[data-kind="potty"],[data-kind="sleep"],[data-kind="play"]){
+ width:clamp(38px,11vw,48px);height:clamp(38px,11vw,48px);bottom:clamp(12px,4%,18px);
+ border:0;box-shadow:none;border-radius:0;background:var(--v899-prop-icon,none) no-repeat center/contain;
+ image-rendering:pixelated;filter:none;pointer-events:none;
+}
+#world #scene-object:is([data-kind="food"],[data-kind="water"],[data-kind="bath"],[data-kind="potty"],[data-kind="sleep"],[data-kind="play"]) svg{visibility:hidden}

@@ -59,3 +59,10 @@ test('V89 has touch-size controls and motion-reduction support',async()=>{
  assert.match(css,/min-height:44px/);
  assert.match(css,/min-width:44px/);
 });
+
+ test('V89.9 mantém o menu aberto ao tocar jogo com energia baixa e oferece sono',async()=>{
+ const app=await src('web/app.js');
+ assert.match(app,/if\(!canPlay\(save\)\)\{showDiversaoEnergyNotice\(\);explainLowEnergy\(\);return;\}/);
+ assert.ok(app.includes('data-v899-sleep'));
+ assert.ok(app.includes("closeActivityPanel();void doCare('sleep');return;"));
+ });

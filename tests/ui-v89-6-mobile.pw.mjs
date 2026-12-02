@@ -38,7 +38,7 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   result.requestCue=cue;
   pass('Balão de pedido está ancorado no canto direito do cenário',cue.parent==='world'&&cue.visible&&cue.x>=cue.worldLeft+6&&cue.right<=cue.worldRight-6&&cue.top>=cue.worldTop+6&&cue.bottom<=cue.worldBottom-6);
   pass('Balão de pedido também usa NOVO ícone',cue.img.includes('needs_idle_8rows.png'));
-  pass('Pedido não fica cortado na borda superior nem lateral',cue.top>=cue.worldTop+6&&cue.right<=cue.worldRight-6);
+  pass('Pedido fica no canto inferior direito',cue.bottom>=cue.worldBottom-45&&cue.right<=cue.worldRight-6);
   await page.screenshot({path:dir+'/'+w+'-necessidades.png',fullPage:true,animations:'disabled'});
   await touch(page,'#action-groups button[data-action-group="fun"]');
   pass('Menu Diversão intacto',await page.locator('#activity-panel [data-v89]').count()===3);
@@ -62,11 +62,17 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   await touch(page,'#action-groups button[data-action-group="fun"]');
   await touch(page,'#activity-panel [data-v89="jardim"]');
   pass('Jardim abriu',await page.locator('[data-v89-pot]').count()===3);
+  await touch(page,'[data-v89-pot="0"]');
+  await touch(page,'[data-v89-pot="0"]');
+  pass('Jardim planta e rega',await page.locator('[data-v89-pot="0"].v89-grown').count()===1);
   await page.screenshot({path:dir+'/'+w+'-jardim-limpo.png',fullPage:true,animations:'disabled'});
   await touch(page,'[data-v89-exit]');
   await touch(page,'#action-groups button[data-action-group="fun"]');
   await touch(page,'#activity-panel [data-v89="festa"]');
   pass('Festa abriu',await page.locator('[data-v89-friend]').count()===4);
+  await touch(page,'[data-v89-friend="mini_dragon"]');
+  pass('Festa convida amiguinho',await page.locator('[data-v89-friend="mini_dragon"][aria-pressed="true"]').count()===1);
+  await touch(page,'[data-v89-party]');
   await page.screenshot({path:dir+'/'+w+'-festa-limpa.png',fullPage:true,animations:'disabled'});
   await touch(page,'[data-v89-exit]');
   await touch(page,'#needs-dashboard button[data-need-indicator="love"]');
@@ -84,12 +90,25 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   });
   result.feedback=fx;
   pass('Balão de ação não interfere no botão Acenar',fx.effect.left>fx.wave.right+3);
-  pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left+6&&fx.effect.right<=fx.world.right-6&&fx.effect.top>=fx.world.top+6&&fx.effect.bottom<=fx.world.bottom-6);
+  pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left+6&&fx.effect.right<=fx.world.right-6&&fx.effect.top>=fx.world.top+6&&fx.effect.bottom<=fx.world.bottom-6&&fx.effect.bottom>=fx.world.bottom-45);
   pass('Balão de ação mostra o NOVO ícone exclusivo do balão',fx.type==='love'&&fx.background.includes('needs_idle_8rows.png'));
   await page.screenshot({path:dir+'/'+w+'-balao-direita.png',fullPage:true,animations:'disabled'});
   await page.locator('#world-effect.show').waitFor({state:'hidden',timeout:3500});
   pass('Balão some automaticamente após o cuidado',true);
   pass('Save não foi alterado incompativelmente',validateSave(JSON.parse(await page.evaluate(()=>localStorage.getItem('meu-pequeno-pet.save.v1.test')))));
+  const lowPage=await ctx.newPage();
+  try{
+   const low=hatch(createSave(Date.now()),Date.now()).save;low.needs.energy=20;
+   await lowPage.addInitScript(s=>{localStorage.setItem('meu-pequeno-pet.save.v1.test',JSON.stringify(s));localStorage.setItem('meu-pequeno-pet.sound','off');},low);
+   await lowPage.goto('http://127.0.0.1:8765/?teste=1',{waitUntil:'domcontentloaded',timeout:25000});
+   await lowPage.locator('#play-screen').waitFor({state:'visible',timeout:20000});
+   await touch(lowPage,'#action-groups button[data-action-group="fun"]');
+   pass('Energia baixa mostra aviso e botão Dormir no próprio menu',await lowPage.locator('.v899-energy-notice [data-v899-sleep]').isVisible());
+   for(const key of ['bolhas','jardim','festa']){
+    await touch(lowPage,'[data-v89="'+key+'"]');
+    pass('Energia baixa mantém menu aberto: '+key,await lowPage.locator('#activity-panel').isVisible()&&await lowPage.locator('.v899-energy-notice').isVisible());
+   }
+  }finally{await lowPage.close();}
  }catch(e){
   result.error=String(e.message||e);
   await page.screenshot({path:dir+'/'+w+'-erro.png',fullPage:true}).catch(()=>{});

@@ -52,3 +52,10 @@
 @media(max-width:350px){
  #world:has(#mini-targets.v89-active) #pet-wrap.pet-wrap{bottom:29%}
 }
+
+/* Aviso fica no menu de escolha, nunca como barra sobre o cenário. */
+#activity-panel .v899-energy-notice{display:flex;align-items:center;gap:8px;padding:8px;border:2px solid #b6a2c9;border-radius:13px;background:#f6e9f8;color:#483b61;font-size:13px;margin:0 0 10px}
+#activity-panel .v899-energy-notice>span{font-size:24px}
+#activity-panel .v899-energy-notice>div{flex:1;min-width:0;display:grid;gap:3px}
+#activity-panel .v899-energy-notice small{font-size:11px;line-height:1.2}
+#activity-panel .v899-energy-notice button{min-height:44px;min-width:65px;border-radius:10px;padding:4px 6px;background:#e1d4f5;color:#423454;border:2px solid #8a76a8;font-weight:800}
