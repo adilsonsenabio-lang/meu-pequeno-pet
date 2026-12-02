@@ -682,6 +682,8 @@ function setStatus(next){
 
 function renderActionGroups(){
   const groups=$('#action-groups'),grid=$('#care-grid');if(!groups||!grid)return;
+  // Identifica apenas a aba Visual, sem alterar o arranjo das necessidades.
+  grid.dataset.actionView=actionGroup||'';
   groups.hidden=Boolean(actionGroup);grid.hidden=!actionGroup;
   groups.querySelectorAll('[data-action-group]').forEach(button=>button.setAttribute('aria-expanded',String(button.dataset.actionGroup===actionGroup)));
   grid.querySelectorAll(':scope > button').forEach(button=>{
