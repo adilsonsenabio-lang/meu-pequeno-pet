@@ -43,6 +43,7 @@ test('balões de ação se posicionam à direita sem bloquear Acenar',async()=>{
  assert.ok(!fn.includes('el.style.left='));
  assert.ok(css.includes('right:2%!important'));
  assert.ok(css.includes('pointer-events:none'));
+ assert.ok(fn.includes('effectHideTimer=setTimeout'),'O balão precisa desaparecer mesmo com movimento reduzido');
  assert.ok(css.includes('action_bubble_4frames_96.png'));
  assert.ok(app.includes("$('#area-objects').addEventListener('click'"));
 });
