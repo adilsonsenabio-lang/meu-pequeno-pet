@@ -68,6 +68,9 @@ const careUI={
   injection:{label:'Saúde recuperada!',icon:'injection',motion:'happy',x:null}
 };
 const needIcon={food:'food',water:'water',clean:'bath',potty:'potty',energy:'sleep',affection:'love',fun:'play',health:'injection'};
+// O balão de pedidos reaproveita as oito artes aprovadas V88 (não os SVGs antigos).
+const NEED_CUE_ART=Object.freeze({food:'comida',water:'agua',clean:'banho',potty:'banheiro',energy:'sono',affection:'carinho',fun:'diversao',health:'saude'});
+const NEED_CUE_LABEL=Object.freeze({food:'comida',water:'água',clean:'banho',potty:'banheiro',energy:'sono',affection:'carinho',fun:'diversão',health:'saúde'});
 const NEED_TITLES={food:'Comida',water:'Água',bath:'Banho',potty:'Banheiro',sleep:'Sono',love:'Carinho',play:'Diversão',injection:'Saúde'};
 const phaseLabel={egg:'Ovo',baby:'Bebê',young:'Jovem',adult:'Adulto'};
 const growthCharm=phase=>{
@@ -682,6 +685,8 @@ function setStatus(next){
 
 function renderActionGroups(){
   const groups=$('#action-groups'),grid=$('#care-grid');if(!groups||!grid)return;
+  // Identifica apenas a aba Visual, sem alterar o arranjo das necessidades.
+  grid.dataset.actionView=actionGroup||'';
   groups.hidden=Boolean(actionGroup);grid.hidden=!actionGroup;
   groups.querySelectorAll('[data-action-group]').forEach(button=>button.setAttribute('aria-expanded',String(button.dataset.actionGroup===actionGroup)));
   grid.querySelectorAll(':scope > button').forEach(button=>{
@@ -732,8 +737,12 @@ function renderGrowth(){
   constrainPosition();
   if(save.phase!=='egg'){
     const need=lowestNeed(save),low=needStatus(save.needs[need]).request;
-    $('#need-cue').hidden=!low;
-    $('#need-cue').innerHTML=item(needIcon[need]);
+    const cue=$('#need-cue');
+    cue.hidden=!low;
+    cue.dataset.cueNeed=need;
+    cue.setAttribute('aria-label','Atender pedido de '+NEED_CUE_LABEL[need]);
+    cue.style.setProperty('--need-cue-icon',`url("./assets/ui-v88/idle_48/${NEED_CUE_ART[need]}.png")`);
+    cue.innerHTML='<span class="need-cue-bubble" aria-hidden="true"></span><span class="need-cue-icon" aria-hidden="true"></span>';
     playArt.dataset.request=need;
     drawNeeds();
   }else $('#need-cue').hidden=true;
@@ -856,6 +865,8 @@ function showScreen(){
   $('#extras-shade').hidden=true;for(const id of ['room-picker','album','discovery','activity-panel','wardrobe-panel'])$(`#${id}`).hidden=true;
   $('#create-screen').hidden=!!save&&!creatingNew;
   $('#play-screen').hidden=!save||creatingNew;
+  // O indicador de fase fica compacto no cabeçalho somente durante o jogo.
+  $('#phase-line').hidden=!save||creatingNew;
   unmountScene($('#create-screen').hidden?$('#create-scene-art'):$('#scene-art'));
   $('#creation-cancel').hidden=!(save&&creatingNew);
   if(save&&!creatingNew){renderGrowth();if(save.sleeping){setStatus('sleeping');setMotion(playArt,'sleep-rest');startSleepTimer();}else setStatus('ready');}
