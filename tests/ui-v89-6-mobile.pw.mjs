@@ -77,6 +77,8 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   pass('Balão fica totalmente à direita e dentro da moldura',fx.effect.left>=fx.world.left&&fx.effect.right<=fx.world.right+2);
   pass('Ação Amor usa sprite nova',fx.type==='love'&&fx.background.includes('needs_idle_8rows.png'));
   await page.screenshot({path:dir+'/'+w+'-balao-direita.png',fullPage:true,animations:'disabled'});
+  await page.locator('#world-effect.show').waitFor({state:'hidden',timeout:3500});
+  pass('Balão some automaticamente após o cuidado',true);
   pass('Save não foi alterado incompativelmente',validateSave(JSON.parse(await page.evaluate(()=>localStorage.getItem('meu-pequeno-pet.save.v1.test')))));
  }catch(e){
   result.error=String(e.message||e);
