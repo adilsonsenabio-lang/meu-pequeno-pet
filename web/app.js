@@ -1036,7 +1036,13 @@ function finishCreation(){
   else commit();
 }
 function effect(type){
-  const el=$('#world-effect');el.style.left=`${currentX}%`;el.innerHTML=item(type==='bath'?'water':type==='potty'?'play':type);
+  // Balões de ação V89.6: sempre à direita, sem cobrir o botão Acenar à esquerda.
+  // Quando o pet está na metade direita, subir o balão para não esconder o corpo.
+  const el=$('#world-effect');
+  el.style.removeProperty('left');
+  el.style.setProperty('--v896-effect-bottom',currentX>58?'39%':'11%');
+  el.dataset.careEffect=type;
+  el.innerHTML='<span class="v896-effect-badge" aria-hidden="true"><span class="v896-effect-icon"></span></span>';
   el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
 }
 function sceneObject(type,x){
