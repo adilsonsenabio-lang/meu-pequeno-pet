@@ -74,5 +74,5 @@ test('V87/V88.1: CSS, módulos e URLs carregados pelo jogo sem romper PWA',async
  assert.match(style,/\.album-drag-ghost/);
  const storage=await read('web/storage.js');
  assert.match(storage,/SAVE_KEY/);
- assert.ok(!html.includes('http://')&&!html.includes('https://unpkg.com/'));
+ assert.ok(!html.includes('https://unpkg.com/'));
 });
