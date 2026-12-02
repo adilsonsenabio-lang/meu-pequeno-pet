@@ -96,7 +96,8 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
   await page.locator('#world-effect.show').waitFor({state:'hidden',timeout:3500});
   pass('Balão some automaticamente após o cuidado',true);
   pass('Save não foi alterado incompativelmente',validateSave(JSON.parse(await page.evaluate(()=>localStorage.getItem('meu-pequeno-pet.save.v1.test')))));
-  const lowPage=await ctx.newPage();
+  const lowCtx=await browser.newContext({viewport:{width:w,height:h},deviceScaleFactor:2,isMobile:true,hasTouch:true,reducedMotion:'reduce',locale:'pt-BR'});
+  const lowPage=await lowCtx.newPage();
   try{
    const low=hatch(createSave(Date.now()),Date.now()).save;low.needs.energy=20;
    await lowPage.addInitScript(s=>{localStorage.setItem('meu-pequeno-pet.save.v1.test',JSON.stringify(s));localStorage.setItem('meu-pequeno-pet.sound','off');},low);
@@ -108,7 +109,7 @@ for(const [w,h] of [[320,740],[390,844],[430,932]]){
     await touch(lowPage,'[data-v89="'+key+'"]');
     pass('Energia baixa mantém menu aberto: '+key,await lowPage.locator('#activity-panel').isVisible()&&await lowPage.locator('.v899-energy-notice').isVisible());
    }
-  }finally{await lowPage.close();}
+  }finally{await lowCtx.close();}
  }catch(e){
   result.error=String(e.message||e);
   await page.screenshot({path:dir+'/'+w+'-erro.png',fullPage:true}).catch(()=>{});
