@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - integration/album-v87-icones-v88-1
+      - fix/album-v87-ui-v88-bugs-20261201
   workflow_dispatch:
 permissions:
   contents: read
