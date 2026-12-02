@@ -6,6 +6,7 @@ on:
       - fix/album-v87-ui-v88-bugs-20261201
       - fix/diversao-botao-acessivel-energia-20261201
       - fix/icone-acenar-v88-4
+      - codex/issue-11-diversao-v89
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,8 +24,11 @@ jobs:
           node --check web/app.js
           node --check web/album-v87.js
           node --check web/ui-v88.js
+          node --check web/diversao-v89.js
       - name: Testes específicos V87/V88.1
         run: node --test tests/album-v87-ui-v88.test.mjs
+      - name: Testar nova Diversão V89
+        run: node --test tests/diversao-v89.test.mjs
       - name: Preparar arte já existente V84.29
         run: |
           python3 -m pip install --disable-pip-version-check Pillow
