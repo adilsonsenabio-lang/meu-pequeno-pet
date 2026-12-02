@@ -932,6 +932,15 @@ function renderActivityPanel(){
  // a V89 mostra apenas as três experiências novas aprováveis.
  const panel=$('#activity-panel');panel.dataset.kind='v89';
  panel.innerHTML=renderV89Menu();
+ if(!canPlay(save))showDiversaoEnergyNotice();
+}
+function showDiversaoEnergyNotice(){
+ const panel=$('#activity-panel');
+ if(panel.querySelector('.v899-energy-notice'))return;
+ const energy=Math.floor(Number(save?.needs?.energy)||0);
+ const notice=document.createElement('div');notice.className='v899-energy-notice';notice.setAttribute('role','status');
+ notice.innerHTML=`<span aria-hidden="true">🌙</span><div><strong>O pet está com sono!</strong><small>Energia ${energy}% · precisa de ${MIN_ENERGY_TO_PLAY}% para brincar.</small></div><button type="button" data-v899-sleep>💤 Dormir</button>`;
+ panel.querySelector('.v89-menu')?.before(notice);
 }
 function openDiversao(){
  if(status==='ambient')cancelAmbient();
@@ -1041,11 +1050,10 @@ function finishCreation(){
   else commit();
 }
 function effect(type){
-  // Balões de ação V89.6: sempre à direita, sem cobrir o botão Acenar à esquerda.
-  // Quando o pet está na metade direita, subir o balão para não esconder o corpo.
+  // V89.9: confirmação sempre no canto inferior direito, independente do pet.
   const el=$('#world-effect');
   el.style.removeProperty('left');
-  el.style.setProperty('--v896-effect-bottom',currentX>54?'43%':'13%');
+  el.style.removeProperty('--v896-effect-bottom');
   el.dataset.careEffect=type;
   el.innerHTML='<span class="v896-effect-badge" aria-hidden="true"><span class="v896-effect-icon"></span></span>';
   el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
@@ -1057,7 +1065,9 @@ function effect(type){
   },1600);
 }
 function sceneObject(type,x){
-  const el=$('#scene-object');el.style.left=`${type==='food'?75:x<50?12:88}%`;el.innerHTML=item(type);el.dataset.eaten='0';el.dataset.kind=type;el.classList.add('visible');
+  const el=$('#scene-object');el.style.left=`${type==='food'?75:x<50?12:88}%`;el.innerHTML=item(type);el.dataset.eaten='0';el.dataset.kind=type;
+  const art=NEED_CUE_ART[CARE[type]?.need];if(art)el.style.setProperty('--v899-prop-icon',`url("./assets/ui-v88/idle_48/${art}.png")`);
+  el.classList.add('visible');
 }
 function constrainPosition(){
   if(!save||$('#play-screen').hidden)return;
@@ -1590,9 +1600,14 @@ function bind(){
     if(event.target.closest('#activity-close')){closeActivityPanel();return;}
     if(event.target.closest('#activity-prev')){activityPage=Math.max(0,activityPage-1);renderActivityPanel();return;}
     if(event.target.closest('#activity-next')){activityPage=Math.min(diversaoPages().length-1,activityPage+1);renderActivityPanel();return;}
+    if(event.target.closest('[data-v899-sleep]')&&status==='activities'){
+      closeActivityPanel();void doCare('sleep');return;
+    }
     const v89=event.target.closest('[data-v89]');
     if(v89&&status==='activities'){
       const key=v89.dataset.v89;
+      // Não fechar o menu quando a energia impede a partida: aviso e ação ficam visíveis.
+      if(!canPlay(save)){showDiversaoEnergyNotice();explainLowEnergy();return;}
       closeActivityPanel();launchDiversaoV89(key);return;
     }
     const option=event.target.closest('[data-toy],[data-activity],[data-event]');if(!option||status!=='activities')return;
@@ -1636,7 +1651,7 @@ function bind(){
   for(const button of document.querySelectorAll('#care-grid button[data-care]')){
     button.querySelector('svg').outerHTML=item(button.dataset.care);
   }
-  $('#need-cue').addEventListener('click',event=>{event.stopPropagation();const type=Object.keys(CARE).find(k=>CARE[k].need===lowestNeed(save));doCare(type);});
+  $('#need-cue').addEventListener('click',event=>{event.stopPropagation();const type=Object.keys(CARE).find(k=>CARE[k].need===lowestNeed(save));if(type==='play'){openDiversao();return;}doCare(type);});
   $('#part-size').addEventListener('input',event=>{
     if(status!=='creating')return;
     const key=categories[step].key;if(!CUSTOM_PARTS.includes(key))return;

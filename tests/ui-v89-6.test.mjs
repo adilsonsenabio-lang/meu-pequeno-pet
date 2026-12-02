@@ -56,7 +56,7 @@ test('balões de ação se posicionam à direita sem bloquear Acenar',async()=>{
  const fn=app.slice(start,end);
  assert.ok(fn.includes("el.style.removeProperty('left')"));
  assert.ok(fn.includes("el.dataset.careEffect=type"));
- assert.ok(fn.includes("currentX>54?'43%':'13%'"));
+ assert.ok(fn.includes("el.style.removeProperty('--v896-effect-bottom')"));
  assert.ok(!fn.includes('el.style.left='));
  assert.ok(css.includes('right:clamp(12px,4%,18px)!important'));
  assert.ok(css.includes('pointer-events:none'));
@@ -75,8 +75,8 @@ test('minijogos mantêm funcionalidade e removem faixas de avisos visíveis',asy
  assert.ok(css.includes('clip:rect(0,0,0,0)'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-toolbar>span'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-actions'));
- assert.ok(html.includes('ui-v89-6.css?v=89.8'));
- assert.ok(html.includes('app.js?v=89.8'));
+ assert.ok(html.includes('ui-v89-6.css?v=89.9'));
+ assert.ok(html.includes('app.js?v=89.9'));
  assert.ok(app.includes("from './diversao-v89.js?v=89.6'"));
  assert.ok(app.includes("from './core.js?v=89.7'"));
 });
@@ -85,15 +85,23 @@ test('minijogos mantêm funcionalidade e removem faixas de avisos visíveis',asy
 test('V89.8: balões rosa responsivos com margem interna e sem tapar Acenar',async()=>{
  const css=await read('ui-v89-6.css'),app=await read('app.js'),html=await read('index.html');
  assert.ok(css.includes('right:clamp(12px,4%,18px)!important'));
- assert.ok(css.includes('top:clamp(12px,4%,18px)!important'));
+ assert.ok(css.includes('top:auto!important'));
  assert.ok(css.includes('width:clamp(54px,17vw,62px)!important'));
- assert.ok(css.includes('bottom:var(--v896-effect-bottom,13%)!important'));
+ assert.ok(css.includes('bottom:clamp(12px,4%,18px)!important'));
  assert.ok(css.includes('width:clamp(54px,18vw,66px)!important'));
  assert.ok(css.includes('need_cue_idle_96.png'));
  assert.ok(css.includes('need_cue_4frames_96.png'));
  assert.ok(!css.includes('action_bubble_idle_96.png'));
- assert.ok(app.includes("currentX>54?'43%':'13%'"));
+ assert.ok(app.includes("el.style.removeProperty('--v896-effect-bottom')"));
  assert.ok(app.includes("if(!cue.querySelector('.need-cue-bubble'))"),'Não reiniciar a animação ao atualizar barras');
- assert.ok(html.includes('ui-v89-6.css?v=89.8'));
- assert.ok(html.includes('app.js?v=89.8'));
+ assert.ok(html.includes('ui-v89-6.css?v=89.9'));
+ assert.ok(html.includes('app.js?v=89.9'));
 });
+
+ test('V89.9: ambos os balões ficam embaixo e o aviso legado perde a placa',async()=>{
+ const css=await read('ui-v89-6.css'),app=await read('app.js');
+ assert.ok(css.includes('#world > #world-effect.show ~ #need-cue.need-cue{visibility:hidden;pointer-events:none}'));
+ assert.ok(css.includes('background:var(--v899-prop-icon,none) no-repeat center/contain'));
+ assert.ok(app.includes('showDiversaoEnergyNotice()'));
+ assert.ok(app.includes("if(type==='play'){openDiversao();return;}"));
+ });

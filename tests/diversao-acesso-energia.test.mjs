@@ -40,7 +40,7 @@ test('Diversão continua acessível quando o pet está acordado e com menos de 3
  assert.equal(ui.group.attrs['aria-disabled'],'false');
  assert.match(ui.group.title,/30%/);
  assert.equal(ui.indicator.classList.values.get('is-unavailable'),true,'indicador ainda deve sinalizar energia insuficiente');
- assert.match(app,/function openDiversao\(\)\{[\s\S]*?if\(!canPlay\(save\)\)\{explainLowEnergy\(\)/);
+ assert.match(app,/if\(!canPlay\(save\)\)\{showDiversaoEnergyNotice\(\);explainLowEnergy\(\);return;\}/);
 });
 
 test('Diversão continua disponível após recuperar energia e não altera o limite para jogar',()=>{
