@@ -31,9 +31,9 @@ test('o mesmo decorador V88 reconhece Jardim, Quarto e Cozinha',()=>{
 
 test('6 quadros animados com alinhamento por cômodo e acessibilidade',()=>{
  assert.match(css,/288x144/);
- assert.match(css,/garden"\\]\\{--room-art-row:0%\\}/);
- assert.match(css,/bedroom"\\]\\{--room-art-row:50%\\}/);
- assert.match(css,/kitchen"\\]\\{--room-art-row:100%\\}/);
+ assert.ok(css.includes('button[data-area="garden"]{--room-art-row:0%}'));
+ assert.ok(css.includes('button[data-area="bedroom"]{--room-art-row:50%}'));
+ assert.ok(css.includes('button[data-area="kitchen"]{--room-art-row:100%}'));
  assert.match(css,/background-size:600% 300%!important/);
  assert.match(css,/595ms step-end 1 both/);
  assert.match(css,/prefers-reduced-motion:reduce/);
