@@ -1,4 +1,5 @@
 import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
+import {startAffectionFx,stopAffectionFx} from './carinho-v89-11.js?v=89.11';
 import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89.6';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
@@ -720,6 +721,7 @@ let effectHideTimer=null;
 function clearEffect(){
   clearTimeout(effectHideTimer);effectHideTimer=null;
   const el=$('#world-effect');el.classList.remove('show');el.innerHTML='';
+  stopAffectionFx();
 }
 function renderGrowth(){
   if(!save)return;
@@ -1232,7 +1234,7 @@ async function runCare(type){
   if(type==='play'&&!canPlay(save)){explainLowEnergy();updatePlayAvailability();return;}
   if(status==='ambient')cancelAmbient();
   stopAirMotion(false);
-  clearEffect();const token=++flow,ui=careUI[type];if(type==='play')authorizedPlayToken=token;const act=ACT[type];if(act){SFX[act.sfx]?.();playArt.querySelector('#fx').innerHTML=fx(act.fx);}if(type==='food')$('#food-piece').dataset.stage='hidden';
+  clearEffect();const token=++flow,ui=careUI[type];if(type==='play')authorizedPlayToken=token;const act=ACT[type];if(act){SFX[act.sfx]?.();playArt.querySelector('#fx').innerHTML=type==='love'?'':fx(act.fx);}if(type==='food')$('#food-piece').dataset.stage='hidden';
   save=noteInteraction(save);write();setStatus('moving');say('');
   setStatus('perceiving');setMotion(playArt,'notice');
   if(ui.x!==null)sceneObject(type,ui.x);
@@ -1273,11 +1275,15 @@ async function runCare(type){
   };
   const layer=$('#care-layer');layer.dataset.care=type;layer.dataset.phase='start';playArt.dataset.care=type;
   if(type==='love'){layer.dataset.variant=String((save.actionCount||0)%2);playArt.dataset.loveVariant=layer.dataset.variant;}
-  for(const [motion,duration] of sequences[type]){
-    setStatus('acting');setMotion(playArt,motion);layer.dataset.phase=motion;playArt.dataset.carePhase=motion;
-    if(type==='bath')$('#pet-wrap').dataset.bathing=String(motion==='bath-sponge'||motion==='bath-rinse');
-    if(!await hold(duration,token))return;
-  }
+  // Apenas uma camada decorativa externa; a sequência do pet permanece idêntica.
+  const removeAffectionFx=type==='love'?startAffectionFx($('#pet-wrap')):null;
+  try{
+    for(const [motion,duration] of sequences[type]){
+      setStatus('acting');setMotion(playArt,motion);layer.dataset.phase=motion;playArt.dataset.carePhase=motion;
+      if(type==='bath')$('#pet-wrap').dataset.bathing=String(motion==='bath-sponge'||motion==='bath-rinse');
+      if(!await hold(duration,token))return;
+    }
+  }finally{removeAffectionFx?.();}
   if(type==='bath')delete $('#pet-wrap').dataset.bathing;
   layer.dataset.phase='done';setStatus('reacting');setMotion(playArt,'satisfied');
   if(!await hold(500,token))return;

@@ -1,0 +1,15 @@
+/* Carinho V89.11 — somente efeitos externos, acima da arte original.
+   A camada segue o pet sem modificar sua caixa, posição ou pose. */
+#pet-wrap > .v8911-affection-fx{
+ position:absolute;left:-24%;top:-19%;width:148%;height:auto;aspect-ratio:1/1;
+ display:block;z-index:8;pointer-events:none;user-select:none;
+ background-image:var(--affection-sheet);background-repeat:no-repeat;
+ background-size:1200% 100%;background-position:0% 0;
+ image-rendering:pixelated;
+ animation:v8911-affection var(--affection-duration,2320ms) steps(11,end) 1 both;
+}
+@keyframes v8911-affection{from{background-position:0% 0}to{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){
+ #pet-wrap > .v8911-affection-fx{animation:none!important;background-position:45.4545% 0}
+}
+.paused #pet-wrap > .v8911-affection-fx{animation-play-state:paused!important}
