@@ -1,0 +1,510 @@
+{
+  "colecao": "Meu Pequeno Pet - Album retro estilizado V87",
+  "formato": "PNG RGBA",
+  "frames_por_item": 4,
+  "tamanho_celula": [
+    48,
+    48
+  ],
+  "tamanho_sheet": [
+    192,
+    48
+  ],
+  "id_legado_preservado": true,
+  "itens": {
+    "butterfly": {
+      "nome": "Borboleta",
+      "sheet": "spritesheets/butterfly_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Asas se aproximam, abrem e recuperam a pose."
+    },
+    "ball": {
+      "nome": "Coelhinho",
+      "sheet": "spritesheets/ball_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Coelhinho comprime, salta e retorna à postura sentada."
+    },
+    "bubbles": {
+      "nome": "Nuvem fofinha",
+      "sheet": "spritesheets/bubbles_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Nuvem pisca, sopra bolhas e sorri."
+    },
+    "kite": {
+      "nome": "Varinha mágica",
+      "sheet": "spritesheets/kite_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Varinha inclina e emite faíscas."
+    },
+    "drum": {
+      "nome": "Castelo encantado",
+      "sheet": "spritesheets/drum_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Portão do castelo se ilumina e abre."
+    },
+    "car": {
+      "nome": "Unicórnio",
+      "sheet": "spritesheets/car_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Unicórnio muda a passada e levanta a pata."
+    },
+    "rattle": {
+      "nome": "Fadinha",
+      "sheet": "spritesheets/rattle_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Fadinha alterna mãos e brilho da varinha."
+    },
+    "book": {
+      "nome": "Lua sonolenta",
+      "sheet": "spritesheets/book_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Lua boceja e volta a dormir."
+    },
+    "plush": {
+      "nome": "Ursinho",
+      "sheet": "spritesheets/plush_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Ursinho levanta o braço e sorri."
+    },
+    "instrument": {
+      "nome": "Casinha de passarinho",
+      "sheet": "spritesheets/instrument_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Pássaro aparece e abre as asas na casinha."
+    },
+    "flowers": {
+      "nome": "Florzinha",
+      "sheet": "spritesheets/flowers_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Florzinha pisca e balança as pétalas."
+    },
+    "stars": {
+      "nome": "Estrelinha",
+      "sheet": "spritesheets/stars_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Estrela cintila e alterna expressão."
+    },
+    "rainbow": {
+      "nome": "Arco-íris feliz",
+      "sheet": "spritesheets/rainbow_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Nuvens reagem e arco-íris se eleva."
+    },
+    "snow": {
+      "nome": "Cristal mágico",
+      "sheet": "spritesheets/snow_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Cristal cintila e gira levemente."
+    },
+    "gift": {
+      "nome": "Baú de tesouros",
+      "sheet": "spritesheets/gift_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Baú se abre, mostra o brilho e fecha."
+    },
+    "mini_dragon": {
+      "nome": "Dragãozinho",
+      "sheet": "spritesheets/mini_dragon_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Dragãozinho alterna olhos e bater de asas."
+    },
+    "axolotl": {
+      "nome": "Axolote",
+      "sheet": "spritesheets/axolotl_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Axolote alterna sorriso e movimenta a cauda."
+    },
+    "ghostling": {
+      "nome": "Fantasminha",
+      "sheet": "spritesheets/ghostling_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "center",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Fantasminha flutua, pisca e retorna."
+    },
+    "mushroom": {
+      "nome": "Cogumelinho",
+      "sheet": "spritesheets/mushroom_4frames.png",
+      "colunas": 4,
+      "linhas": 1,
+      "cell": [
+        48,
+        48
+      ],
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "frame_durations_ms": [
+        260,
+        230,
+        270,
+        230
+      ],
+      "anchor": "ground",
+      "loop": true,
+      "fundo": "transparent_rgba",
+      "distinct_frames": 4,
+      "animacao": "Cogumelinho inclina o chapéu e sorri."
+    }
+  }
+}
