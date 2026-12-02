@@ -76,7 +76,7 @@ test('minijogos mantêm funcionalidade e removem faixas de avisos visíveis',asy
  assert.ok(css.includes('#mini-targets.v89-active .v89-toolbar>span'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-actions'));
  assert.ok(html.includes('ui-v89-6.css?v=89.8'));
- assert.ok(html.includes('app.js?v=89.7'));
+ assert.ok(html.includes('app.js?v=89.8'));
  assert.ok(app.includes("from './diversao-v89.js?v=89.6'"));
  assert.ok(app.includes("from './core.js?v=89.7'"));
 });
