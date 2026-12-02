@@ -856,6 +856,8 @@ function showScreen(){
   $('#extras-shade').hidden=true;for(const id of ['room-picker','album','discovery','activity-panel','wardrobe-panel'])$(`#${id}`).hidden=true;
   $('#create-screen').hidden=!!save&&!creatingNew;
   $('#play-screen').hidden=!save||creatingNew;
+  // O indicador de fase fica compacto no cabeçalho somente durante o jogo.
+  $('#phase-line').hidden=!save||creatingNew;
   unmountScene($('#create-screen').hidden?$('#create-scene-art'):$('#scene-art'));
   $('#creation-cancel').hidden=!(save&&creatingNew);
   if(save&&!creatingNew){renderGrowth();if(save.sleeping){setStatus('sleeping');setMotion(playArt,'sleep-rest');startSleepTimer();}else setStatus('ready');}

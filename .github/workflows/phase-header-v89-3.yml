@@ -1,0 +1,50 @@
+name: QA Layout V89.3 — badge compacto no cabeçalho
+on:
+  push:
+    branches:
+      - fix/phase-header-compacto-v89-3
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  phase-mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Testes DOM e regressão
+        run: |
+          node --check web/app.js
+          node --test tests/phase-header-v89-3.test.mjs
+      - name: Preparar Chromium
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Iniciar PWA local
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/phase-server.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl --silent --fail http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: Verificar layout 320, 360, 390, 430 e criação
+        run: node tests/phase-header-v89-3-mobile.pw.mjs
+      - name: Salvar capturas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fase-header-v89-3-capturas
+          path: artifacts/phase-v89-3/
+          if-no-files-found: warn
+          retention-days: 7
