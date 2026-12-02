@@ -21,3 +21,27 @@ button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{
  button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{animation:none!important;background-image:var(--v88-idle)!important;background-size:100% 100%!important;background-position:0 0!important}
 }
 .paused button.ui-v88-ready.ui-v88-playing>.ui-v88-icon{animation-play-state:paused!important}
+
+/* Fix V88.2: os indicadores reais de necessidades exibem a arte aprovada. */
+#needs-dashboard .need-symbol>.ui-v88-icon{
+ display:block;width:34px;height:32px;max-width:100%;
+ background:var(--v88-idle) 0 0 / 100% 100% no-repeat;
+ image-rendering:pixelated;pointer-events:none;
+}
+#needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol>.ui-v88-icon{
+ background-image:var(--v88-click);background-size:600% 100%;
+ animation:ui-v88-click 595ms step-end 1 both;
+}
+button.ui-v88-ready:is(#area-close,#room-close,#album-close,#activity-close,#wardrobe-close,#toy-close){
+ font-size:0!important;line-height:0!important;
+}
+@media(max-width:350px){
+ #needs-dashboard .need-symbol>.ui-v88-icon{width:30px;height:30px}
+}
+@media(prefers-reduced-motion:reduce){
+ #needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol>.ui-v88-icon{
+  animation:none!important;background-image:var(--v88-idle)!important;
+  background-size:100% 100%!important;background-position:0 0!important;
+ }
+}
+.paused #needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol>.ui-v88-icon{animation-play-state:paused!important}
