@@ -17,6 +17,7 @@ jobs:
           node-version: '22'
       - name: Regenerar cache offline PWA V89.4
         run: |
+          python3 -m pip install --quiet pillow
           python3 scripts/update_sw.py
           python3 scripts/verify_pages.py
       - name: Testar 3 packs de sprite/mapeamento e syntax
