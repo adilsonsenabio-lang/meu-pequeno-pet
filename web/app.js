@@ -1869,6 +1869,9 @@ async function init(){
   // O mapa compartilha o topo com Configurações, sem uma faixa vazia sobre o cenário.
   // Mantém o mesmo botão e evento original, apenas transfere sua posição no DOM.
   $('#header-map-slot').append($('#area-open'));
+  // O balão de pedido pertence ao palco, não ao pet que caminha.
+  // Movemos o próprio botão para manter o toque e os handlers já existentes.
+  $('#world').append($('#need-cue'));
   $('#play-screen .area-bar')?.remove();
   $('#play-screen').insertAdjacentHTML('beforeend','<div class="extras"><button id="room-open" type="button" aria-label="Escolher objetos do cantinho" hidden>⌂</button><button id="album-open" type="button" aria-label="Abrir álbum">▣</button></div><div id="room-picker" class="extra-panel" hidden><button id="room-close" class="extra-close" type="button" aria-label="Fechar">×</button><div><button data-room="bed" data-value="cloud" aria-label="Cama nuvem">☁</button><button data-room="bed" data-value="leaf" aria-label="Cama folha">✿</button></div><div><button data-room="rug" data-value="sun" aria-label="Tapete sol">☼</button><button data-room="rug" data-value="flower" aria-label="Tapete flor">✿</button></div><div><button data-room="toy" data-value="ball" aria-label="Bola">●</button><button data-room="toy" data-value="bubbles" aria-label="Bolhas">◯</button></div></div><div id="album" class="extra-panel" hidden><button id="album-close" class="extra-close" type="button" aria-label="Fechar álbum">×</button><div id="album-grid" class="album-grid"></div></div><div id="discovery" class="extra-panel" hidden><span id="discovery-symbol" class="discovery-symbol"></span><button id="discovery-close" type="button" aria-label="Continuar">✓</button></div>');
   $('#play-screen').insertAdjacentHTML('beforeend','<div id="extras-shade" hidden></div>');
