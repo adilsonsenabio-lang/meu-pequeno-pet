@@ -19,16 +19,33 @@ test('novas sprites de necessidades e balões têm PNG com transparência real',
  }
 });
 
-test('oito necessidades têm arte individual no atlas, no cue e no balão de ação',async()=>{
+test('oito botões usam V88; novos ícones V89.6 apenas nos balões de ação e pedido',async()=>{
  const css=await read('ui-v89-6.css');
- for(const [need,cue] of [['food','food'],['water','water'],['bath','clean'],['potty','potty'],
-   ['sleep','energy'],['love','affection'],['play','fun'],['injection','health']]){
-  assert.ok(css.includes('[data-need-indicator="'+need+'"]'),need+' indicador');
-  assert.ok(css.includes('[data-cue-need="'+cue+'"]'),cue+' pedido');
-  assert.ok(css.includes('[data-care-effect="'+need+'"]'),need+' feedback');
+ const old=await read('ui-v88.css');
+ const cue=await read('need-cue-v89-4.css');
+ const needs=['comida','agua','banho','banheiro','sono','carinho','diversao','saude'];
+ assert.ok(css.includes('needs_idle_8rows.png'), 'Novo atlas usado SOMENTE nos balões');
+ assert.ok(css.includes('needs_clique_6x8.png'), 'Novo atlas de clique usado SOMENTE nos balões');
+ assert.ok(!css.includes('#needs-dashboard .need-symbol'), 'O V88 deve continuar sendo responsável pelas necessidades');
+ assert.ok(!css.includes('#needs-dashboard button.ui-v88-ready'), 'Nenhuma animação V88 pode ser substituída');
+ assert.ok(css.includes('#world > #need-cue.need-cue .need-cue-icon'), 'O balão de pedido deve ter o novo ícone');
+ assert.ok(css.includes('#world > #need-cue.need-cue{'), 'O pedido fica no canto direito do cenário');
+ assert.ok(old.includes('#needs-dashboard .need-symbol>.ui-v88-icon'));
+ assert.ok(old.includes('animation:ui-v88-click 595ms'));
+ assert.ok(cue.includes('background-image:var(--need-cue-icon)'));
+ for(const [i,key] of needs.entries()){
+  const type=['food','water','bath','potty','sleep','love','play','injection'][i];
+  assert.ok(css.includes('#world-effect[data-care-effect="'+type+'"] .v896-effect-icon'));
+  assert.ok(css.includes('#world > #need-cue[data-cue-need="'+['food','water','clean','potty','energy','affection','fun','health'][i]+'"] .need-cue-icon'));
+  for(const [subpath,w,h] of [['idle_48/'+key+'.png',48,48],['clique_48/'+key+'_clique_6frames.png',288,48]]){
+   const png=await readFile(new URL('../web/assets/ui-v88/'+subpath,import.meta.url));
+   assert.equal(png.readUInt32BE(16),w);
+   assert.equal(png.readUInt32BE(20),h);
+  }
  }
+ assert.ok(css.includes('animation:v897-balloon-icon-click 595ms'));
  assert.ok(css.includes('needs_clique_6x8.png'));
- assert.ok(css.includes('animation:v896-need-tap'));
+ assert.ok((await read('app.js')).includes("$('#world').append($('#need-cue'));"));
  assert.ok(css.includes('prefers-reduced-motion:reduce'));
 });
 
@@ -58,7 +75,8 @@ test('minijogos mantêm funcionalidade e removem faixas de avisos visíveis',asy
  assert.ok(css.includes('clip:rect(0,0,0,0)'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-toolbar>span'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-actions'));
- assert.ok(html.includes('ui-v89-6.css?v=89.6'));
- assert.ok(html.includes('app.js?v=89.6'));
+ assert.ok(html.includes('ui-v89-6.css?v=89.7'));
+ assert.ok(html.includes('app.js?v=89.7'));
  assert.ok(app.includes("from './diversao-v89.js?v=89.6'"));
+ assert.ok(app.includes("from './core.js?v=89.7'"));
 });

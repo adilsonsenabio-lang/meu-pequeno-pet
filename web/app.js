@@ -2,7 +2,7 @@ import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
 import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89.6';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
-import {CUSTOM_PARTS,PART_PALETTE,MIN_PART_SCALE,MAX_PART_SCALE,MIN_MOUTH_OFFSET,MAX_MOUTH_OFFSET,mouthOffset,handPosition,partPosition,PART_POSITION_LIMITS,CARE,canPlay,MIN_ENERGY_TO_PLAY,OPTIONS,DEFAULT_APPEARANCE,ROOM_OPTIONS,MOMENTS,TOYS,AREAS,ACTIVITIES,EVENTS,nextDiscovery,noteMoment,toyAvailable,activityAvailable,createSave,hatch,advance,applyCare,beginSleep,restSleep,endSleep,noteInteraction,renamePet,lowestNeed,maybeEvolve,needStatus} from './core.js?v=74';
+import {CUSTOM_PARTS,PART_PALETTE,MIN_PART_SCALE,MAX_PART_SCALE,MIN_MOUTH_OFFSET,MAX_MOUTH_OFFSET,mouthOffset,handPosition,partPosition,PART_POSITION_LIMITS,CARE,canPlay,MIN_ENERGY_TO_PLAY,OPTIONS,DEFAULT_APPEARANCE,ROOM_OPTIONS,MOMENTS,TOYS,AREAS,ACTIVITIES,EVENTS,nextDiscovery,noteMoment,toyAvailable,activityAvailable,createSave,hatch,advance,applyCare,beginSleep,restSleep,endSleep,noteInteraction,renamePet,lowestNeed,maybeEvolve,needStatus} from './core.js?v=89.7';
 import {SAVE_KEY,loadSave,persist,exportBackup,importBackup,resetSave} from './storage.js?v=59';
 import {creatorKey,saveCreatorSession,loadCreatorSession,clearCreatorSession} from './creator-session.js?v=69';
 import {PARTS,KEYS,LAB,IDS,COLORS,SCENES,item,svg,fromSave,toSave,moodFromNeeds,PET_CSS,SCENE_NAMES,fx,SFX,Ambient,ACT,AU} from './atelier.js?v=59';
@@ -1869,6 +1869,9 @@ async function init(){
   // O mapa compartilha o topo com Configurações, sem uma faixa vazia sobre o cenário.
   // Mantém o mesmo botão e evento original, apenas transfere sua posição no DOM.
   $('#header-map-slot').append($('#area-open'));
+  // O balão de pedido pertence ao palco, não ao pet que caminha.
+  // Movemos o próprio botão para manter o toque e os handlers já existentes.
+  $('#world').append($('#need-cue'));
   $('#play-screen .area-bar')?.remove();
   $('#play-screen').insertAdjacentHTML('beforeend','<div class="extras"><button id="room-open" type="button" aria-label="Escolher objetos do cantinho" hidden>⌂</button><button id="album-open" type="button" aria-label="Abrir álbum">▣</button></div><div id="room-picker" class="extra-panel" hidden><button id="room-close" class="extra-close" type="button" aria-label="Fechar">×</button><div><button data-room="bed" data-value="cloud" aria-label="Cama nuvem">☁</button><button data-room="bed" data-value="leaf" aria-label="Cama folha">✿</button></div><div><button data-room="rug" data-value="sun" aria-label="Tapete sol">☼</button><button data-room="rug" data-value="flower" aria-label="Tapete flor">✿</button></div><div><button data-room="toy" data-value="ball" aria-label="Bola">●</button><button data-room="toy" data-value="bubbles" aria-label="Bolhas">◯</button></div></div><div id="album" class="extra-panel" hidden><button id="album-close" class="extra-close" type="button" aria-label="Fechar álbum">×</button><div id="album-grid" class="album-grid"></div></div><div id="discovery" class="extra-panel" hidden><span id="discovery-symbol" class="discovery-symbol"></span><button id="discovery-close" type="button" aria-label="Continuar">✓</button></div>');
   $('#play-screen').insertAdjacentHTML('beforeend','<div id="extras-shade" hidden></div>');
