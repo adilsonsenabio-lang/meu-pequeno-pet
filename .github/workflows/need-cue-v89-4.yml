@@ -1,0 +1,50 @@
+name: QA Balões V89.4 — 8 necessidades mobile
+on:
+  push:
+    branches:
+      - fix/baloes-necessidades-v89-4
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  needs-mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validar sprites, ícones e gatilhos sem alterar saves
+        run: |
+          node --check web/app.js
+          node --test tests/need-cue-v89-4.test.mjs
+      - name: Instalar Chromium
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Servir jogo sem publicar
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/need-cue-server.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl --silent --fail http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: Testar oito pedidos, oito ícones e toque 320/390/430
+        run: node tests/need-cue-v89-4-mobile.pw.mjs
+      - name: Guardar capturas de cada necessidade
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: need-cue-v89-4-capturas
+          path: artifacts/need-cue-v89-4/
+          if-no-files-found: warn
+          retention-days: 7

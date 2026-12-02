@@ -1,0 +1,83 @@
+/* V89.4 — Remake dos balões do pet, usando os mesmos ícones PNG V88.
+   Quatro quadros de 96px em moldura autoral, sem trocar o clique original. */
+#need-cue.need-cue{
+  position:absolute;
+  right:-4px;
+  top:7px;
+  width:70px;
+  height:70px;
+  min-width:54px;
+  min-height:54px;
+  padding:0;
+  border:0!important;
+  border-radius:0!important;
+  background:none!important;
+  box-shadow:none!important;
+  cursor:pointer;
+  touch-action:manipulation;
+  pointer-events:auto;
+  z-index:6;
+  overflow:visible;
+  display:block;
+  transform:none;
+  animation:need-cue-v89-float 3s ease-in-out infinite!important;
+}
+#need-cue.need-cue.quiet{visibility:hidden}
+#need-cue.need-cue[hidden]{display:none!important}
+#need-cue.need-cue .need-cue-bubble{
+  position:absolute;
+  inset:0;
+  display:block;
+  background-image:url("./assets/ui-v89-4/need_cue_idle_96.png");
+  background-repeat:no-repeat;
+  background-position:0 0;
+  background-size:100% 100%;
+  pointer-events:none;
+  image-rendering:pixelated;
+  animation:need-cue-v89-pop 680ms step-end 1 both;
+}
+#need-cue.need-cue .need-cue-icon{
+  position:absolute;
+  display:block;
+  width:36px;
+  height:36px;
+  left:50%;
+  top:47%;
+  transform:translate(-50%,-50%);
+  background-image:var(--need-cue-icon);
+  background-position:50% 50%;
+  background-repeat:no-repeat;
+  background-size:100% 100%;
+  image-rendering:pixelated;
+  pointer-events:none;
+}
+@keyframes need-cue-v89-pop{
+  0%,24.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:0% 0}
+  25%,49.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:33.333% 0}
+  50%,74.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:66.667% 0}
+  75%,99.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:100% 0}
+  100%{background-image:url("./assets/ui-v89-4/need_cue_idle_96.png");background-size:100% 100%;background-position:0 0}
+}
+@keyframes need-cue-v89-float{
+  0%,100%{translate:0 0}
+  50%{translate:0 -3px}
+}
+#need-cue.need-cue:focus-visible{
+  outline:3px solid #ffe1a2;
+  outline-offset:2px;
+  border-radius:12px!important;
+}
+#need-cue.need-cue:active .need-cue-icon{scale:1.08}
+@media(max-width:350px){
+ #need-cue.need-cue{width:64px;height:64px;right:-2px;top:6px}
+ #need-cue.need-cue .need-cue-icon{width:33px;height:33px}
+}
+@media(prefers-reduced-motion:reduce){
+ #need-cue.need-cue,#need-cue.need-cue .need-cue-bubble{animation:none!important;translate:none!important}
+ #need-cue.need-cue .need-cue-bubble{
+  background-image:url("./assets/ui-v89-4/need_cue_idle_96.png")!important;
+  background-size:100% 100%!important;
+  background-position:0 0!important;
+ }
+}
+.paused #need-cue.need-cue,.paused #need-cue.need-cue .need-cue-bubble{animation-play-state:paused!important}

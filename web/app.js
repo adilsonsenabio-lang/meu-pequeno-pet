@@ -68,6 +68,9 @@ const careUI={
   injection:{label:'Saúde recuperada!',icon:'injection',motion:'happy',x:null}
 };
 const needIcon={food:'food',water:'water',clean:'bath',potty:'potty',energy:'sleep',affection:'love',fun:'play',health:'injection'};
+// O balão de pedidos reaproveita as oito artes aprovadas V88 (não os SVGs antigos).
+const NEED_CUE_ART=Object.freeze({food:'comida',water:'agua',clean:'banho',potty:'banheiro',energy:'sono',affection:'carinho',fun:'diversao',health:'saude'});
+const NEED_CUE_LABEL=Object.freeze({food:'comida',water:'água',clean:'banho',potty:'banheiro',energy:'sono',affection:'carinho',fun:'diversão',health:'saúde'});
 const NEED_TITLES={food:'Comida',water:'Água',bath:'Banho',potty:'Banheiro',sleep:'Sono',love:'Carinho',play:'Diversão',injection:'Saúde'};
 const phaseLabel={egg:'Ovo',baby:'Bebê',young:'Jovem',adult:'Adulto'};
 const growthCharm=phase=>{
@@ -732,8 +735,12 @@ function renderGrowth(){
   constrainPosition();
   if(save.phase!=='egg'){
     const need=lowestNeed(save),low=needStatus(save.needs[need]).request;
-    $('#need-cue').hidden=!low;
-    $('#need-cue').innerHTML=item(needIcon[need]);
+    const cue=$('#need-cue');
+    cue.hidden=!low;
+    cue.dataset.cueNeed=need;
+    cue.setAttribute('aria-label','Atender pedido de '+NEED_CUE_LABEL[need]);
+    cue.style.setProperty('--need-cue-icon',`url("./assets/ui-v88/idle_48/${NEED_CUE_ART[need]}.png")`);
+    cue.innerHTML='<span class="need-cue-bubble" aria-hidden="true"></span><span class="need-cue-icon" aria-hidden="true"></span>';
     playArt.dataset.request=need;
     drawNeeds();
   }else $('#need-cue').hidden=true;
