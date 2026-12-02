@@ -1,0 +1,36 @@
+/* V89.2 — Os três cômodos: Jardim, Quarto e Cozinha.
+   Sprite atlas 288x144: 3 linhas de 6 quadros 48x48. 
+   Mesmo ciclo de clique V88 (~595 ms) sem alterar os handlers de navegação. */
+#area-map button[data-area="garden"]{--room-art-row:0%}
+#area-map button[data-area="bedroom"]{--room-art-row:50%}
+#area-map button[data-area="kitchen"]{--room-art-row:100%}
+#area-map button[data-area].ui-v88-ready > .ui-v88-icon{
+ display:block;
+ flex:0 0 auto;
+ width:clamp(36px,11vw,46px);
+ height:clamp(36px,11vw,46px);
+ background-image:url("./assets/ui-v89-2/atlas_comodos_3x6.png")!important;
+ background-repeat:no-repeat;
+ background-size:600% 300%!important;
+ background-position-x:0%;
+ background-position-y:var(--room-art-row);
+ image-rendering:pixelated;
+ pointer-events:none;
+}
+#area-map button[data-area].ui-v88-ready.ui-v88-playing > .ui-v88-icon{
+ animation:ui-v89-room-click 595ms step-end 1 both!important;
+}
+@keyframes ui-v89-room-click{
+ 0%,16.65%{background-position-x:0%}
+ 16.67%,33.32%{background-position-x:20%}
+ 33.34%,49.99%{background-position-x:40%}
+ 50%,66.65%{background-position-x:60%}
+ 66.67%,83.32%{background-position-x:80%}
+ 83.34%,100%{background-position-x:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ #area-map button[data-area].ui-v88-ready.ui-v88-playing > .ui-v88-icon{
+  animation:none!important;
+  background-position-x:0%;
+ }
+}

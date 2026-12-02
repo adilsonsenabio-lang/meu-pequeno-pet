@@ -1,0 +1,50 @@
+name: QA Cômodos V89.2 — sprites e toque mobile
+on:
+  push:
+    branches:
+      - feat/comodos-icon-sprites-v89-2
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comodos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validar PNG, mapeamento, CSS e sprite sheets
+        run: |
+          node --check web/ui-v88.js
+          node --test tests/comodos-v89-2.test.mjs
+      - name: Preparar Chromium móvel
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Servir jogo sem publicar
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/rooms-v89.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: Testar navegação e clique 320, 390, 430
+        run: node tests/comodos-v89-2-mobile.pw.mjs
+      - name: Salvar capturas e resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: comodos-v89-2-qa
+          path: artifacts/comodos-v89-2/
+          if-no-files-found: warn
+          retention-days: 7
