@@ -8,7 +8,7 @@ const BUTTON=Object.freeze({
  'parents-open':'configuracoes','album-open':'album','outfit-open':'roupinhas',
  'shoes-open':'sapatinhos','area-open':'mapa','activity-open':'diversao',
  'test-grow':'crescimento','decoration-use':'toque',
- 'create-back':'voltar','creation-cancel':'voltar','action-back':'voltar',
+ 'create-back':'voltar','create-next':'voltar','creation-cancel':'voltar','action-back':'voltar',
  'album-close':'voltar','activity-close':'voltar','wardrobe-close':'voltar',
  'room-close':'voltar','area-close':'voltar','toy-close':'voltar'
 });
