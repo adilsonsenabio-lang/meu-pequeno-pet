@@ -1,0 +1,39 @@
+/* V89.10: criação compacta; mesmas zonas de toque e mesmos handlers. */
+.game-root:has(#create-screen:not([hidden])) .game-header{
+ height:auto;min-height:64px;padding:5px 5px 7px 7px;gap:5px;
+}
+.game-root:has(#create-screen:not([hidden])) .brand-copy{gap:2px;}
+#creation-heading[hidden]{display:none!important}
+#creation-heading h1{font-size:clamp(12px,3.5vw,15px);line-height:1.2;margin:0;color:#fff5ed;text-shadow:0 1px 3px #69566c}
+#creation-heading p{font-size:clamp(10px,2.7vw,11px);line-height:1.15;margin:1px 0 0;color:#594b5b;text-shadow:none;font-weight:600}
+.game-root:has(#create-screen:not([hidden])) .brand-title{font-size:clamp(14px,4.3vw,19px)}
+.game-root:has(#create-screen:not([hidden])) .game-header #parents-open,
+.game-header #creation-cancel{
+ position:relative;left:auto;top:auto;width:46px;height:46px;min-width:46px;min-height:46px;
+ display:grid;place-items:center;margin:0;padding:2px;border:3px solid #85818c;
+ border-radius:12px;background:#515965;color:#fff1e5;box-shadow:0 3px 0 #353a45;
+ cursor:pointer;touch-action:manipulation;
+}
+.game-header #creation-cancel[hidden]{display:none!important}
+.game-header #creation-cancel>.ui-v88-icon{width:36px;height:36px}
+#create-screen .creator{margin-top:16px}
+#create-screen .creator-nav{margin-top:10px;gap:10px}
+#create-screen .creator-nav .nav-button{
+ width:56px;height:52px;min-width:48px;min-height:48px;
+ border:2px solid #918695;border-radius:12px;background:#515965;
+ box-shadow:0 3px 0 #353a45!important;touch-action:manipulation;
+}
+#create-screen .creator-nav .nav-button:disabled{opacity:.45;cursor:default;box-shadow:none!important}
+#create-screen .creator-nav .nav-button:focus-visible,#creation-cancel:focus-visible{outline:3px solid #ffe4a1;outline-offset:2px}
+#create-screen .creator-nav .nav-button>.ui-v88-icon{width:40px;height:40px}
+#create-screen #create-next:not([data-final="true"])>.ui-v88-icon{transform:scaleX(-1)}
+/* Check final: desenho original em degraus, sem espelhar o símbolo. */
+#create-screen #create-next[data-final="true"]{background:#456d66;border-color:#9bb9a6}
+#create-screen #create-next[data-final="true"]>.ui-v88-icon{
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' shape-rendering='crispEdges'%3E%3Cpath d='M4 22h4v-4h8v4h4v4h4v-4h4v-4h4v-4h4v-4h8v12h-4v4h-4v4h-4v4h-4v4H16v-4h-4v-4H8v-4H4z' fill='%233a3754'/%3E%3Cpath d='M8 22h8v4h4v4h8v-4h4v-4h4v-4h4v-4h4v4h-4v8h-4v4h-4v4h-4v4h-8v-4h-4v-4h-4v-4H8z' fill='%2396d9b2'/%3E%3Cpath d='M12 22h4v4h4v4h8v-4h4v-4h4v-4h4v-4h4v4h-4v4h-4v4h-4v4h-4v4h-8v-4h-4v-4h-4z' fill='%23d8ffe3'/%3E%3C/svg%3E")!important;
+ background-size:100% 100%!important;background-position:0 0!important;animation:none;
+}
+#create-screen #create-next[data-final="true"].ui-v88-playing>.ui-v88-icon{animation:v8910-confirm .35s ease-out!important}
+@keyframes v8910-confirm{50%{scale:1.12}}
+@media(prefers-reduced-motion:reduce){#create-screen #create-next[data-final="true"].ui-v88-playing>.ui-v88-icon{animation:none!important}}
+@media(max-width:350px){.game-root:has(#create-screen:not([hidden])) .game-header{min-height:62px;padding:4px 3px 6px;gap:3px}.game-root:has(#create-screen:not([hidden])) .header-actions{gap:4px}#creation-heading h1{font-size:12px}#creation-heading p{font-size:10px}}
