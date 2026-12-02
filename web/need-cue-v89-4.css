@@ -2,10 +2,10 @@
    Quatro quadros de 96px em moldura autoral, sem trocar o clique original. */
 #need-cue.need-cue{
   position:absolute;
-  right:-4px;
-  top:7px;
-  width:70px;
-  height:70px;
+  right:-12px;
+  top:-29px;
+  width:64px;
+  height:64px;
   min-width:54px;
   min-height:54px;
   padding:0;
@@ -39,8 +39,8 @@
 #need-cue.need-cue .need-cue-icon{
   position:absolute;
   display:block;
-  width:36px;
-  height:36px;
+  width:32px;
+  height:32px;
   left:50%;
   top:47%;
   transform:translate(-50%,-50%);
@@ -69,8 +69,8 @@
 }
 #need-cue.need-cue:active .need-cue-icon{scale:1.08}
 @media(max-width:350px){
- #need-cue.need-cue{width:64px;height:64px;right:-2px;top:6px}
- #need-cue.need-cue .need-cue-icon{width:33px;height:33px}
+ #need-cue.need-cue{width:58px;height:58px;right:-7px;top:-24px}
+ #need-cue.need-cue .need-cue-icon{width:30px;height:30px}
 }
 @media(prefers-reduced-motion:reduce){
  #need-cue.need-cue,#need-cue.need-cue .need-cue-bubble{animation:none!important;translate:none!important}
