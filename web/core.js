@@ -156,7 +156,7 @@ export function beginSleep(s,now=Date.now()){
 }
 export function restSleep(s,deltaMs,now=Date.now()){
   if(!s.sleeping||!Number.isFinite(deltaMs)||deltaMs<=0||deltaMs>5000||now<s.updatedAt)return s;
-  return {...s,needs:{...s.needs,energy:clamp(s.needs.energy+(deltaMs/1000)*1.3)},updatedAt:now};
+  return {...s,needs:{...s.needs,energy:clamp(s.needs.energy+(deltaMs/1000)*1.56)},updatedAt:now};
 }
 export function endSleep(s,now=Date.now()){
   return s.sleeping?{...s,sleeping:false,updatedAt:Math.max(s.updatedAt,now)}:s;
