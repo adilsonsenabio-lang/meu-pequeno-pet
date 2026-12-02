@@ -37,8 +37,8 @@ test('6 quadros animados com alinhamento por cômodo e acessibilidade',()=>{
  assert.match(css,/background-size:600% 300%!important/);
  assert.match(css,/595ms step-end 1 both/);
  assert.match(css,/prefers-reduced-motion:reduce/);
- assert.match(html,/comodos-v89-2\.css\\?v=89\.2/);
- assert.match(html,/ui-v88\.js\\?v=89\.2/);
+ assert.ok(html.includes('comodos-v89-2.css?v=89.2'));
+ assert.ok(html.includes('ui-v88.js?v=89.2'));
  for(const a of ['garden','bedroom','kitchen'])
   assert.ok(app.includes('data-area="'+a+'"'),'botão não deve ser removido: '+a);
 });
