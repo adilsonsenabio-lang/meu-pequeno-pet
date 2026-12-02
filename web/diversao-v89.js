@@ -84,12 +84,12 @@ export function mountV89({key,host,isActive,react,finish,exit}){
   if(button.hasAttribute('data-v89-exit')){clearSession();exit();return;}
   if(button.hasAttribute('data-v89-done')){clearSession();finish();return;}
   if(button.hasAttribute('data-v89-again')&&key==='bolhas'){
-   s.state.used.clear();emotion('play',45,34,'♡');render();return;
+   s.state.used.clear();render();emotion('play',45,34,'♡');return;
   }
   if(button.hasAttribute('data-v89-pop')&&key==='bolhas'){
    const i=Number(button.dataset.v89Pop);
    if(s.state.used.has(i))return;
-   s.state.used.add(i);emotion('play',...POS[i],['✦','♡','✿','◇','★'][i]);render();return;
+   s.state.used.add(i);render();emotion('play',...POS[i],['✦','♡','✿','◇','★'][i]);return;
   }
   if(button.hasAttribute('data-v89-seed')&&key==='jardim'){
    s.state.seed=Number(button.dataset.v89Seed);render();return;
@@ -97,12 +97,12 @@ export function mountV89({key,host,isActive,react,finish,exit}){
   if(button.hasAttribute('data-v89-pot')&&key==='jardim'){
    const i=Number(button.dataset.v89Pot),pot=s.state.pots[i];
    s.state.pots[i]=!pot?{seed:s.state.seed,stage:1}:pot.stage===1?{seed:pot.seed,stage:2}:null;
-   emotion('play',25+i*25,59,'✿');render();return;
+   render();emotion('play',25+i*25,59,'✿');return;
   }
   if(button.hasAttribute('data-v89-friend')&&key==='festa'){
    const id=button.dataset.v89Friend;
    if(s.state.invited.has(id))s.state.invited.delete(id);else s.state.invited.add(id);
-   emotion('wave',45,32,'♥');render();return;
+   render();emotion('wave',45,32,'♥');return;
   }
   if(button.hasAttribute('data-v89-party')&&key==='festa'){
    if(!s.state.invited.size){hint('Escolha um amiguinho primeiro');return;}
