@@ -20,6 +20,8 @@ function iconFor(button){
  if(button.dataset.needIndicator)return CARE[button.dataset.needIndicator]||null;
  // Os IDs de Álbum, Roupinhas e Sapatinhos precedem o agrupamento 'style'.
  if(button.id&&BUTTON[button.id])return BUTTON[button.id];
+ // O controle Acenar é criado dinamicamente em renderArea e usa data-object.
+ if(button.dataset.object==='wave')return 'toque';
  if(button.dataset.actionGroup==='fun')return 'diversao';
  if(button.dataset.actionGroup==='style')return 'roupinhas';
  return null;
