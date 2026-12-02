@@ -1,5 +1,6 @@
 import {ALBUM_V87_LABELS,albumV87Sprite} from './album-v87.js?v=87';
 import {startAffectionFx,stopAffectionFx} from './carinho-v89-11.js?v=89.11';
+import {showClickConfetti} from './confetes-v89-12.js?v=89.12';
 import {V89_KEYS,renderV89Menu,mountV89,stopV89} from './diversao-v89.js?v=89.6';
 import {sceneMarkup,renderScene,unmountScene,startSceneSpeech,updateSceneMarkers,prioritySceneMarkers,SCENE_KEYS,SCENE_LABELS} from './scene-v63-player.js?v=84.29';
 import {sceneTallExtension} from './scene-details-v60.js';
@@ -1703,7 +1704,7 @@ function bind(){
   $('#create-next').addEventListener('click',()=>{if(step<categories.length-1){step++;renderCreator();sound([520]);}else finishCreation();});
   document.addEventListener('click',event=>{
     if(!event.detail||$('#play-screen').hidden||document.querySelector('dialog[open]'))return;
-    sparkBurst($('#screen-tap-sparks'),{x:event.clientX,y:event.clientY});
+    showClickConfetti($('#screen-tap-sparks'),event.clientX,event.clientY);
   },{capture:true});
   $('#egg').addEventListener('click',async()=>{
     if(status!=='ready'||save?.phase!=='egg')return;
