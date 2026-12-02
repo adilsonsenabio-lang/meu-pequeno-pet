@@ -878,6 +878,7 @@ function showScreen(){
   $('#phase-line').hidden=!save||creatingNew;
   unmountScene($('#create-screen').hidden?$('#create-scene-art'):$('#scene-art'));
   $('#creation-cancel').hidden=!(save&&creatingNew);
+  $('#creation-heading').hidden=Boolean(save&&!creatingNew);
   if(save&&!creatingNew){renderGrowth();if(save.sleeping){setStatus('sleeping');setMotion(playArt,'sleep-rest');startSleepTimer();}else setStatus('ready');}
   else {setStatus('creating');renderCreator();}
   if(save?.phase==='egg'&&!creatingNew)say(`Dê ${EGG_TAPS} toques no ovo para conhecer seu amigo!`);
@@ -1039,6 +1040,7 @@ function renderCreator(){
     const colors=$('#part-colors');colors.innerHTML=!showColors?'':Object.entries(PART_PALETTE).map(([name,hex])=>`<button type="button" class="part-color ${name==='base'?'part-default':''}" data-part-color="${name}" style="${hex?`--part-swatch:${hex}`:''}" title="${({base:'Original',pink:'Rosa',blue:'Azul',mint:'Menta',gold:'Dourado',purple:'Lilás',cream:'Creme',brown:'Marrom'})[name]}" aria-label="${name==='base'?'Cor original':name}" aria-pressed="${(draft.partColors?.[c.key]||'base')===name}">${name==='base'?'↩':''}</button>`).join('');
   }
   $('#create-back').disabled=step===0;
+  $('#create-next').dataset.final=String(step===categories.length-1);
   $('#create-next use').setAttribute('href',step===categories.length-1?'#i-check':'#i-next');
   $('#create-next').setAttribute('aria-label',step===categories.length-1?'Terminar criação':'Próximo');
 }
