@@ -38,5 +38,5 @@ test('a Diversão preserva o mesmo módulo, controles e menu',async()=>{
  assert.ok(css.includes('#mini-targets.v89-active .v89-actions'));
  assert.ok(css.includes('#mini-targets.v89-active .v89-hint'));
  assert.ok(html.includes('ui-v89-6.css?v=89.9'));
- assert.ok(html.includes('app.js?v=89.9'));
+ assert.ok(html.includes('app.js?v=89.11'));
 });
