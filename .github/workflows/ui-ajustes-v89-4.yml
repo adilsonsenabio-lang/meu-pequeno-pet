@@ -1,0 +1,71 @@
+name: QA Integrado V89.4 — 4 correções Android
+on:
+  push:
+    branches:
+      - release/ajustes-ui-v89-1-a-4
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerar cache offline PWA V89.4
+        run: |
+          python3 scripts/update_sw.py
+          python3 scripts/verify_pages.py
+      - name: Testar 3 packs de sprite/mapeamento e syntax
+        run: |
+          node --check web/app.js
+          node --check web/ui-v88.js
+          node --test tests/comodos-v89-2.test.mjs tests/phase-header-v89-3.test.mjs tests/need-cue-v89-4.test.mjs
+      - name: Testar PWA offline com assets novos
+        run: npm run test:pwa
+      - name: Instalar Chromium (QA sem deploy)
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME_BIN=$(command -v chromium)" >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+            echo "CHROME_BIN=$(find "$HOME/.cache/ms-playwright" -name chrome -type f | head -1)" >> "$GITHUB_ENV"
+          fi
+      - name: Servir PWA local da branch combinada
+        run: |
+          python3 -m http.server 8765 --directory web >/tmp/mpp-qa-all.log 2>&1 &
+          for n in $(seq 1 50); do
+            if curl --silent --fail http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.2
+          done
+          exit 1
+      - name: QA 1/4 — Visual em linha e Voltar
+        run: node tests/visual-menu-v89-1.pw.mjs
+      - name: QA 2/4 — Sprite toque/navegação cômodos
+        run: node tests/comodos-v89-2-mobile.pw.mjs
+      - name: QA 3/4 — Fase no cabeçalho
+        run: node tests/phase-header-v89-3-mobile.pw.mjs
+      - name: QA 4/4 — Oito balões e toque
+        run: node tests/need-cue-v89-4-mobile.pw.mjs
+      - name: Anexar capturas e relatórios conjuntos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-4-ajustes-v89-4-capturas
+          path: artifacts/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Anexar service worker atualizado (offline)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-4-ajustes-v89-4-sw
+          path: web/sw.js
+          if-no-files-found: warn
+          retention-days: 7
