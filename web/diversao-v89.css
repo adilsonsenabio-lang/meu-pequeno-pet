@@ -40,3 +40,11 @@
 @keyframes v89-float{to{translate:0 -7px}}
 @keyframes v89-pop{50%{transform:scale(1.16)}}
 @media(prefers-reduced-motion:reduce){#mini-targets.v89-active *,#activity-panel .v89-menu *{animation:none!important;transition:none!important;translate:none!important}}
+
+/* Durante os minijogos, manter o pet inteiro visível acima da barra inferior.
+   O posicionamento original retorna automaticamente ao sair, sem alterar save. */
+#world:has(#mini-targets.v89-active) #pet-wrap.pet-wrap{
+ width:28%;
+ bottom:24%;
+ left:50%!important;
+}
