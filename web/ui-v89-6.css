@@ -1,19 +1,18 @@
-/* Meu Pequeno Pet V89.6: arte autoral Hi-Bit, necessidades, ação e HUD Diversão.
-   Todas as imagens são PNG com alpha e a faixa do balão nunca interfere no botão Acenar. */
+/* Meu Pequeno Pet V89.8 — hotfix Android dos dois balões.
+   Preserva a arte PNG transparente, os botões V88 e os cuidados.
+   Os balões ficam dentro da moldura, sem atravessar o pet ou Acenar. */
 
-/* Hotfix V89.7: as sprites e os seis quadros aprovados V88 das necessidades
-   permanecem inteiramente a cargo de ui-v88.css / ui-v88.js; o pedido sobre o pet
-   também continua usando a arte V88 via need-cue-v89-4.css. */
-/* Balão de AÇÃO: jamais deslocar para a posição horizontal do pet.
-   Se ele estiver à direita, o balão sobe e não tapa o personagem. */
+/* Os botões do painel continuam com sprites V88; o balão de pedido e o
+   balão de ação mostram os ícones V89.6, sem afetar a interface de necessidades. */
+/* Balão de ação: âncora independente do pet; sobe se o pet está à direita. */
 #world #world-effect.world-effect{
  position:absolute;
  top:auto!important;
  left:auto!important;
- right:2%!important;
- bottom:var(--v896-effect-bottom,11%)!important;
- width:76px!important;
- height:76px!important;
+ right:clamp(12px,4%,18px)!important;
+ bottom:var(--v896-effect-bottom,13%)!important;
+ width:clamp(54px,18vw,66px)!important;
+ height:clamp(54px,18vw,66px)!important;
  transform:none!important;
  filter:none;
  z-index:10;
@@ -22,12 +21,13 @@
 }
 #world-effect .v896-effect-badge{
  display:block;position:absolute;inset:0;
- background:url("./assets/ui-v89-6/action_bubble_idle_96.png") no-repeat 0 0/100% 100%;
+ /* Moldura rosa transparente aprovada, sem o quadrado sólido V89.6. */
+ background:url("./assets/ui-v89-4/need_cue_idle_96.png") no-repeat 0 0/100% 100%;
  image-rendering:pixelated;pointer-events:none;
 }
 #world #world-effect .v896-effect-icon{
  display:block;position:absolute;
- width:48px;height:48px;left:50%;top:49%;
+ width:64%;height:64%;left:50%;top:49%;
  transform:translate(-50%,-50%);
  /* Somente dentro dos balões: os NOVOS ícones V89.6.
     Botões e animações do painel continuam V88, sem qualquer override. */
@@ -52,7 +52,13 @@
 }
 /* Pedido em destaque na direita do palco, sem seguir o pet. */
 #world > #need-cue.need-cue{
- top:12px!important;right:0!important;left:auto!important;
+ /* Os 12 px afastam inclusive a ponta do balão do corte da moldura. */
+ top:clamp(12px,4%,18px)!important;
+ right:clamp(12px,4%,18px)!important;
+ left:auto!important;
+ width:clamp(54px,17vw,62px)!important;
+ height:clamp(54px,17vw,62px)!important;
+ min-width:0!important;min-height:0!important;
  z-index:12;
 }
 #world > #need-cue.need-cue .need-cue-icon{
@@ -68,11 +74,11 @@
  animation:v896-frame-pop .54s step-end 1 both;
 }
 @keyframes v896-frame-pop{
- 0%,24.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:0% 0}
- 25%,49.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:33.33% 0}
- 50%,74.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:66.67% 0}
- 75%,99.99%{background-image:url("./assets/ui-v89-6/action_bubble_4frames_96.png");background-size:400% 100%;background-position:100% 0}
- 100%{background-image:url("./assets/ui-v89-6/action_bubble_idle_96.png");background-size:100% 100%;background-position:0 0}
+ 0%,24.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:0% 0}
+ 25%,49.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:33.33% 0}
+ 50%,74.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:66.67% 0}
+ 75%,99.99%{background-image:url("./assets/ui-v89-4/need_cue_4frames_96.png");background-size:400% 100%;background-position:100% 0}
+ 100%{background-image:url("./assets/ui-v89-4/need_cue_idle_96.png");background-size:100% 100%;background-position:0 0}
 }
 @keyframes v896-action-bloom{
  0%{opacity:0;translate:0 10px;scale:.7}
@@ -129,8 +135,9 @@
  outline:3px solid #fff2af;outline-offset:2px;
 }
 @media(max-width:350px){
- #world #world-effect.world-effect{width:66px!important;height:66px!important;right:2%!important}
- #world-effect .v896-effect-icon{width:43px;height:43px}
+ #world #world-effect.world-effect{width:56px!important;height:56px!important;right:12px!important}
+ #world > #need-cue.need-cue{width:54px!important;height:54px!important;right:12px!important;top:12px!important}
+ #world-effect .v896-effect-icon{width:64%;height:64%}
  #mini-targets.v89-active .v89-actions{gap:4px}
  #mini-targets.v89-active .v89-actions button{min-width:44px;width:44px;min-height:44px;height:44px}
 }
@@ -138,7 +145,7 @@
  #world #world-effect.world-effect.show{animation:none!important;opacity:1!important;translate:none!important;scale:1!important}
  #world-effect.show .v896-effect-badge{
   animation:none!important;
-  background-image:url("./assets/ui-v89-6/action_bubble_idle_96.png")!important;
+  background-image:url("./assets/ui-v89-4/need_cue_idle_96.png")!important;
   background-size:100% 100%!important;
   background-position:0 0!important;
  }
