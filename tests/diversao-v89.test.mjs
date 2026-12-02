@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {V89_KEYS,renderV89Menu,stopV89} from '../web/diversao-v89.js';
-import {createSave,canPlay,MIN_ENERGY_TO_PLAY,validateSave} from '../web/core.js';
+import {createSave,hatch,canPlay,MIN_ENERGY_TO_PLAY,validateSave} from '../web/core.js';
 const src=(p)=>readFile(resolve(import.meta.dirname,'..',p),'utf8');
 
 test('V89 menu shows exactly three interactive games; old game menu stays hidden',()=>{
@@ -26,7 +26,7 @@ test('V89 entry permitted at low energy, gameplay still protects 30% threshold',
  assert.match(app,/panel\.innerHTML=renderV89Menu\(\)/);
  assert.match(app,/event\.target\.closest\('\[data-v89\]'\)/);
  assert.match(app,/stopV89\(\);\s*stopGaze\(\)/);
- const save=createSave(1700000000000);save.phase='baby';save.needs.energy=20;
+ const save=hatch(createSave(1700000000000),1700000000000).save;save.needs.energy=20;
  assert.equal(canPlay(save),false);
  assert.ok(validateSave(save),'legacy save should be valid with 20% energy');
  save.needs.energy=MIN_ENERGY_TO_PLAY;
