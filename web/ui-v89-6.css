@@ -25,19 +25,41 @@
  background:url("./assets/ui-v89-6/action_bubble_idle_96.png") no-repeat 0 0/100% 100%;
  image-rendering:pixelated;pointer-events:none;
 }
-#world-effect .v896-effect-icon{
+#world #world-effect .v896-effect-icon{
  display:block;position:absolute;
- width:48px;height:48px;
- left:50%;top:49%;
+ width:48px;height:48px;left:50%;top:49%;
  transform:translate(-50%,-50%);
- background:var(--v896-effect-idle) no-repeat 0 0 / 100% 100%;
+ /* Somente dentro dos balões: os NOVOS ícones V89.6.
+    Botões e animações do painel continuam V88, sem qualquer override. */
+ background-image:url("./assets/ui-v89-6/needs_idle_8rows.png");
+ background-repeat:no-repeat;
+ background-size:100% 800%;
+ background-position:0 var(--v896-row,0%);
  image-rendering:pixelated;
 }
-#world-effect.show .v896-effect-icon{
- /* Ações reutilizam os mesmos seis quadros V88 já aprovados, não um novo atlas. */
- background-image:var(--v896-effect-click);
- background-size:600% 100%;
- animation:ui-v88-click 595ms step-end 1 both;
+#world #world-effect.show .v896-effect-icon{
+ background-image:url("./assets/ui-v89-6/needs_clique_6x8.png");
+ background-size:600% 800%;
+ animation:v897-balloon-icon-click 595ms step-end 1 both;
+}
+@keyframes v897-balloon-icon-click{
+ 0%,16.65%{background-position:0% var(--v896-row,0%)}
+ 16.67%,33.32%{background-position:20% var(--v896-row,0%)}
+ 33.34%,49.99%{background-position:40% var(--v896-row,0%)}
+ 50%,66.65%{background-position:60% var(--v896-row,0%)}
+ 66.67%,83.32%{background-position:80% var(--v896-row,0%)}
+ 83.34%,100%{background-position:100% var(--v896-row,0%)}
+}
+/* Pedido em destaque na direita do palco, sem seguir o pet. */
+#world > #need-cue.need-cue{
+ top:12px!important;right:12px!important;left:auto!important;
+ z-index:12;
+}
+#world > #need-cue.need-cue .need-cue-icon{
+ background-image:url("./assets/ui-v89-6/needs_idle_8rows.png")!important;
+ background-repeat:no-repeat!important;
+ background-size:100% 800%!important;
+ background-position:0 var(--v896-row,0%)!important;
 }
 #world #world-effect.world-effect.show{
  animation:v896-action-bloom 1.45s ease-out 1 both!important;
@@ -120,53 +142,53 @@
   background-size:100% 100%!important;
   background-position:0 0!important;
  }
- #world-effect.show .v896-effect-icon{
+ #world #world-effect.show .v896-effect-icon{
   animation:none!important;
-  background-image:var(--v896-effect-idle)!important;
-  background-size:100% 100%!important;
-  background-position:0 0!important;
+  background-image:url("./assets/ui-v89-6/needs_idle_8rows.png")!important;
+  background-size:100% 800%!important;
+  background-position:0 var(--v896-row,0%)!important;
  }
 }
 .paused #world-effect.show,.paused #world-effect.show *{
  animation-play-state:paused!important;
 }
 
-#world-effect[data-care-effect="food"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/comida.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/comida_clique_6frames.png");
+#world-effect[data-care-effect="food"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="food"] .need-cue-icon{
+ --v896-row:0%;
 }
 
-#world-effect[data-care-effect="water"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/agua.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/agua_clique_6frames.png");
+#world-effect[data-care-effect="water"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="water"] .need-cue-icon{
+ --v896-row:14.28571%;
 }
 
-#world-effect[data-care-effect="bath"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/banho.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/banho_clique_6frames.png");
+#world-effect[data-care-effect="bath"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="clean"] .need-cue-icon{
+ --v896-row:28.57143%;
 }
 
-#world-effect[data-care-effect="potty"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/banheiro.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/banheiro_clique_6frames.png");
+#world-effect[data-care-effect="potty"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="potty"] .need-cue-icon{
+ --v896-row:42.85714%;
 }
 
-#world-effect[data-care-effect="sleep"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/sono.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/sono_clique_6frames.png");
+#world-effect[data-care-effect="sleep"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="energy"] .need-cue-icon{
+ --v896-row:57.14286%;
 }
 
-#world-effect[data-care-effect="love"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/carinho.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/carinho_clique_6frames.png");
+#world-effect[data-care-effect="love"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="affection"] .need-cue-icon{
+ --v896-row:71.42857%;
 }
 
-#world-effect[data-care-effect="play"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/diversao.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/diversao_clique_6frames.png");
+#world-effect[data-care-effect="play"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="fun"] .need-cue-icon{
+ --v896-row:85.71429%;
 }
 
-#world-effect[data-care-effect="injection"]{
- --v896-effect-idle:url("./assets/ui-v88/idle_48/saude.png");
- --v896-effect-click:url("./assets/ui-v88/clique_48/saude_clique_6frames.png");
+#world-effect[data-care-effect="injection"] .v896-effect-icon,
+#world > #need-cue[data-cue-need="health"] .need-cue-icon{
+ --v896-row:100%;
 }
