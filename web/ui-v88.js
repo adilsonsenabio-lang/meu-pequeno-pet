@@ -2,6 +2,8 @@
 // Camada visual progressiva: não substitui handlers existentes, saves nem botões.
 // Cada clique reproduz seis quadros uma vez (~595ms), então retorna ao idle.
 const CARE=Object.freeze({food:'comida',water:'agua',bath:'banho',potty:'banheiro',sleep:'sono',love:'carinho',play:'diversao',injection:'saude'});
+// Ícones próprios dos três cômodos, derivados da arte original aprovada.
+const ROOM_ICONS=Object.freeze({garden:'jardim',bedroom:'quarto',kitchen:'cozinha'});
 const BUTTON=Object.freeze({
  'parents-open':'configuracoes','album-open':'album','outfit-open':'roupinhas',
  'shoes-open':'sapatinhos','area-open':'mapa','activity-open':'diversao',
@@ -11,7 +13,8 @@ const BUTTON=Object.freeze({
  'room-close':'voltar','area-close':'voltar','toy-close':'voltar'
 });
 const IDS=new Set(['agua','album','banheiro','banho','carinho','comida','configuracoes',
- 'crescimento','diversao','mapa','roupinhas','sapatinhos','saude','sono','toque','voltar']);
+ 'crescimento','diversao','mapa','roupinhas','sapatinhos','saude','sono','toque','voltar',
+ 'jardim','quarto','cozinha']);
 const TIMERS=new WeakMap();
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 function iconFor(button){
@@ -22,6 +25,8 @@ function iconFor(button){
  if(button.id&&BUTTON[button.id])return BUTTON[button.id];
  // O controle Acenar é criado dinamicamente em renderArea e usa data-object.
  if(button.dataset.object==='wave')return 'toque';
+ // Botões do seletor de cômodos usam data-area (não data-action-group).
+ if(button.dataset.area)return ROOM_ICONS[button.dataset.area]||null;
  if(button.dataset.actionGroup==='fun')return 'diversao';
  if(button.dataset.actionGroup==='style')return 'roupinhas';
  return null;

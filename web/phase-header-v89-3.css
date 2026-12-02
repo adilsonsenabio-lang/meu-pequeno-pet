@@ -1,0 +1,80 @@
+/* V89.3 — Alteração 3/4: a fase de crescimento deixa de ocupar uma faixa
+   entre o cenário e as necessidades. Indicador compacto sob o título.
+   Apenas aparência e posição: IDs e lógica de evolução permanecem. */
+.game-header .brand{
+  flex:1 1 auto;
+  min-width:0;
+  gap:8px;
+}
+.game-header .brand-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  min-width:0;
+  gap:3px;
+}
+.game-header .brand-title{
+  display:block;
+  white-space:nowrap;
+  line-height:1.13;
+}
+.game-header #phase-line.phase-line{
+  display:inline-flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex:0 0 auto;
+  gap:6px;
+  height:27px;
+  min-height:0;
+  max-width:100%;
+  margin:0;
+  padding:1px 7px;
+  border:1px solid #b5a5b5;
+  border-radius:9px;
+  background:#fff7f2b9;
+  box-shadow:none;
+  color:#554957;
+  text-shadow:none;
+  font-size:clamp(10px,2.8vw,12px);
+  font-weight:900;
+  line-height:1;
+}
+.game-header #phase-line[hidden]{display:none!important}
+.game-header #phase-name{
+  display:block;
+  max-width:min(31vw,140px);
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.game-header #growth-dots.growth-dots{
+  display:flex;
+  flex:0 0 25px;
+  min-width:25px;
+  width:25px;
+  height:23px;
+  justify-content:center;
+  align-items:center;
+  gap:0;
+}
+.game-header #growth-dots .growth-charm{
+  width:24px;
+  height:22px;
+  min-width:0;
+  min-height:0;
+  border-width:1px;
+  border-radius:6px;
+  box-shadow:none;
+}
+.game-header #growth-dots .growth-charm svg{
+  display:block;
+  width:23px;
+  height:21px;
+}
+@media(max-width:350px){
+  .game-header .brand{gap:6px}
+  .game-header .brand-copy{gap:2px}
+  .game-header #phase-line.phase-line{height:25px;padding:1px 5px;gap:4px}
+}
