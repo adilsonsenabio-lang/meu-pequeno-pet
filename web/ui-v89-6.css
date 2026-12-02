@@ -52,7 +52,7 @@
 }
 /* Pedido em destaque na direita do palco, sem seguir o pet. */
 #world > #need-cue.need-cue{
- top:12px!important;right:12px!important;left:auto!important;
+ top:12px!important;right:0!important;left:auto!important;
  z-index:12;
 }
 #world > #need-cue.need-cue .need-cue-icon{
