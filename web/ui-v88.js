@@ -16,28 +16,47 @@ const TIMERS=new WeakMap();
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 function iconFor(button){
  if(button.dataset.care)return CARE[button.dataset.care]||null;
+ // Os indicadores de necessidades usam data-need-indicator (não data-care).
+ if(button.dataset.needIndicator)return CARE[button.dataset.needIndicator]||null;
+ // Os IDs de Álbum, Roupinhas e Sapatinhos precedem o agrupamento 'style'.
+ if(button.id&&BUTTON[button.id])return BUTTON[button.id];
  if(button.dataset.actionGroup==='fun')return 'diversao';
  if(button.dataset.actionGroup==='style')return 'roupinhas';
- return BUTTON[button.id]||null;
+ return null;
 }
 function decorate(button){
- if(!(button instanceof HTMLButtonElement))return;
+ const isNeed=button.matches?.('#needs-dashboard .need-indicator');
+ if(!(button instanceof HTMLButtonElement)&&!isNeed)return;
  const key=iconFor(button);
  if(!key||!IDS.has(key)||button.dataset.uiV88===key)return;
- if(button.dataset.uiV88)return; // nunca duplicar ícone no mesmo botão
+ if(button.dataset.uiV88)return; // não duplicar no mesmo botão
  const icon=document.createElement('span');
  icon.className='ui-v88-icon';
  icon.setAttribute('aria-hidden','true');
  icon.style.setProperty('--v88-idle',`url("./assets/ui-v88/idle_48/${key}.png")`);
  icon.style.setProperty('--v88-click',`url("./assets/ui-v88/clique_48/${key}_clique_6frames.png")`);
- button.insertBefore(icon,button.firstChild);
+ if(isNeed){
+  // Mantém a estrutura de nome, barra e expressão do painel.
+  const slot=button.querySelector('.need-symbol');
+  if(!slot)return;
+  slot.replaceChildren(icon);
+ }else{
+  button.insertBefore(icon,button.firstChild);
+  // O texto "×" era mostrado sob o novo ícone de voltar.
+  if(['area-close','room-close','album-close','activity-close','wardrobe-close','toy-close'].includes(button.id)){
+   for(const node of button.childNodes){
+    if(node.nodeType===3&&node.textContent.trim()==='×')node.textContent='';
+   }
+  }
+ }
  button.dataset.uiV88=key;
  button.classList.add('ui-v88-ready');
 }
 function decorateIn(root){
  if(root.nodeType!==1)return;
- if(root.matches?.('button'))decorate(root);
- for(const b of root.querySelectorAll?.('button')||[])decorate(b);
+ const selector='button, #needs-dashboard .need-indicator';
+ if(root.matches?.(selector))decorate(root);
+ for(const item of root.querySelectorAll?.(selector)||[])decorate(item);
 }
 function start(){
  decorateIn(document.body);
