@@ -41,6 +41,13 @@ async function testSize(width,height){
   await snapshot(page,width+'-menu');
   await clickReal(page,'#activity-panel [data-v89="bolhas"]');
   check('Bolhas inicia',await page.locator('#mini-targets.v89-active [data-v89-pop]').count()===5);
+  const area=await page.evaluate(()=>{
+    const pet=document.querySelector('#pet-wrap').getBoundingClientRect();
+    const bottom=document.querySelector('#mini-targets .v89-bottom').getBoundingClientRect();
+    return {petBottom:pet.bottom,toolbarTop:bottom.top};
+  });
+  report.petClearance=Math.round(area.toolbarTop-area.petBottom);
+  check('Pet não está escondido pela barra inferior',area.petBottom<area.toolbarTop-2);
   await snapshot(page,width+'-bolhas');
   for(let i=0;i<5;i++)await clickReal(page,'[data-v89-pop="'+i+'"]');
   check('Todas as bolhas foram estouradas',await page.locator('[data-v89-pop]').count()===0);
