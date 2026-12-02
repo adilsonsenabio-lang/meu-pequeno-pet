@@ -35,3 +35,25 @@ jobs:
       - name: Suite histórica (informativa; baseline tem falhas anteriores)
         continue-on-error: true
         run: npm test
+
+      - name: Buscar main para comparação da suíte histórica
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: baseline
+      - name: Comparar número de falhas com a baseline da main
+        shell: bash
+        run: |
+          python3 baseline/scripts/generate_v8429.py
+          python3 baseline/scripts/update_sw.py
+          ( cd baseline && npm test > /tmp/baseline.log 2>&1 ) || true
+          npm test > /tmp/integrated.log 2>&1 || true
+          base_fail=$(grep -E '^# fail ' /tmp/baseline.log | tail -1 | awk '{print $3}')
+          integrated_fail=$(grep -E '^# fail ' /tmp/integrated.log | tail -1 | awk '{print $3}')
+          echo "Falhas históricas: main=$base_fail; integração=$integrated_fail"
+          test -n "$base_fail" && test -n "$integrated_fail"
+          if [ "$integrated_fail" -gt "$base_fail" ]; then
+            echo "::error::A integração adicionou falhas à suíte histórica."
+            exit 1
+          fi
+          echo "A integração não ampliou a quantidade de falhas históricas."
