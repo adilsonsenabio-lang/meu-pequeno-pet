@@ -5,6 +5,7 @@ on:
       - integration/album-v87-icones-v88-1
       - fix/album-v87-ui-v88-bugs-20261201
       - fix/diversao-botao-acessivel-energia-20261201
+      - fix/icone-acenar-v88-4
   workflow_dispatch:
 permissions:
   contents: read
