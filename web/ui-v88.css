@@ -45,3 +45,9 @@ button.ui-v88-ready:is(#area-close,#room-close,#album-close,#activity-close,#war
  }
 }
 .paused #needs-dashboard button.ui-v88-ready.ui-v88-playing .need-symbol>.ui-v88-icon{animation-play-state:paused!important}
+
+/* Acenar: utiliza o ícone V88.1 'toque', com as mesmas seis poses de clique.
+   O botão antigo continua responsável por wavePet() e sua zona de toque. */
+#area-objects button[data-object="wave"].ui-v88-ready > .ui-v88-icon{
+ width:48px;height:48px;max-width:100%;
+}
