@@ -39,3 +39,6 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 
 ## Produção V0.2.0 — 07/12/2026
 - M1–M3: criador 17 categorias e configuração persistente; regras de oito cuidados adaptadas do original, evolução de estado e migração. 13/13 testes Node PASS. Browser bloqueado; aceite e arte final pendentes. Sem alteração à DOM congelada ou main.
+
+## Produção V0.2.1 — 07/12/2026
+- Acabamento M1–M3: sprites de interface 24×24 RGBA, feedback de higiene e saúde independente do motor, melhorias de ergonomia. 27/27 testes Node PASS, incluindo integração simulada, não navegador. QA real e aprovação pendentes. Base congelada e main preservadas.
