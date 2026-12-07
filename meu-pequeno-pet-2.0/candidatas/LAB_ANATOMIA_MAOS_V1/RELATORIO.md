@@ -14,3 +14,5 @@ Pixel Art Studio V3.4: nova prancha artística gerada, recortada em 12 células 
 ZIP CRC verificado, somente index.html, idêntico ao HTML. Evidências locais: DOM_Lab_Maos_Comparativo_Atlas.png, DOM_Lab_Maos_Comparativo_Pet.png, DOM_Lab_Maos_Aceno.gif, DOM_Lab_Maos_Mobile.png, DOM_Lab_Maos_Auditoria.json. Binários e evidências ainda não enviados ao GitHub. Arquivar originais e relatório após aprovação, conforme AGENTS.md.
 ## Próximo passo
 Avaliar as três famílias comparando original e candidata em 1× e durante gestos. Refinar proporções e anatomia antes de substituir as artes. Sono e banho V2.8.1 seguem pendentes de homologação.
+## Decisão posterior do proprietário — 07/12/2026
+Três novas famílias aceitas provisoriamente para prosseguir. Integração real na candidata V2.8.2, sem homologar todo o laboratório nem declarar anatomia definitiva. Arquivos binários do estudo ainda pendentes de transferência.
