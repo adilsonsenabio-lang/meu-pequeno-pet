@@ -30,3 +30,10 @@ html,body{height:auto!important;min-height:100%;overflow:auto!important;backgrou
 @media(max-height:780px){#game-actions .pixel-icon{width:24px;height:24px}#game-actions button{min-height:52px}}@media(max-height:620px){#game-actions button{min-height:48px}}
 /* V0.2.2 — canvas buffer independent of pet size and world position. */
 #game-world .stage canvas#modified{left:var(--pet-x,50%);top:var(--pet-ground,93.5666667%);width:var(--pet-buffer-size,180%);height:var(--pet-buffer-size,180%);max-width:none;max-height:none;transform:translate(-50%,var(--pet-anchor-y,-66.2037037%));transform-origin:0 0;object-fit:contain;image-rendering:pixelated;pointer-events:none}
+/* V0.2.3: more visible scenery without shrinking the pet or moving its ground anchor.
+   The reference pixel scale retains the previous viewport caps, separately from the scene. */
+#game-world{width:min(100%,48dvh)}
+#pet-game[data-screen=creator] #game-world{width:min(100%,44dvh)}
+#game-world .stage canvas#modified{width:min(var(--pet-buffer-size,180%),75.6dvh);height:min(var(--pet-buffer-size,180%),75.6dvh)}
+#pet-game[data-screen=creator] #game-world .stage canvas#modified{width:min(var(--pet-buffer-size,180%),57.6dvh);height:min(var(--pet-buffer-size,180%),57.6dvh)}
+@media(max-height:620px){#game-world{width:min(100%,46dvh)}#pet-game[data-screen=creator] #game-world{width:min(100%,42dvh)}#game-world .stage canvas#modified{width:min(var(--pet-buffer-size,180%),68.4dvh);height:min(var(--pet-buffer-size,180%),68.4dvh)}#pet-game[data-screen=creator] #game-world .stage canvas#modified{width:min(var(--pet-buffer-size,180%),54dvh);height:min(var(--pet-buffer-size,180%),54dvh)}}

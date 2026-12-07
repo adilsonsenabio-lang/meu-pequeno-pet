@@ -1,3 +1,13 @@
+# Candidata V0.2.3 — proporções e área visível
+
+- Padrão dos braços 115%, pernas 120%; controles de comprimento e restauração respeitam novos valores. Migração única do save anterior: valores de comprimento exatamente 100% são tratados como padrão antigo; outros valores ficam intactos. Nome, necessidades, nascimento e demais peças preservados. Sem exclusão de save.
+- A antiga linha de chão 142 limitava o comprimento das pernas; módulo de produção acrescenta o espaço necessário elevando tronco/cabeça em conjunto em relação aos pés, sem redimensioná-los. Âncora de cenário e escala por pixel preservadas. Canvas interno continua 432×432, área visível ampliada; exportação canônica 576×576 e idle 3456×576 mantidas. Limites físicos e anatômicos não são infinitos.
+- Cabeçalho exibe V0.2.3. Interface geral M2 ainda pendente.
+
+## QA
+27/27 regressões Node, teste anterior de encaixes (540 orelhas, 540 chifres, 90 topetes), buffer/âncora simulado PASS; novo teste da migração, reset e geometria dos atlas originais PASS (amostra de braço inicial 26→30 px, perna 30→36 px; tronco invariável, chão respeitado). Não é medição de todos os atlas ou animações finais. Browser/Android e aceitação visual pendentes. M4 bloqueada.
+
+## Histórico anterior
 # Meu Pequeno Pet 2.0 — candidata V0.2.2 (encaixes M2)
 
 ## Correções solicitadas após OWNER_TEST V0.2.1 (12/14)

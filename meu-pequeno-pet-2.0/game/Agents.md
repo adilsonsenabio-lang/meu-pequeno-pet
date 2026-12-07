@@ -4,3 +4,5 @@ Base homologada DOM V2.8.4; não modificar arte, paletas, âncoras ou scripts in
 Encaixes M2: orelhas laterais atrás do cabelo; chifres na frente do cabelo, atrás do chapéu, respeitar aberturas; topete de ave elevado. Teste node test-head-fit.cjs.
 
 Canvas de execução 432×432, escala visual e âncora de chão preservadas; exportações continuam 576×576/3456×576. Não reduzir anatomia nem recentralizar pet para ajustar o buffer.
+
+V0.2.3: padrões de comprimento 115/120, migração única somente dos antigos valores 100, preservar save e âncora. Área visível independente da escala. Não homologar sem OWNER_TEST.
