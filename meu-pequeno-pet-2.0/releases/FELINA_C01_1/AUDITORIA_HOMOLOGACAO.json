@@ -1,0 +1,37 @@
+{
+  "version": "C01.1",
+  "date": "2026-12-07",
+  "ownerApproval": "aprovado",
+  "scope": "tronco frontal Felina, artístico",
+  "files": [
+    {
+      "name": "Felina_Sprint1_C01_1_Android.zip",
+      "bytes": 497544,
+      "sha256": "1b667ecdd5f494a1d6e318cf3495ef88f01eef6ec2048b2e6367b3fe49adc2f5",
+      "blob": "67f648c4038240d8c2603cf0084c00ab16a3dab1",
+      "entries": 1
+    },
+    {
+      "name": "Felina_Sprint1_C01_1_Sprites.zip",
+      "bytes": 1451890,
+      "sha256": "9e0b64af940ed60fa52d43082bbc651415253ebd3556f1b349d4b16ea6185609",
+      "blob": "74814c6afc385b013d3b41674192743a92181d0d",
+      "entries": 12
+    }
+  ],
+  "crc": "PASS",
+  "androidRootOnly": true,
+  "htmlIdentical": true,
+  "htmlSha256": "690d265e28607be6a156fe8368a6aedd7f3cc13dc181b8083b5af3a2d654dc5d",
+  "sprite": {
+    "width": 200,
+    "height": 275,
+    "mode": "RGBA",
+    "sha256": "ed41495c67168aca6bde33c439ae2aeb7be568e0ca3583617a8dcb28fcc85e93"
+  },
+  "browser": "not tested",
+  "androidPhysical": "not confirmed",
+  "dynamic": "pending",
+  "mainBefore": "77e5cc26ee22ca0bc94d43a2ceaa191897666d95",
+  "previousHead": "5d7222745e9cf8808da6922cb411ca4eaab7756e"
+}
