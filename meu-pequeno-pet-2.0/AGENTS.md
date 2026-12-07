@@ -22,3 +22,6 @@ DOM + EPI, 17 categorias homologadas; canvas lógico 288×288, pixel art nearest
 
 ## Privacidade
 Repositório público: registrar apenas contexto técnico relevante, decisões e instruções de projeto. Não copiar chats completos, dados pessoais, segredos ou credenciais.
+
+## Nova direção anatômica aprovada — 07/12/2026
+O proprietário aprovou a prancha conceitual rosa com três famílias completas (felina, humanoide e dragão) e explicitamente determinou preservar todo o Meu Pequeno Pet 2.0 produzido até V0.2.3, usando o novo molde. Trata-se de substituição artística incremental dentro de M2, não reinício de projeto, laboratório ou nova base de engenharia. Preservar M1/M3, as 17 categorias, lógica de cuidado e save, encaixes existentes, DOM+EPI, escala/âncora e contratos de exportação. Reconstruir cabeça e tronco comuns, braços/mãos de três dedos e pernas/pés coerentes com cada família; manter contorno, volume, expressão e reflexos da referência. Revalidar acessórios e animações, e preservar dados personalizados por migração não destrutiva. Não confundir aprovação da prancha com homologação de sprites, integração ou candidata. Referência binária e reconstrução modular ainda pendentes de registro/entrega nesta etapa. M4 permanece bloqueada; main e DOM V2.8.4 congelada intocadas.
