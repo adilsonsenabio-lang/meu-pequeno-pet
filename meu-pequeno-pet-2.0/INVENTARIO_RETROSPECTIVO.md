@@ -1,0 +1,6 @@
+# Inventário retrospectivo — 07/12/2026
+Backup local recuperado: Meu_Pequeno_Pet_2_0_Backup_Historico_Completo.zip (67.559.087 bytes, 535 entradas, CRC íntegro). Contém 61 ZIPs originais de laboratório, 54 HTMLs originais e 3 HTMLs extraídos, além de artes, relatórios, evidências e inventário. Todos os 57 ZIPs DOM encontrados individualmente passaram CRC nesta sessão.
+## Etapas catalogadas
+Laboratorio_V1, Olhos_V1, Laboratorio_V2, Pernas_V2_Sprites, DOM_Bracos64_Lab; DOM V1, V1.1, V1.2, V1.3, V1.4, V1.5, V1.6, V1.7, V1.8, V1.9, V1.10, V1.10.1–V1.10.5, V1.11, V1.12, V1.13, V1.13.1–V1.13.6, V1.14, V1.14.1, V1.15, V1.15.2, V1.16, V1.17, V1.17.1, V1.18, V1.18.1–V1.18.4, V1.19, V2.0, V2.1, V2.2, V2.3, V2.3 CORRIGIDO, V2.4, V2.4.1–V2.4.4, V2.5, V2.6, V2.6.1, V2.6.2, V2.7.
+## Transferência
+PENDENTE: os binários locais e HTMLs ainda não foram enviados ao GitHub. O conector disponível não aceita caminho de arquivo local para upload. Não confundir este inventário com arquivamento efetivo. Recuperar o backup e extrair sua pasta meu-pequeno-pet-2.0 na branch exclusiva, preservar documentos atuais e verificar hashes. ZIPs V1.2 e V1.3 não localizados; HTMLs existem. Preservar pacotes legados sem alterações. V2.7 continua candidata, não homologada.
