@@ -1,0 +1,12 @@
+# DOM V2.8.2 — Cuidados refinados e mãos provisórias
+07/12/2026. Candidata para homologação; V2.7 permanece última release homologada. Proprietário aprovou provisoriamente as três famílias novas do laboratório de anatomia e solicitou integração, depois polimento de banho/sono. Confirmou as pranchas conceituais como direção visual, não como sprites finais.
+## Implementação
+Base: laboratório de anatomia V1 (V2.8.1). Novos braços 3–5 disponíveis como padrão, modelo felino inicial; estilos legados 0–2 preservados no código e ocultos no seletor comum. Nenhum atlas novo substitui outros recursos. Sono: solas de sprites direcionais aprovadas projetadas para frente e ligeiramente para fora, mãos no colo, olhos fechados e respiração. Calçados calculados pela mesma geometria das pernas. Despertar: transição para postura em pé. Banho: mãos articuladas alternadamente, espuma na borda, gesto de respingo e expressão, banheira reaproveitada. Ações anteriores e 17 categorias mantidas. Pranchas são referência artística, não o raster usado na montagem.
+## QA real
+Chromium: 33/33 quadros de 11 modos anteriores iguais ao laboratório de anatomia com o mesmo estilo novo; 135 renderizações (3 famílias de mãos × 5 pernas × 3 modos × 3 instantes), sem pixels na borda externa; 7/7 exportações idle 3456×576 idênticas em repouso/sono/banho/despertar, sem alteração do estado temporal durante exportação pausada; 17 abas, zero erros JS observados. ZIP CRC OK, só index.html, igual ao HTML. Inspeção de quadros renderizados. Telas simuladas 412×915 e 320×568. Não testado Android físico, nem todas as combinações, nem sistema de necessidades. A pose sentada e o banho ainda dependem de aprovação artística; não equivalem pixel a pixel às pranchas conceituais. Mãos provisórias, não finais.
+## Entrega local
+| Arquivo | Bytes | SHA-256 |
+|---|---:|---|
+| Meu_Pequeno_Pet_DOM_V2_8_2_Cuidados.html | 2118531 | 7de51fb4d031b6ebdc9945b74b1912201096aa49f181658d7f8da949fb6940de |
+| Meu_Pequeno_Pet_DOM_V2_8_2_Android.zip | 328907 | 98ee25fa87e5aaa90c532131a7ca1cad1b8dc2ffafba05412260ee10a9c25d62 |
+GIFs de sono, despertar e banho, quadros e auditoria JSON entregues localmente. Binários ainda não enviados ao GitHub. Arquivar após aprovação conforme AGENTS.md. O laboratório de mãos V1 tem aprovação provisória do conjunto anatômico, não da release completa; seus binários históricos também continuam pendentes de transferência.
