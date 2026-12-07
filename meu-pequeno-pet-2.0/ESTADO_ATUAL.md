@@ -5,3 +5,6 @@ Por decisão mais recente do proprietário, [DOM V2.8.4 — Banho Livre](release
 Construção independente dentro de game/. [Inventário inicial M0](game/INVENTARIO_ORIGINAL.md) existente; próxima ação: separar persistência e integrar motor V2.8.4 com os recursos aplicáveis do original, depois criação/nascimento e cuidados, cenários, álbum/mascotes, minijogos e QA. Usar Pixel Art Studio V3.4. Main e saves originais intactos.
 ## Limitações
 Android físico pendente; mãos provisórias, 3/4 não perfil completo, banho automático sem toque, sono sentado; integração funcional e auditoria de direitos pendentes. Evidências históricas específicas da V2.8.4 não anexadas nesta entrega. Não confundir testes históricos com validação nova.
+
+## Conferência remota pós-commit
+Commit de arquivamento b38b1e92872dfa42602d69795952fe0792264f2a. ZIP e HTML recuperados via GitHub e comparados byte a byte com os originais (base64 canônico igual): PASS para ambos. Tamanhos e blobs Git conferidos. Main permaneceu 77e5cc26ee22ca0bc94d43a2ceaa191897666d95. Homologação documental e de integridade concluída; Android físico continua pendente.

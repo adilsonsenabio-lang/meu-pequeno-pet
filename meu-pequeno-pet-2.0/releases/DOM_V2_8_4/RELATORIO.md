@@ -12,3 +12,6 @@ O [relatório original](../../candidatas/DOM_V2_8_4/RELATORIO.md) registra 42/42
 
 ## Próxima fase
 M0 inventário e integração independente em game/, persistência isolada, preservar 17 categorias, DOM+EPI, paleta A.1.0, banho livre sem banheira, escala e exportações. Pixel Art Studio V3.4. Não alterar main, saves reais ou publicar. A próxima entrega será do jogo, não laboratório.
+
+## Conferência remota pós-commit
+Commit de arquivamento b38b1e92872dfa42602d69795952fe0792264f2a. ZIP e HTML recuperados via GitHub e comparados byte a byte com os originais (base64 canônico igual): PASS para ambos. Tamanhos e blobs Git conferidos. Main permaneceu 77e5cc26ee22ca0bc94d43a2ceaa191897666d95. Homologação documental e de integridade concluída; Android físico continua pendente.

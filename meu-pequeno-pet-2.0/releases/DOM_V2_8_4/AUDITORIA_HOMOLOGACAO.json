@@ -22,5 +22,11 @@
     "external_script_link_img_refs": 0
   },
   "browser_tests": "not rerun",
-  "physical_android": "not tested"
+  "physical_android": "not tested",
+  "remote_verification": {
+    "archive_commit": "b38b1e92872dfa42602d69795952fe0792264f2a",
+    "zip_byte_equal": true,
+    "html_byte_equal": true,
+    "main_sha": "77e5cc26ee22ca0bc94d43a2ceaa191897666d95"
+  }
 }
