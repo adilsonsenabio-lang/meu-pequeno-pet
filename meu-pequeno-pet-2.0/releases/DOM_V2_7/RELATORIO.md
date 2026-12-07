@@ -18,3 +18,6 @@ Resultados históricos relatados no chat: 168 renderizações sem recorte, 27 re
 Maçã e copo demonstrativos; copo ainda requer refinamento da inclinação; fome/sede ainda não integradas. Testes históricos em Chromium, não Android físico. Os recursos do jogo original serão inventariados e reutilizados no 2.0 independente, sem modificar main.
 ## Próximo passo
 V2.8: dormir, despertar e banho, Pixel Art Studio V3.4. Criar candidata separada, testar e só homologar com aprovação explícita.
+
+## Verificação posterior nesta sessão
+Recuperação dos bytes do ZIP diretamente do GitHub: 303773 bytes, SHA-256 corresponde integralmente à proveniência; diretório central contém uma única entrada index.html. HTML base recuperado localmente e SHA-256 corresponde exatamente à entrega original. Nenhuma substituição dos blobs homologados.

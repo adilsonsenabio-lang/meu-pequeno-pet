@@ -65,6 +65,8 @@ Estados conservadores: aprovação explícita somente onde confirmada na convers
 | DOM_V2_6_2 | Homologada | 1 | 1 | [Relatório](releases/DOM_V2_6_2/RELATORIO.md) |
 | DOM_V2_7 | Homologada | 1 | 1 | [Relatório](releases/DOM_V2_7/RELATORIO.md) |
 
+| DOM_V2_8 | Candidata — arquivos locais pendentes de envio | 0 | 0 | [Relatório](candidatas/DOM_V2_8/RELATORIO.md) |
+
 ## Lacunas
 - ZIPs específicos V1.2 e V1.3 não localizados; HTMLs preservados.
 - A existência de pasta de arte histórica não significa aprovação individual de todos os arquivos.

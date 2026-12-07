@@ -1,0 +1,20 @@
+{
+  "base_sha256": "339241fc4da1094be9ce0ab2e9ec075c304533ecd39d8e003ae003c7b268fc7b",
+  "regression_identical": 33,
+  "idle_exports_identical": 7,
+  "idle_dimensions": [
+    3456,
+    576
+  ],
+  "frames_per_action": {
+    "sleep": 7,
+    "wake": 7,
+    "bath": 16
+  },
+  "renderings_bounds_tested": 120,
+  "border_failures": [],
+  "js_errors": [],
+  "playback": "sleep persists; wake/bath return to idle; auto-start tested",
+  "browser": "Chromium 412x915 and 320x568; not physical Android",
+  "notes": "sleep seated/crouched; bath local editor animation with historical tub art, no world physics or needs integration"
+}
