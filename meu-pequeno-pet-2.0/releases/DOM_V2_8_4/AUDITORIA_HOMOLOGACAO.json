@@ -1,0 +1,26 @@
+{
+  "version": "2.8.4",
+  "date": "2026-12-07",
+  "owner_decision": "base definitiva",
+  "zip": {
+    "bytes": 326211,
+    "sha256": "6d6c01ddb4211acf3c7bb39ddd81aaf46dd870f81e502b332f8b8adc6e0f31ca",
+    "git_blob": "ade791dddcd3bc952e24795d0645f038aa6b36e9"
+  },
+  "html": {
+    "bytes": 2125619,
+    "sha256": "ef4e83e82be9543d769787ad929a6fc55a3d6fef9f29960b25c3d04aef9e4628",
+    "git_blob": "fd945713f39a3b1b1693bd4e1ade60f94d1959ef"
+  },
+  "checks": {
+    "hashes_match_candidate": true,
+    "crc": true,
+    "entries": [
+      "index.html"
+    ],
+    "html_equal": true,
+    "external_script_link_img_refs": 0
+  },
+  "browser_tests": "not rerun",
+  "physical_android": "not tested"
+}

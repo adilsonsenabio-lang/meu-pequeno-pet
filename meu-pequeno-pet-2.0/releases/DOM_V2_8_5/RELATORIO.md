@@ -14,3 +14,6 @@ Relatório da candidata registra 42 regressões idênticas, 128 quadros do banho
 Congelar DOM V2.8.5. Iniciar M0 do jogo independente, com inventário do original e integração incremental do motor. Não modificar main, saves reais ou publicação. Preservar conteúdos aplicáveis mediante validação e separar material de terceiros/familiar do comercial. A próxima aprovação será de uma versão do jogo, não de um laboratório.
 
 [Relatório histórico da candidata](../../candidatas/DOM_V2_8_5/RELATORIO.md).
+
+## Retificação posterior — 07/12/2026
+O proprietário determinou retomar a V2.8.4. Esta release fica preservada como histórico; não é a base ativa. Ver [V2.8.4](../DOM_V2_8_4/RELATORIO.md).

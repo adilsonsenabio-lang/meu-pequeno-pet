@@ -2,7 +2,7 @@
 
 115 arquivos de laboratório originais: 61 ZIPs e 54 HTMLs. Três HTMLs adicionais extraídos byte a byte de ZIPs sem cópia standalone idêntica. Duplicatas preservadas. Todos os 61 ZIPs passaram CRC; pacotes antigos com arquivos adicionais não foram alterados.
 
-Estados conservadores: aprovação explícita somente onde confirmada na conversa disponível. V1.19 consolida as 17 categorias; versões históricas não são novas bases de produção. V2.7 última homologação.
+Estados conservadores: aprovação explícita somente onde confirmada na conversa disponível. V1.19 consolida as 17 categorias; versões históricas não são novas bases de produção. V2.8.4 é a base definitiva por decisão mais recente do proprietário.
 
 | Versão | Estado | ZIPs | HTMLs (inclui extraídos) | Relatório |
 |---|---|---:|---:|---|
@@ -67,7 +67,8 @@ Estados conservadores: aprovação explícita somente onde confirmada na convers
 
 | DOM_V2_8 | Candidata — arquivos locais pendentes de envio | 0 | 0 | [Relatório](candidatas/DOM_V2_8/RELATORIO.md) |
 
-| DOM_V2_8_5 | Homologada — base congelada | 1 | 1 | [Relatório](releases/DOM_V2_8_5/RELATORIO.md) |
+| DOM_V2_8_4 | Homologada — base congelada | 1 | 1 | [Relatório](releases/DOM_V2_8_4/RELATORIO.md) |
+| DOM_V2_8_5 | Histórica — anteriormente homologada, não é base | 1 | 1 | [Relatório](releases/DOM_V2_8_5/RELATORIO.md) |
 
 ## Lacunas
 - ZIPs específicos V1.2 e V1.3 não localizados; HTMLs preservados.

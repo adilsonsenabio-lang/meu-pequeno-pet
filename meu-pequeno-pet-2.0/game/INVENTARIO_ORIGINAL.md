@@ -16,3 +16,6 @@ Código identificado: web/core.js (necessidades/estado), web/storage.js e native
 
 ## Arquitetura proposta
 Jogo separado dentro de game/, estado e chave de armazenamento próprios, motor DOM congelado referenciado por hash, interface infantil com ícones, recursos do original reaproveitados por manifesto de proveniência. Não copiar o save do original. Desenvolvimento incremental: criação/nascimento e cuidados; cenários e eventos; álbum e mascotes; minijogos; progressão e comercial; teste físico. Arte: preservar A e proporções, efeitos separados, PNG alpha, nearest-neighbor. Revisar conteúdos de terceiros e familiares antes de distribuir. M0 não é homologação de jogo jogável.
+
+## Base de produção ratificada
+DOM V2.8.4, Banho Livre, conforme decisão mais recente do proprietário e release verificada. Não importar o banho mágico V2.8.5. M0 inventário inicial já registrado; integração ainda pendente.

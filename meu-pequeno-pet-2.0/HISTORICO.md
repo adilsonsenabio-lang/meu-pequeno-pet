@@ -30,3 +30,6 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 ## Encerramento do laboratório — 07/12/2026
 - V2.8.1–2.8.4: refinamentos de sono/banho, mãos provisórias, paleta A suavizada, braços harmonizados, retirada da banheira.
 - V2.8.5: banho mágico com nuvem companheira e oito sprites, aprovada explicitamente; ZIP/HTML originais arquivados. Base congelada. Fase seguinte: jogo independente.
+
+## Retificação da base — 07/12/2026
+- O proprietário escolheu continuar com V2.8.4 e forneceu o ZIP e HTML originais. Ambos coincidem com os SHA-256 da candidata, CRC e igualdade de HTML PASS. V2.8.4 é a base definitiva; V2.8.5 permanece histórica, sem ser usada no jogo. Laboratório encerrado.
