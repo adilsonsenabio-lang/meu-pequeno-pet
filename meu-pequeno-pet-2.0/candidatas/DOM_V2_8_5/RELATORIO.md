@@ -17,3 +17,5 @@ Chromium 412×915 e 320×568: 42/42 renderizações das outras ações idêntica
 GIF, quadros e prints entregues localmente. Binários não transferidos ao GitHub nesta candidata; arquivar originais conforme AGENTS.md após aprovação. Última release integralmente arquivada segue V2.7.
 ## Próximo passo
 Homologação pelo proprietário, arquivamento verificado, congelar laboratório e começar o jogo independente com reaproveitamento dos recursos aplicáveis do original.
+## Validação complementar da entrega exata
+Reexecutada sobre o HTML/ZIP acima: 78/78 comparações de ações anteriores (3 famílias, 13 modos, 2 instantes), 128/128 amostras do banho (incluindo pet com roupa e chapéu), cinco exportações idênticas e 17 abas. GIF capturado na interface real em 48 amostras de 100 ms (não significa 48 poses independentes). Auditoria complementar local: DOM_V2_8_5_Auditoria.json, 2375 bytes, SHA-256 d3aed5c4b81339f5dd4774b466aeebe9a64b43613ee78f72a2cab7b94eed1546. GIF real SHA-256 75b94b07cdabe7e818dc07aff4f3f7d3ab8ab45684abd995ad6fec2ea5ffc6fe. HTML e ZIP continuam com os hashes originais, CRC e igualdade reconfirmados. Sem Android físico.
