@@ -1,0 +1,6 @@
+# Candidata de produção 0.1.0 — primeira integração
+Data: 07/12/2026. Base DOM V2.8.4 homologada. Abra index.html em servidor local ou navegador que permita os arquivos JS/CSS locais. Não é APK. Não há chamada de rede externa intencional.
+
+Implementado: interface separada da ferramenta técnica, nascimento, nome, seleção de paleta homologada, seis indicadores de necessidades, comandos comer/beber/banho/dormir/acordar/carinho/dançar ligados às ações do motor, salvamento exclusivo. Interface usa cenário de referência da própria DOM. Decisões temporárias: emojis de UI e ovo; seis necessidades iniciais; taxas de necessidades inspiradas nos valores do core.js original, não uma migração integral. Nenhum sprite novo. Criador completo de 17 categorias, UI pixel art final, áudio, cenários, álbum, minijogos, evolução, saúde e banheiro pendentes.
+
+Validação: SHA-256 da origem e CRC do ZIP original conferidos; sintaxe JS da integração verificada por Node. Chromium bloqueou tanto navegação file:// quanto localhost por política administrativa; não há teste funcional ou visual realizado. Não declarar candidata aprovada. Ação de cuidado deve ser verificada em aparelho real, incluindo término da animação, reload, não duplicação de ações e isolamento do save.

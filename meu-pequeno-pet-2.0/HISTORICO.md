@@ -33,3 +33,6 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 
 ## Retificação da base — 07/12/2026
 - O proprietário escolheu continuar com V2.8.4 e forneceu o ZIP e HTML originais. Ambos coincidem com os SHA-256 da candidata, CRC e igualdade de HTML PASS. V2.8.4 é a base definitiva; V2.8.5 permanece histórica, sem ser usada no jogo. Laboratório encerrado.
+
+## Início de produção — 07/12/2026
+- Candidata 0.1.0 de código: shell de jogo, motor DOM V2.8.4, nascimento, cuidados iniciais e chave de save própria. Validação estática PASS, teste de navegador bloqueado. Não é nova versão de laboratório nem homologação.

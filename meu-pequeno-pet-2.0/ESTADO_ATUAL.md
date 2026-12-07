@@ -8,3 +8,6 @@ Android físico pendente; mãos provisórias, 3/4 não perfil completo, banho au
 
 ## Conferência remota pós-commit
 Commit de arquivamento b38b1e92872dfa42602d69795952fe0792264f2a. ZIP e HTML recuperados via GitHub e comparados byte a byte com os originais (base64 canônico igual): PASS para ambos. Tamanhos e blobs Git conferidos. Main permaneceu 77e5cc26ee22ca0bc94d43a2ceaa191897666d95. Homologação documental e de integridade concluída; Android físico continua pendente.
+
+## Produção — candidata 0.1.0
+Primeira integração de código em [game/](game/README_CANDIDATA.md): motor V2.8.4 preservado, interface de nascimento e seis cuidados ligados ao motor, armazenamento isolado. JS e scripts inline verificados por Node; CRC do pacote de desenvolvimento PASS. Execução Chromium bloqueada por política administrativa (file:// e localhost); não homologar candidata nem afirmar QA funcional. Próxima etapa: QA funcional, integração do criador completo e reaproveitamento dos recursos originais. Sem APK ou publicação.
