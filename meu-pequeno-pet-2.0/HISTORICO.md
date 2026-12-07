@@ -14,7 +14,7 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 | V2.5 | Caminhada frontal e salto/pouso | Aprovada |
 | V2.6–2.6.1 | Corrida, cauda e asas sincronizadas; orientação 3/4 experimental | Corrida V2.6.1 aprovada |
 | V2.6.2 | Caminhada direcional 3/4 com profundidade e passadas refinadas | Aprovada |
-| V2.7 | Comer e beber, objetos provisórios | Aguardando homologação |
+| V2.7 | Comer e beber, objetos provisórios | Aprovada em 07/12/2026 |
 
 ## Decisões do proprietário
 - Não integrar o 2.0 ao original; criar jogo separado reaproveitando tudo que for aplicável.
