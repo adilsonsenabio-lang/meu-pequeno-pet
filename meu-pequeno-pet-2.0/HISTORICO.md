@@ -42,3 +42,6 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 
 ## Produção V0.2.1 — 07/12/2026
 - Acabamento M1–M3: sprites de interface 24×24 RGBA, feedback de higiene e saúde independente do motor, melhorias de ergonomia. 27/27 testes Node PASS, incluindo integração simulada, não navegador. QA real e aprovação pendentes. Base congelada e main preservadas.
+
+## OWNER_TEST V0.2.1 — 07/12/2026
+Resultado comunicado pelo proprietário: 12 PASS / 2 FAIL. M1 3/3: abertura, aparência após reload, animações. M2 2/4: 17 categorias e nascimento PASS; encaixe das peças e interface bonita/intuitiva FAIL. M3 7/7: comer/beber, banho, dormir/acordar, carinho/dança, banheiro, saúde, indicadores PASS. Aceite parcial dos testes, não homologação integral da candidata. Android físico não confirmado. Não reabrir laboratório, não alterar a DOM congelada nem repetir todos os testes como primeira ação. Prioridade: reproduzir falhas M2 com evidência de combinações e captura de tela; revisar adaptador e interface, corrigir apenas o necessário e executar regressões de M1/M3. M4 bloqueada. Nenhuma causa específica foi confirmada ainda.
