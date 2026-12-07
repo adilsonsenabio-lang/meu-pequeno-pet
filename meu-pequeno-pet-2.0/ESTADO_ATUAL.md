@@ -15,3 +15,6 @@ Jogo independente; original intacto. Reaproveitar sistemas, cenários, objetos, 
 
 ## Piloto cromático em avaliação
 [PAL-PET V1.0.0](candidatas/PAL_PET_V1_0_0/RELATORIO.md): comparação A/B por material com 3 pets, 6 poses, 16/16/18 cores por pet e 30/30/32 por cena enxuta. Não é padrão nem alteração do DOM. Fundo enxuto apresentou faixas; avaliar pet no fundo original antes de decidir. HTML/ZIP locais e hashes registrados, binários ainda não arquivados. V2.8.2 permanece pendente de homologação.
+
+## Encerramento do laboratório — direção aprovada
+Proprietário rejeitou redução cromática drástica (PAL-PET V1.0.0), prefere A com brilho sutilmente reduzido. Prancha conceitual aprovada; pediu apenas aproximar cor do braço à do tronco. [V2.8.3 — harmonia final](candidatas/DOM_V2_8_3/RELATORIO.md): candidata funcional entregue, três famílias de braços harmonizadas, 117 pares de renderizações e cinco exportações idle validados. Binários locais pendentes de transferência. Após homologação explícita e arquivo verificado, congelar laboratório e iniciar o jogo independente, inventariar recursos do original e produzir sprites/conteúdo. Não prolongar experimentos de paleta. V2.7 segue última release arquivada.
