@@ -1,5 +1,5 @@
 # Histórico técnico — recuperação inicial do chat
-Registro retrospectivo das decisões e entregas relatadas na conversa; não constitui confirmação independente de integridade dos arquivos. Binários antigos ainda pendentes de recuperação e arquivamento.
+Registro retrospectivo das decisões e entregas relatadas na conversa; não constitui confirmação independente de integridade dos arquivos. O acervo recuperado está em [CATALOGO.md](CATALOGO.md); as exceções de formato estão no [inventário retrospectivo](INVENTARIO_RETROSPECTIVO.md).
 
 | Versão | Evolução | Homologação registrada |
 |---|---|---|

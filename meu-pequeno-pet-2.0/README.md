@@ -4,6 +4,8 @@ Vertente independente do jogo original. Catálogo de versões homologadas, docum
 - [Protocolo obrigatório](AGENTS.md)
 - [Estado atual](ESTADO_ATUAL.md)
 - [Histórico de desenvolvimento](HISTORICO.md)
+- [Catálogo dos laboratórios](CATALOGO.md)
+- [Inventário retrospectivo e exceções](INVENTARIO_RETROSPECTIVO.md)
 
 Cada aprovação deve gerar uma pasta em releases/DOM_Vx_y_z/ contendo o ZIP de teste original, RELATORIO.md e evidências disponíveis. O ZIP Android contém apenas index.html. Não confundir uma versão aprovada com uma versão efetivamente arquivada.
 

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Meu Pequeno Pet • DOM V1.10 — Marcas</title>
+<style>
+*{box-sizing:border-box}:root{--ink:#433545;--panel:#4d505d;--pink:#d8c3d0;--cream:#fff2ce} body{margin:0;background:linear-gradient(140deg,#d9c5d2,#f5e7e5);color:var(--ink);font:15px system-ui,sans-serif} main{max-width:1080px;margin:auto;padding:14px} header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;flex-wrap:wrap} h1{font-size:22px;margin:0} .sub{font-size:12px;opacity:.8} .tag{font-size:11px;background:#fff0cb;padding:7px 10px;border:1px solid #bda590;border-radius:10px;white-space:nowrap;font-weight:700} .view{display:grid;grid-template-columns:1fr 1fr;gap:12px} .frame{padding:12px;background:#3c414d;border-radius:24px;box-shadow:0 5px #8a7e87;min-width:0} .frame h2{font-size:13px;margin:0 0 8px;color:#fff;display:flex;justify-content:space-between} .stage{position:relative;aspect-ratio:1;background:linear-gradient(#8cd0ff,#c8f1ff 38%,#8fd86f 40%,#6ac056);border:4px solid #252e37;border-radius:12px;overflow:hidden;display:grid;place-items:center} canvas{width:100%;height:100%;image-rendering:pixelated;display:block} .panel{background:var(--panel);border:2px solid #96929b;color:#fff;border-radius:18px;padding:13px;margin:12px 0} .panel h2{font-size:17px;margin:0 0 10px} .controls{display:grid;grid-template-columns:1fr 1fr;gap:12px} .piece{background:#f7eef3;color:var(--ink);border-radius:13px;padding:13px;min-width:0} .piece h3{margin:0 0 10px;font-size:16px} .control{display:grid;grid-template-columns:1fr auto;gap:3px;margin:10px 0} .control input{grid-column:1/-1;width:100%;accent-color:#9c65bc;min-height:26px;margin:0} .control output{font-variant-numeric:tabular-nums;font-weight:700;color:#774c90} .control label{font-size:13px;font-weight:650} .small{font-size:12px;line-height:1.45} button,select{font:inherit;cursor:pointer;border:1px solid #ad9ba9;border-radius:9px;padding:9px 12px;background:#fbf0f4;color:#44384c;font-weight:650} .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center} .footer{background:#fff7f3;border:1px solid #c3aebd;padding:12px;border-radius:14px;margin:14px 0 8px} .sticky{position:sticky;top:0;z-index:2;background:linear-gradient(180deg,rgba(245,231,229,.96),rgba(245,231,229,.86),rgba(245,231,229,0));padding-top:4px;padding-bottom:10px} @media (max-width: 860px){.view,.controls{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><div><h1>Meu Pequeno Pet</h1><div class="sub">Etapa 08/17 • Marcas faciais e corporais • Pixel Art Studio • DOM V1.10</div></div><div class="tag">HTML + ZIP Android</div></header>
+<div class="sticky"><div class="view"><section class="frame"><h2><span>Pet original</span><span>Sem DOM</span></h2><div class="stage"><canvas id="c1" width="320" height="320"></canvas></div></section><section class="frame"><h2><span>Pet modular</span><span>Com DOM</span></h2><div class="stage"><canvas id="c2" width="320" height="320"></canvas></div></section></div></div>
+<section class="panel"><h2>Marcas faciais e corporais</h2><div class="controls"><div class="piece"><h3>Configuração da peça</h3>
+<div class="control"><label for="style">Estilo</label><select id="style"><option value="sardas_bochechas">Sardas e bochechas</option><option value="listras_felinas">Listras felinas</option><option value="manchas_dalmatas">Manchas dálmatas</option><option value="escamas_dragao">Escamas de dragão</option><option value="marcas_celestiais">Marcas celestiais</option><option value="listras_tigre">Listras de tigre</option></select></div>
+<div class="control"><label for="frameMode">Quadro</label><select id="frameMode"><option value="animar">Animar</option><option value="0">Quadro 1</option><option value="1">Quadro 2</option><option value="2">Quadro 3</option><option value="3">Quadro 4</option></select></div>
+<div class="control"><label for="scale">Tamanho geral</label><output id="scaleOut"></output><input id="scale" type="range" min="40" max="180" value="100"></div>
+<div class="control"><label for="sx">Largura</label><output id="sxOut"></output><input id="sx" type="range" min="50" max="200" value="100"></div>
+<div class="control"><label for="sy">Altura</label><output id="syOut"></output><input id="sy" type="range" min="50" max="200" value="100"></div>
+<div class="control"><label for="x">Posição X</label><output id="xOut"></output><input id="x" type="range" min="-80" max="80" value="0"></div>
+<div class="control"><label for="y">Posição Y</label><output id="yOut"></output><input id="y" type="range" min="-100" max="100" value="0"></div>
+<div class="control"><label for="op">Opacidade</label><output id="opOut"></output><input id="op" type="range" min="20" max="100" value="100"></div>
+<div class="small">Os mesmos filtros atuam nos dois pets ao mesmo tempo. A prévia fica fixa no topo para facilitar a comparação, como no layout aprovado da V1.3.</div></div>
+<div class="piece"><h3>Homologação</h3><div class="row"><button id="btnOk">Aprovado — salvar e avançar</button><button id="btnNo">Desaprovado — corrigir</button></div><p class="small">O botão é apenas visual para fluxo de homologação local. Marcas disponíveis: sardas, listras felinas, manchas dálmatas, escamas de dragão, marcas celestiais e listras de tigre.</p><img src="assets/revisao.png" alt="Prancha" style="width:100%;border-radius:12px;border:1px solid #ccb9c6"></div></div></section>
+<div class="footer"><strong>Entrega:</strong> HTML para computador + ZIP para Android. Esta versão é focada apenas na etapa 08/17 e não altera cenários.</div>
+</main><script>
+const ids=['style','frameMode','scale','sx','sy','x','y','op'];const state={style:'sardas_bochechas',frameMode:'animar',scale:100,sx:100,sy:100,x:0,y:0,op:100}; const imgs={}; const maps={"sardas_bochechas":{sheet:"assets/sardas_bochechas_idle.png",static:"assets/sardas_bochechas.png"},"listras_felinas":{sheet:"assets/listras_felinas_idle.png",static:"assets/listras_felinas.png"},"manchas_dalmatas":{sheet:"assets/manchas_dalmatas_idle.png",static:"assets/manchas_dalmatas.png"},"escamas_dragao":{sheet:"assets/escamas_dragao_idle.png",static:"assets/escamas_dragao.png"},"marcas_celestiais":{sheet:"assets/marcas_celestiais_idle.png",static:"assets/marcas_celestiais.png"},"listras_tigre":{sheet:"assets/listras_tigre_idle.png",static:"assets/listras_tigre.png"}};
+for(const k of Object.keys(maps)){const im=new Image();im.src=maps[k].sheet;imgs[k]=im;}
+for(const id of ids){const el=document.getElementById(id);el.addEventListener('input',()=>{state[id]=el.value; updateOutputs(); drawAll();});}
+function updateOutputs(){for(const id of ['scale','sx','sy','x','y','op'])document.getElementById(id+'Out').textContent=document.getElementById(id).value+(id==='op'?'%':'');}
+updateOutputs();
+function drawPet(ctx,dom){const w=ctx.canvas.width,h=ctx.canvas.height;ctx.clearRect(0,0,w,h);
+// sky extras
+ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(35,38,30,12);ctx.fillRect(210,42,40,14);
+ctx.fillStyle='#2f7347';ctx.fillRect(0,240,w,80);
+// tree
+ctx.fillStyle='#8d5c44';ctx.fillRect(40,170,18,50);ctx.fillStyle='#67b650';ctx.fillRect(28,150,44,36);
+// pet body
+ctx.save();ctx.translate(w/2+ (dom?0:0), h/2+20);
+ctx.fillStyle='#ff95c4';ctx.strokeStyle='#1b2130';ctx.lineWidth=4;
+ctx.beginPath();ctx.ellipse(0,45,42,48,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+ctx.beginPath();ctx.ellipse(0,-15,54,50,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+// simple ears/horns shapes
+ctx.fillStyle='#ffd045';ctx.fillRect(-30,-58,12,22);ctx.fillRect(18,-58,12,22);ctx.strokeRect(-30,-58,12,22);ctx.strokeRect(18,-58,12,22);
+// limbs
+ctx.fillStyle='#ff95c4';ctx.fillRect(-40,26,12,36);ctx.strokeRect(-40,26,12,36);ctx.fillRect(28,26,12,36);ctx.strokeRect(28,26,12,36);ctx.fillRect(-22,86,18,14);ctx.strokeRect(-22,86,18,14);ctx.fillRect(4,86,18,14);ctx.strokeRect(4,86,18,14);
+// eyes
+ctx.fillStyle='#fff';ctx.fillRect(-20,-24,14,18);ctx.fillRect(6,-24,14,18);ctx.strokeRect(-20,-24,14,18);ctx.strokeRect(6,-24,14,18);ctx.fillStyle='#222';ctx.fillRect(-14,-18,4,7);ctx.fillRect(12,-18,4,7);
+// mouth and chest star
+ctx.fillStyle='#e38aac';ctx.fillRect(-8,-2,16,8);ctx.strokeRect(-8,-2,16,8);ctx.fillStyle='#ffd046';ctx.beginPath();ctx.moveTo(0,18);ctx.lineTo(6,28);ctx.lineTo(16,30);ctx.lineTo(8,38);ctx.lineTo(10,48);ctx.lineTo(0,42);ctx.lineTo(-10,48);ctx.lineTo(-8,38);ctx.lineTo(-16,30);ctx.lineTo(-6,28);ctx.closePath();ctx.fill();ctx.stroke();
+// overlay mark
+const im=imgs[state.style]; if(im && im.complete){const fw=im.width/4, fh=im.height; let f=0; if(state.frameMode==='animar'){f=Math.floor(Date.now()/260)%4;} else f=parseInt(state.frameMode,10)||0; const scale=state.scale/100; const sx=state.sx/100; const sy=state.sy/100; const dw=fw*0.22*scale*sx; const dh=fh*0.22*scale*sy; ctx.globalAlpha=state.op/100; ctx.drawImage(im,fw*f,0,fw,fh,-dw/2+parseInt(state.x),-8-dh/2+parseInt(state.y),dw,dh); ctx.globalAlpha=1; }
+ctx.restore();
+}
+function drawAll(){drawPet(document.getElementById('c1').getContext('2d'),false);drawPet(document.getElementById('c2').getContext('2d'),true); requestAnimationFrame(drawAll);}
+drawAll();
+</script></body></html>

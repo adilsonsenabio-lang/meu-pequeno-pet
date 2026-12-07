@@ -1,0 +1,99 @@
+{
+  "regressions_equal": 27,
+  "regressions_total": 27,
+  "idle_exports_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "dimensions": [
+    3456,
+    576
+  ],
+  "auto": [
+    [
+      {
+        "mode": "eat",
+        "time": 449.89999999999964,
+        "playing": true
+      },
+      {
+        "mode": "legacy",
+        "playing": false
+      }
+    ],
+    [
+      {
+        "mode": "drink",
+        "time": 450.03399999999965,
+        "playing": true
+      },
+      {
+        "mode": "legacy",
+        "playing": false
+      }
+    ]
+  ],
+  "errors": [],
+  "custom": {
+    "tests": 168,
+    "edge": 0,
+    "visible": 132,
+    "missing": 0,
+    "state": 168
+  },
+  "custom_errors": [],
+  "asset_comparisons": [
+    [
+      "DATA",
+      true
+    ],
+    [
+      "EYES",
+      true
+    ],
+    [
+      "MOUTHS",
+      true
+    ],
+    [
+      "SNOUT_ART",
+      true
+    ],
+    [
+      "ARM_ART",
+      true
+    ],
+    [
+      "LEG_ART",
+      true
+    ],
+    [
+      "TAIL_ART",
+      true
+    ],
+    [
+      "WING_ART",
+      true
+    ],
+    [
+      "HAT_ART",
+      true
+    ],
+    [
+      "SHOE_ART",
+      true
+    ],
+    [
+      "CLOTH_ART",
+      true
+    ],
+    [
+      "ACC_ART",
+      true
+    ]
+  ]
+}

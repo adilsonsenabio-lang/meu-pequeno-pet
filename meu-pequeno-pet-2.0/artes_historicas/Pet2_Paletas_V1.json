@@ -1,0 +1,83 @@
+{
+  "name": "Ninobit Pet 2.0 — pele e pelagem",
+  "source": "Paletas originais; rosa de referência do laboratório aprovado.",
+  "roles": [
+    "sombra profunda",
+    "sombra",
+    "base",
+    "luz",
+    "brilho"
+  ],
+  "palettes": [
+    {
+      "name": "Rosa original",
+      "colors": [
+        "#A52C69",
+        "#E9278C",
+        "#FC64B5",
+        "#FD9DCF",
+        "#FEE4F1"
+      ]
+    },
+    {
+      "name": "Azul céu",
+      "colors": [
+        "#35548E",
+        "#367BC7",
+        "#69AAEF",
+        "#A1D3F7",
+        "#E4F3FF"
+      ]
+    },
+    {
+      "name": "Lilás",
+      "colors": [
+        "#62428D",
+        "#8C57C8",
+        "#B58AEB",
+        "#D4B8F7",
+        "#F3E8FF"
+      ]
+    },
+    {
+      "name": "Menta",
+      "colors": [
+        "#276B63",
+        "#35A68D",
+        "#72CFB5",
+        "#ACEBD6",
+        "#E4FAF1"
+      ]
+    },
+    {
+      "name": "Mel",
+      "colors": [
+        "#996024",
+        "#D58F28",
+        "#F2BB58",
+        "#FFDA92",
+        "#FFF1C7"
+      ]
+    },
+    {
+      "name": "Caramelo",
+      "colors": [
+        "#704438",
+        "#AA694B",
+        "#D29169",
+        "#E9B995",
+        "#FBE5CE"
+      ]
+    },
+    {
+      "name": "Neve",
+      "colors": [
+        "#69748F",
+        "#9CA9C4",
+        "#CCD5E5",
+        "#E4EAF4",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

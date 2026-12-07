@@ -1,0 +1,70 @@
+{
+  "status": "candidato; nao integrado",
+  "cell": [
+    64,
+    64
+  ],
+  "columns": 6,
+  "rows": 1,
+  "frames": 6,
+  "frame_durations_ms": [
+    420,
+    180,
+    160,
+    160,
+    180,
+    360
+  ],
+  "loop": true,
+  "hip_anchor": [
+    32,
+    53
+  ],
+  "neck_anchor_per_frame": [
+    [
+      32,
+      23
+    ],
+    [
+      32,
+      23
+    ],
+    [
+      32,
+      24
+    ],
+    [
+      32,
+      23
+    ],
+    [
+      32,
+      23
+    ],
+    [
+      32,
+      23
+    ]
+  ],
+  "shoulder_anchors_provisional": [
+    [
+      20,
+      30
+    ],
+    [
+      44,
+      30
+    ]
+  ],
+  "alpha": "binary 0/255",
+  "palette": [
+    "#020028",
+    "#e9278c",
+    "#fc64b5",
+    "#fd9dcf",
+    "#fee4f1"
+  ],
+  "palette_source": "cores amostradas da cabeca aprovada",
+  "art_source": "imagem gerada; recorte, alpha binario, escala nearest e mapeamento de paleta",
+  "notes": "encaixes provisorios; barriga e membros em camadas separadas"
+}

@@ -1,0 +1,203 @@
+{
+  "viewports": {
+    "360": {
+      "identical": {
+        "legacy": 6,
+        "idle": 20,
+        "dance": 20
+      },
+      "wave": {
+        "tabs": 17,
+        "styles": [
+          {
+            "style": 0,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 24,
+            "atWaveExtremes": [
+              24,
+              20,
+              24,
+              20,
+              24
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "style": 1,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 25,
+            "atWaveExtremes": [
+              25,
+              21,
+              25,
+              21,
+              25
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "style": 2,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 25,
+            "atWaveExtremes": [
+              25,
+              23,
+              25,
+              23,
+              25
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "quietChannels": true
+      },
+      "errors": []
+    },
+    "412": {
+      "identical": {
+        "legacy": 6,
+        "idle": 20,
+        "dance": 20
+      },
+      "wave": {
+        "tabs": 17,
+        "styles": [
+          {
+            "style": 0,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 24,
+            "atWaveExtremes": [
+              24,
+              20,
+              24,
+              20,
+              24
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "style": 1,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 25,
+            "atWaveExtremes": [
+              25,
+              21,
+              25,
+              21,
+              25
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "style": 2,
+            "frames": 12,
+            "edges": 0,
+            "stable": true,
+            "peakAboveShoulder": 25,
+            "atWaveExtremes": [
+              25,
+              23,
+              25,
+              23,
+              25
+            ],
+            "phase": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "quietChannels": true
+      },
+      "errors": []
+    }
+  },
+  "zip_ok": true,
+  "base_sha256": "5545d5af6bfed7ce7dd42299f5b21c84198c31c811be016c67b7eb24e2235826",
+  "new_sha256": "74433178c77c2e7b7116131dda39b9167ce8a68da26bc939bbd0bded890b8e49"
+}

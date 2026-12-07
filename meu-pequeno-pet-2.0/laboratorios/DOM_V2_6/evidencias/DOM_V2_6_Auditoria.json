@@ -1,0 +1,2145 @@
+{
+  "base_sha256": "4ffe279820acabbdd83694b9b0def700907e7a1e657af589e7345f980b2aa7a4",
+  "old_frames": [
+    [
+      "legacy",
+      0,
+      true
+    ],
+    [
+      "legacy",
+      2,
+      true
+    ],
+    [
+      "legacy",
+      5,
+      true
+    ],
+    [
+      "wave",
+      0,
+      true
+    ],
+    [
+      "wave",
+      340,
+      true
+    ],
+    [
+      "wave",
+      600,
+      true
+    ],
+    [
+      "dance",
+      0,
+      true
+    ],
+    [
+      "dance",
+      340,
+      true
+    ],
+    [
+      "dance",
+      600,
+      true
+    ],
+    [
+      "walk",
+      0,
+      true
+    ],
+    [
+      "walk",
+      340,
+      true
+    ],
+    [
+      "walk",
+      600,
+      true
+    ],
+    [
+      "jump",
+      0,
+      true
+    ],
+    [
+      "jump",
+      340,
+      true
+    ],
+    [
+      "jump",
+      600,
+      true
+    ],
+    [
+      "idle",
+      0,
+      true
+    ],
+    [
+      "idle",
+      340,
+      true
+    ],
+    [
+      "idle",
+      600,
+      true
+    ]
+  ],
+  "new_frames": {
+    "run": [
+      {
+        "p": {
+          "body": 2,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 2,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 0,
+          "lift": 0
+        },
+        "strength": 0,
+        "lift": 0,
+        "t": 0,
+        "bbox": [
+          107,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 3,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 1,
+          "lift": 0
+        },
+        "strength": 0,
+        "lift": 0,
+        "t": 70,
+        "bbox": [
+          106,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 3,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 1,
+          "legR": 1,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 2,
+          "lift": 4
+        },
+        "strength": 0,
+        "lift": 4,
+        "t": 135,
+        "bbox": [
+          106,
+          82,
+          213,
+          203
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 2,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 3,
+          "lift": 7
+        },
+        "strength": 0,
+        "lift": 7,
+        "t": 195,
+        "bbox": [
+          106,
+          81,
+          213,
+          203
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 2,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 2,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 4,
+          "lift": 0
+        },
+        "strength": 0,
+        "lift": 0,
+        "t": 260,
+        "bbox": [
+          107,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 3,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 5,
+          "lift": 0
+        },
+        "strength": 0,
+        "lift": 0,
+        "t": 330,
+        "bbox": [
+          106,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 3,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 1,
+          "legR": 1,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 6,
+          "lift": 4
+        },
+        "strength": 0,
+        "lift": 4,
+        "t": 395,
+        "bbox": [
+          106,
+          82,
+          213,
+          203
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 2,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 7,
+          "lift": 7
+        },
+        "strength": 0,
+        "lift": 7,
+        "t": 455,
+        "bbox": [
+          106,
+          81,
+          213,
+          203
+        ],
+        "edge": false
+      }
+    ],
+    "walkRight": [
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 0,
+          "legR": 1,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 0
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 0,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 0,
+          "legR": 2,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 1
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 125,
+        "bbox": [
+          75,
+          87,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 3,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 2
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 225,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 4,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 0,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 3
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 310,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 1,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 4
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 410,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 2,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 5
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 535,
+        "bbox": [
+          75,
+          87,
+          183,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 3,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 6
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 635,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 4,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 7
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 720,
+        "bbox": [
+          75,
+          88,
+          182,
+          210
+        ],
+        "edge": false
+      }
+    ],
+    "walkLeft": [
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 0,
+          "legR": 1,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 0
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 0,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 0,
+          "legR": 2,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 1
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 125,
+        "bbox": [
+          106,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 3,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 2
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 225,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 4,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 0,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 3
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 310,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 1,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 4
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 410,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 1,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 0,
+          "legL": 2,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 5
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 535,
+        "bbox": [
+          105,
+          87,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 0,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 0,
+          "armR": 1,
+          "legL": 3,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 6
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 635,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      },
+      {
+        "p": {
+          "body": 4,
+          "eyeL": 0,
+          "eyeR": 0,
+          "mouth": 0,
+          "armL": 1,
+          "armR": 0,
+          "legL": 0,
+          "legR": 0,
+          "wingL": 0,
+          "wingR": 0,
+          "tail": 0,
+          "stride": 7
+        },
+        "strength": 1,
+        "lift": 0,
+        "t": 720,
+        "bbox": [
+          106,
+          88,
+          213,
+          210
+        ],
+        "edge": false
+      }
+    ]
+  },
+  "exports": {
+    "legacy-0": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "run-150": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "run-410": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "walkRight-200": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "walkLeft-500": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "wave-500": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    },
+    "dance-700": {
+      "sha256": "3515893afb0abfddfd632b4ef417fe09cbc6002b22580f490995709517a72f0a",
+      "size": [
+        3456,
+        576
+      ]
+    }
+  },
+  "auto": {
+    "legacy-0": {
+      "playing": false,
+      "time": 0,
+      "mode": "legacy"
+    },
+    "run-150": {
+      "playing": true,
+      "time": 150,
+      "mode": "run"
+    },
+    "run-410": {
+      "playing": true,
+      "time": 410,
+      "mode": "run"
+    },
+    "walkRight-200": {
+      "playing": true,
+      "time": 216.5999999999999,
+      "mode": "walkRight"
+    },
+    "walkLeft-500": {
+      "playing": true,
+      "time": 516.8000000000002,
+      "mode": "walkLeft"
+    },
+    "wave-500": {
+      "playing": true,
+      "time": 516.6999999999998,
+      "mode": "wave"
+    },
+    "dance-700": {
+      "playing": true,
+      "time": 716.6000000000004,
+      "mode": "dance"
+    }
+  },
+  "errors": [],
+  "tabs": 17,
+  "zip": [
+    "index.html"
+  ],
+  "custom_frames": [
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 0,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 70,
+      "bounds": [
+        106,
+        74,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 135,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 195,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 260,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 330,
+      "bounds": [
+        106,
+        74,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 395,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "run",
+      "t": 455,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 0,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 125,
+      "bounds": [
+        75,
+        74,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 225,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 310,
+      "bounds": [
+        75,
+        74,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 410,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 535,
+      "bounds": [
+        75,
+        74,
+        182,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 635,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkRight",
+      "t": 720,
+      "bounds": [
+        75,
+        74,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 0,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 125,
+      "bounds": [
+        106,
+        74,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 225,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 310,
+      "bounds": [
+        106,
+        74,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 410,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 535,
+      "bounds": [
+        105,
+        74,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 635,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 0,
+      "mode": "walkLeft",
+      "t": 720,
+      "bounds": [
+        106,
+        74,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 0,
+      "bounds": [
+        107,
+        72,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 70,
+      "bounds": [
+        106,
+        72,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 135,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 195,
+      "bounds": [
+        106,
+        66,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 260,
+      "bounds": [
+        107,
+        72,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 330,
+      "bounds": [
+        106,
+        72,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 395,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "run",
+      "t": 455,
+      "bounds": [
+        106,
+        66,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 0,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 125,
+      "bounds": [
+        75,
+        72,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 225,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 310,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 410,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 535,
+      "bounds": [
+        75,
+        72,
+        182,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 635,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkRight",
+      "t": 720,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 0,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 125,
+      "bounds": [
+        106,
+        72,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 225,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 310,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 410,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 535,
+      "bounds": [
+        105,
+        72,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 635,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 1,
+      "mode": "walkLeft",
+      "t": 720,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 0,
+      "bounds": [
+        107,
+        72,
+        212,
+        210
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 70,
+      "bounds": [
+        104,
+        72,
+        212,
+        210
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 135,
+      "bounds": [
+        106,
+        68,
+        212,
+        205
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 195,
+      "bounds": [
+        106,
+        65,
+        212,
+        203
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 260,
+      "bounds": [
+        107,
+        72,
+        212,
+        210
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 330,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 395,
+      "bounds": [
+        106,
+        68,
+        212,
+        205
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "run",
+      "t": 455,
+      "bounds": [
+        106,
+        65,
+        212,
+        203
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 0,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 125,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 225,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 310,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 410,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 535,
+      "bounds": [
+        75,
+        72,
+        183,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 635,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkRight",
+      "t": 720,
+      "bounds": [
+        75,
+        72,
+        181,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 0,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 125,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 225,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 310,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 410,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 535,
+      "bounds": [
+        104,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 635,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 2,
+      "mode": "walkLeft",
+      "t": 720,
+      "bounds": [
+        106,
+        72,
+        212,
+        210
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 0,
+      "bounds": [
+        107,
+        74,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 70,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 135,
+      "bounds": [
+        106,
+        69,
+        212,
+        204
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 195,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 260,
+      "bounds": [
+        107,
+        74,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 330,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 395,
+      "bounds": [
+        106,
+        69,
+        212,
+        204
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "run",
+      "t": 455,
+      "bounds": [
+        106,
+        68,
+        212,
+        202
+      ],
+      "strength": 0,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 0,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 125,
+      "bounds": [
+        75,
+        73,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 225,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 310,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 410,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 535,
+      "bounds": [
+        75,
+        73,
+        182,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 635,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkRight",
+      "t": 720,
+      "bounds": [
+        75,
+        75,
+        181,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 0,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 125,
+      "bounds": [
+        106,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 225,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 310,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 410,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 535,
+      "bounds": [
+        105,
+        73,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 635,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    },
+    {
+      "pet": 3,
+      "mode": "walkLeft",
+      "t": 720,
+      "bounds": [
+        106,
+        75,
+        212,
+        209
+      ],
+      "strength": 1,
+      "edge": false
+    }
+  ],
+  "custom_exports": [
+    {
+      "mode": "legacy",
+      "hash": "85463b7ced656e6e8f9e9452935128f087137a1721440bfebc6c350437bb890c",
+      "size": [
+        3456,
+        576
+      ],
+      "pre": {
+        "time": 0,
+        "playing": false
+      },
+      "post": {
+        "time": 0,
+        "playing": false
+      }
+    },
+    {
+      "mode": "run",
+      "hash": "85463b7ced656e6e8f9e9452935128f087137a1721440bfebc6c350437bb890c",
+      "size": [
+        3456,
+        576
+      ],
+      "pre": {
+        "time": 233.38400000000001,
+        "playing": true
+      },
+      "post": {
+        "time": 416.6840000000002,
+        "playing": true
+      }
+    },
+    {
+      "mode": "walkRight",
+      "hash": "85463b7ced656e6e8f9e9452935128f087137a1721440bfebc6c350437bb890c",
+      "size": [
+        3456,
+        576
+      ],
+      "pre": {
+        "time": 222.79999999996517,
+        "playing": true
+      },
+      "post": {
+        "time": 406.0999999999649,
+        "playing": true
+      }
+    },
+    {
+      "mode": "walkLeft",
+      "hash": "85463b7ced656e6e8f9e9452935128f087137a1721440bfebc6c350437bb890c",
+      "size": [
+        3456,
+        576
+      ],
+      "pre": {
+        "time": 220.59999999998854,
+        "playing": true
+      },
+      "post": {
+        "time": 437.29999999998836,
+        "playing": true
+      }
+    }
+  ],
+  "extra_errors": []
+}

@@ -1,0 +1,83 @@
+{
+  "legacy_equal_frames": 6,
+  "categories": 17,
+  "idle": {
+    "unique": 17,
+    "frames": 20,
+    "cuts": 0,
+    "stateRestored": true,
+    "median_ms": 7.35,
+    "distinct_channels": {
+      "body": 6,
+      "eyeL": 3,
+      "eyeR": 3,
+      "mouth": 6,
+      "armL": 3,
+      "armR": 3,
+      "legL": 1,
+      "legR": 1,
+      "wingL": 4,
+      "wingR": 4,
+      "tail": 4
+    }
+  },
+  "wave": {
+    "unique": 18,
+    "frames": 20,
+    "cuts": 0,
+    "stateRestored": true,
+    "median_ms": 6.6,
+    "distinct_channels": {
+      "body": 6,
+      "eyeL": 6,
+      "eyeR": 6,
+      "mouth": 6,
+      "armL": 1,
+      "armR": 4,
+      "legL": 1,
+      "legR": 1,
+      "wingL": 4,
+      "wingR": 4,
+      "tail": 4
+    }
+  },
+  "dance": {
+    "unique": 19,
+    "frames": 20,
+    "cuts": 0,
+    "stateRestored": true,
+    "median_ms": 6.8,
+    "distinct_channels": {
+      "body": 6,
+      "eyeL": 6,
+      "eyeR": 6,
+      "mouth": 6,
+      "armL": 4,
+      "armR": 4,
+      "legL": 4,
+      "legR": 4,
+      "wingL": 4,
+      "wingR": 4,
+      "tail": 4
+    }
+  },
+  "playback_ms": 649.9340000000002,
+  "pause_stable": true,
+  "reset_mode": "legacy",
+  "reset_equal_frames": 6,
+  "errors": [],
+  "zip_ok": true,
+  "isolated_channels_at_fixed_body": {
+    "eyes": 3,
+    "mouth": 6,
+    "arms": 6,
+    "legs": 4,
+    "wings": 4,
+    "tail": 2,
+    "disabled_equal": true
+  },
+  "extra_errors": [],
+  "base_sha256": "4e2c469fcd5e93eeb69aca4af2f2a0cd31aece0be291279387b9ec4f24274f29",
+  "new_sha256": "5545d5af6bfed7ce7dd42299f5b21c84198c31c811be016c67b7eb24e2235826",
+  "notes": "Pilotos frontais com poses existentes; sem novas sprites; tempos de renderização isolada no Chromium, não FPS real."
+}

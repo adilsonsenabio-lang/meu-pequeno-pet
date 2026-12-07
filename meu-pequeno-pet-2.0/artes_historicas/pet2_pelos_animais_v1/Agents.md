@@ -1,0 +1,1 @@
+Preservar peças aprovadas, comparar DOM e convencional com filtros sincronizados. PNG RGBA 64x64, atlas 256x64, 4 poses. Não alterar cenários nem integrar ao APK sem aprovação. O tufo felino contém pontas semelhantes a orelhas; testar combinação com orelhas independentes.

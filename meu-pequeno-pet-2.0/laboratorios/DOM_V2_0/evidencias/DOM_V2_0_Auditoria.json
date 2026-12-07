@@ -1,0 +1,4982 @@
+{
+  "summary": {
+    "n": 270,
+    "same": 270,
+    "edge_old": 110,
+    "edge_new": 0,
+    "outside": 0,
+    "old_blocked": 0,
+    "new_blocked": 0,
+    "baseline_same": true,
+    "Cenario_different_pixels": 0,
+    "Zoom_different_pixels": 0
+  },
+  "versions": [
+    {
+      "records": [
+        {
+          "label": "base",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 1,
+          "h": 1638258598,
+          "e": 0,
+          "out": 0,
+          "alpha": 7147,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 2,
+          "h": 3797989949,
+          "e": 0,
+          "out": 0,
+          "alpha": 7355,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 3,
+          "h": 1837494503,
+          "e": 0,
+          "out": 0,
+          "alpha": 7371,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 4,
+          "h": 1433940774,
+          "e": 0,
+          "out": 0,
+          "alpha": 7228,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 5,
+          "h": 3719762441,
+          "e": 0,
+          "out": 0,
+          "alpha": 7126,
+          "hat": null
+        },
+        {
+          "label": "off0-1",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "hat0-1",
+          "i": 0,
+          "h": 3185433960,
+          "e": 0,
+          "out": 0,
+          "alpha": 7001,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 1,
+          "h": 672380246,
+          "e": 6,
+          "out": 0,
+          "alpha": 7129,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 2,
+          "h": 167446108,
+          "e": 6,
+          "out": 0,
+          "alpha": 7455,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 3,
+          "h": 771683415,
+          "e": 6,
+          "out": 0,
+          "alpha": 7487,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 4,
+          "h": 143446288,
+          "e": 0,
+          "out": 0,
+          "alpha": 7380,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 5,
+          "h": 1488993550,
+          "e": 0,
+          "out": 0,
+          "alpha": 7094,
+          "hat": true
+        },
+        {
+          "label": "restore0-1",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "off0-2",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "hat0-2",
+          "i": 0,
+          "h": 1263583100,
+          "e": 7,
+          "out": 0,
+          "alpha": 7567,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 1,
+          "h": 103239031,
+          "e": 7,
+          "out": 0,
+          "alpha": 7629,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 2,
+          "h": 1549562703,
+          "e": 7,
+          "out": 0,
+          "alpha": 7960,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 3,
+          "h": 356360846,
+          "e": 7,
+          "out": 0,
+          "alpha": 7981,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 4,
+          "h": 3461818815,
+          "e": 7,
+          "out": 0,
+          "alpha": 7948,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 5,
+          "h": 375568593,
+          "e": 7,
+          "out": 0,
+          "alpha": 7662,
+          "hat": true
+        },
+        {
+          "label": "restore0-2",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "off1-1",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "hat1-1",
+          "i": 0,
+          "h": 2259023339,
+          "e": 0,
+          "out": 0,
+          "alpha": 7210,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 1,
+          "h": 1486057907,
+          "e": 6,
+          "out": 0,
+          "alpha": 7336,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 2,
+          "h": 1275988766,
+          "e": 6,
+          "out": 0,
+          "alpha": 7604,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 3,
+          "h": 2172479355,
+          "e": 6,
+          "out": 0,
+          "alpha": 7632,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 4,
+          "h": 2245137927,
+          "e": 0,
+          "out": 0,
+          "alpha": 7537,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 5,
+          "h": 2461699158,
+          "e": 0,
+          "out": 0,
+          "alpha": 7290,
+          "hat": true
+        },
+        {
+          "label": "restore1-1",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "off1-2",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "hat1-2",
+          "i": 0,
+          "h": 3588769825,
+          "e": 7,
+          "out": 0,
+          "alpha": 7802,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 1,
+          "h": 3462459077,
+          "e": 7,
+          "out": 0,
+          "alpha": 7866,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 2,
+          "h": 2972416078,
+          "e": 7,
+          "out": 0,
+          "alpha": 8124,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 3,
+          "h": 2181533011,
+          "e": 7,
+          "out": 0,
+          "alpha": 8148,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 4,
+          "h": 1554665085,
+          "e": 7,
+          "out": 0,
+          "alpha": 8121,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 5,
+          "h": 2210379439,
+          "e": 7,
+          "out": 0,
+          "alpha": 7883,
+          "hat": true
+        },
+        {
+          "label": "restore1-2",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "off2-1",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "hat2-1",
+          "i": 0,
+          "h": 4140274028,
+          "e": 0,
+          "out": 0,
+          "alpha": 6996,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 1,
+          "h": 3892220664,
+          "e": 6,
+          "out": 0,
+          "alpha": 7125,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 2,
+          "h": 2215082186,
+          "e": 6,
+          "out": 0,
+          "alpha": 7437,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 3,
+          "h": 3719885565,
+          "e": 6,
+          "out": 0,
+          "alpha": 7477,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 4,
+          "h": 3657466743,
+          "e": 0,
+          "out": 0,
+          "alpha": 7341,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 5,
+          "h": 127067759,
+          "e": 0,
+          "out": 0,
+          "alpha": 7089,
+          "hat": true
+        },
+        {
+          "label": "restore2-1",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "off2-2",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "hat2-2",
+          "i": 0,
+          "h": 2425399984,
+          "e": 7,
+          "out": 0,
+          "alpha": 7533,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 1,
+          "h": 1904896128,
+          "e": 7,
+          "out": 0,
+          "alpha": 7592,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 2,
+          "h": 2642543902,
+          "e": 7,
+          "out": 0,
+          "alpha": 7905,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 3,
+          "h": 2691354192,
+          "e": 7,
+          "out": 0,
+          "alpha": 7946,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 4,
+          "h": 96667391,
+          "e": 7,
+          "out": 0,
+          "alpha": 7875,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 5,
+          "h": 1744383781,
+          "e": 7,
+          "out": 0,
+          "alpha": 7628,
+          "hat": true
+        },
+        {
+          "label": "restore2-2",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "off3-1",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "hat3-1",
+          "i": 0,
+          "h": 2301503123,
+          "e": 0,
+          "out": 0,
+          "alpha": 7064,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 1,
+          "h": 2672052293,
+          "e": 6,
+          "out": 0,
+          "alpha": 7193,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 2,
+          "h": 3096435571,
+          "e": 6,
+          "out": 0,
+          "alpha": 7437,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 3,
+          "h": 4084183849,
+          "e": 6,
+          "out": 0,
+          "alpha": 7512,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 4,
+          "h": 733332101,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 5,
+          "h": 3272482733,
+          "e": 0,
+          "out": 0,
+          "alpha": 7157,
+          "hat": true
+        },
+        {
+          "label": "restore3-1",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "off3-2",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "hat3-2",
+          "i": 0,
+          "h": 2029935435,
+          "e": 7,
+          "out": 0,
+          "alpha": 7638,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 1,
+          "h": 945403200,
+          "e": 7,
+          "out": 0,
+          "alpha": 7700,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 2,
+          "h": 260405082,
+          "e": 7,
+          "out": 0,
+          "alpha": 7911,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 3,
+          "h": 553153970,
+          "e": 7,
+          "out": 0,
+          "alpha": 8015,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 4,
+          "h": 2415175661,
+          "e": 7,
+          "out": 0,
+          "alpha": 7993,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 5,
+          "h": 2998080617,
+          "e": 7,
+          "out": 0,
+          "alpha": 7733,
+          "hat": true
+        },
+        {
+          "label": "restore3-2",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "off4-1",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "hat4-1",
+          "i": 0,
+          "h": 1669182423,
+          "e": 0,
+          "out": 0,
+          "alpha": 7068,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 1,
+          "h": 752727534,
+          "e": 6,
+          "out": 0,
+          "alpha": 7196,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 2,
+          "h": 472102411,
+          "e": 6,
+          "out": 0,
+          "alpha": 7485,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 3,
+          "h": 3619258484,
+          "e": 6,
+          "out": 0,
+          "alpha": 7598,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 4,
+          "h": 1835638819,
+          "e": 0,
+          "out": 0,
+          "alpha": 7392,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 5,
+          "h": 1352461679,
+          "e": 0,
+          "out": 0,
+          "alpha": 7155,
+          "hat": true
+        },
+        {
+          "label": "restore4-1",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "off4-2",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "hat4-2",
+          "i": 0,
+          "h": 2073211788,
+          "e": 7,
+          "out": 0,
+          "alpha": 7651,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 1,
+          "h": 463764581,
+          "e": 7,
+          "out": 0,
+          "alpha": 7715,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 2,
+          "h": 3034536179,
+          "e": 7,
+          "out": 0,
+          "alpha": 7993,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 3,
+          "h": 1183505650,
+          "e": 7,
+          "out": 0,
+          "alpha": 8117,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 4,
+          "h": 3559350111,
+          "e": 7,
+          "out": 0,
+          "alpha": 7970,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 5,
+          "h": 2948004586,
+          "e": 7,
+          "out": 0,
+          "alpha": 7741,
+          "hat": true
+        },
+        {
+          "label": "restore4-2",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "off5-1",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "hat5-1",
+          "i": 0,
+          "h": 172737010,
+          "e": 0,
+          "out": 0,
+          "alpha": 7016,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 1,
+          "h": 4238453836,
+          "e": 6,
+          "out": 0,
+          "alpha": 7145,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 2,
+          "h": 4110583099,
+          "e": 6,
+          "out": 0,
+          "alpha": 7444,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 3,
+          "h": 3405982189,
+          "e": 6,
+          "out": 0,
+          "alpha": 7441,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 4,
+          "h": 3121597818,
+          "e": 0,
+          "out": 0,
+          "alpha": 7372,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 5,
+          "h": 3862469982,
+          "e": 0,
+          "out": 0,
+          "alpha": 7109,
+          "hat": true
+        },
+        {
+          "label": "restore5-1",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "off5-2",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "hat5-2",
+          "i": 0,
+          "h": 3607827462,
+          "e": 7,
+          "out": 0,
+          "alpha": 7581,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 1,
+          "h": 1713719662,
+          "e": 7,
+          "out": 0,
+          "alpha": 7640,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 2,
+          "h": 1312187814,
+          "e": 7,
+          "out": 0,
+          "alpha": 7941,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 3,
+          "h": 3397685913,
+          "e": 7,
+          "out": 0,
+          "alpha": 7894,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 4,
+          "h": 1204238327,
+          "e": 7,
+          "out": 0,
+          "alpha": 7928,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 5,
+          "h": 392098671,
+          "e": 7,
+          "out": 0,
+          "alpha": 7676,
+          "hat": true
+        },
+        {
+          "label": "restore5-2",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "off6-1",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "hat6-1",
+          "i": 0,
+          "h": 1273006434,
+          "e": 0,
+          "out": 0,
+          "alpha": 6972,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 1,
+          "h": 2448614970,
+          "e": 6,
+          "out": 0,
+          "alpha": 7107,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 2,
+          "h": 3819281444,
+          "e": 6,
+          "out": 0,
+          "alpha": 7421,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 3,
+          "h": 4202736042,
+          "e": 6,
+          "out": 0,
+          "alpha": 7471,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 4,
+          "h": 2196077081,
+          "e": 0,
+          "out": 0,
+          "alpha": 7322,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 5,
+          "h": 3476925929,
+          "e": 0,
+          "out": 0,
+          "alpha": 7065,
+          "hat": true
+        },
+        {
+          "label": "restore6-1",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "off6-2",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "hat6-2",
+          "i": 0,
+          "h": 4108782764,
+          "e": 7,
+          "out": 0,
+          "alpha": 7508,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 1,
+          "h": 1222546716,
+          "e": 7,
+          "out": 0,
+          "alpha": 7574,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 2,
+          "h": 182800260,
+          "e": 7,
+          "out": 0,
+          "alpha": 7887,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 3,
+          "h": 2915893607,
+          "e": 7,
+          "out": 0,
+          "alpha": 7943,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 4,
+          "h": 3494587722,
+          "e": 7,
+          "out": 0,
+          "alpha": 7857,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 5,
+          "h": 3933042407,
+          "e": 7,
+          "out": 0,
+          "alpha": 7603,
+          "hat": true
+        },
+        {
+          "label": "restore6-2",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "off7-1",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "hat7-1",
+          "i": 0,
+          "h": 4284003220,
+          "e": 0,
+          "out": 0,
+          "alpha": 7073,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 1,
+          "h": 1013767751,
+          "e": 6,
+          "out": 0,
+          "alpha": 7202,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 2,
+          "h": 1869996323,
+          "e": 6,
+          "out": 0,
+          "alpha": 7509,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 3,
+          "h": 1634321284,
+          "e": 6,
+          "out": 0,
+          "alpha": 7521,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 4,
+          "h": 33851136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7411,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 5,
+          "h": 3438302084,
+          "e": 0,
+          "out": 0,
+          "alpha": 7166,
+          "hat": true
+        },
+        {
+          "label": "restore7-1",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "off7-2",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "hat7-2",
+          "i": 0,
+          "h": 3402828175,
+          "e": 7,
+          "out": 0,
+          "alpha": 7656,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 1,
+          "h": 4106248688,
+          "e": 7,
+          "out": 0,
+          "alpha": 7717,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 2,
+          "h": 218953616,
+          "e": 7,
+          "out": 0,
+          "alpha": 8009,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 3,
+          "h": 3813357485,
+          "e": 7,
+          "out": 0,
+          "alpha": 8023,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 4,
+          "h": 3199903504,
+          "e": 7,
+          "out": 0,
+          "alpha": 7992,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 5,
+          "h": 1065528696,
+          "e": 7,
+          "out": 0,
+          "alpha": 7751,
+          "hat": true
+        },
+        {
+          "label": "restore7-2",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "off8-1",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "hat8-1",
+          "i": 0,
+          "h": 2221585637,
+          "e": 0,
+          "out": 0,
+          "alpha": 7054,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 1,
+          "h": 256390362,
+          "e": 6,
+          "out": 0,
+          "alpha": 7182,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 2,
+          "h": 342346126,
+          "e": 6,
+          "out": 0,
+          "alpha": 7464,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 3,
+          "h": 187416317,
+          "e": 6,
+          "out": 0,
+          "alpha": 7528,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 4,
+          "h": 2551929028,
+          "e": 0,
+          "out": 0,
+          "alpha": 7398,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 5,
+          "h": 820972519,
+          "e": 0,
+          "out": 0,
+          "alpha": 7147,
+          "hat": true
+        },
+        {
+          "label": "restore8-1",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "off8-2",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "hat8-2",
+          "i": 0,
+          "h": 1503431848,
+          "e": 7,
+          "out": 0,
+          "alpha": 7632,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 1,
+          "h": 1537606004,
+          "e": 7,
+          "out": 0,
+          "alpha": 7693,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 2,
+          "h": 3734675889,
+          "e": 7,
+          "out": 0,
+          "alpha": 7969,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 3,
+          "h": 520607367,
+          "e": 7,
+          "out": 0,
+          "alpha": 8044,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 4,
+          "h": 1327186342,
+          "e": 7,
+          "out": 0,
+          "alpha": 7971,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 5,
+          "h": 217879415,
+          "e": 7,
+          "out": 0,
+          "alpha": 7727,
+          "hat": true
+        },
+        {
+          "label": "restore8-2",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "off9-1",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "hat9-1",
+          "i": 0,
+          "h": 1268458907,
+          "e": 0,
+          "out": 0,
+          "alpha": 6975,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 1,
+          "h": 2764550066,
+          "e": 6,
+          "out": 0,
+          "alpha": 7105,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 2,
+          "h": 3305621543,
+          "e": 6,
+          "out": 0,
+          "alpha": 7436,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 3,
+          "h": 3312518713,
+          "e": 6,
+          "out": 0,
+          "alpha": 7471,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 4,
+          "h": 2111773129,
+          "e": 0,
+          "out": 0,
+          "alpha": 7328,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 5,
+          "h": 3183355926,
+          "e": 0,
+          "out": 0,
+          "alpha": 7068,
+          "hat": true
+        },
+        {
+          "label": "restore9-1",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "off9-2",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "hat9-2",
+          "i": 0,
+          "h": 2635546831,
+          "e": 7,
+          "out": 0,
+          "alpha": 7522,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 1,
+          "h": 1672377700,
+          "e": 7,
+          "out": 0,
+          "alpha": 7585,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 2,
+          "h": 1570982,
+          "e": 7,
+          "out": 0,
+          "alpha": 7934,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 3,
+          "h": 2171457217,
+          "e": 7,
+          "out": 0,
+          "alpha": 7951,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 4,
+          "h": 3093467594,
+          "e": 7,
+          "out": 0,
+          "alpha": 7867,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 5,
+          "h": 3650294095,
+          "e": 7,
+          "out": 0,
+          "alpha": 7617,
+          "hat": true
+        },
+        {
+          "label": "restore9-2",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "off10-1",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "hat10-1",
+          "i": 0,
+          "h": 816245741,
+          "e": 0,
+          "out": 0,
+          "alpha": 7049,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 1,
+          "h": 2461842361,
+          "e": 6,
+          "out": 0,
+          "alpha": 7178,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 2,
+          "h": 2204882516,
+          "e": 6,
+          "out": 0,
+          "alpha": 7486,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 3,
+          "h": 3424467688,
+          "e": 6,
+          "out": 0,
+          "alpha": 7488,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 4,
+          "h": 2255783554,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 5,
+          "h": 450484510,
+          "e": 0,
+          "out": 0,
+          "alpha": 7142,
+          "hat": true
+        },
+        {
+          "label": "restore10-1",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "off10-2",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "hat10-2",
+          "i": 0,
+          "h": 1119764400,
+          "e": 7,
+          "out": 0,
+          "alpha": 7627,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 1,
+          "h": 4158481123,
+          "e": 7,
+          "out": 0,
+          "alpha": 7692,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 2,
+          "h": 3374858805,
+          "e": 7,
+          "out": 0,
+          "alpha": 7979,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 3,
+          "h": 2071798409,
+          "e": 7,
+          "out": 0,
+          "alpha": 7971,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 4,
+          "h": 3182941372,
+          "e": 7,
+          "out": 0,
+          "alpha": 7994,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 5,
+          "h": 2970667446,
+          "e": 7,
+          "out": 0,
+          "alpha": 7722,
+          "hat": true
+        },
+        {
+          "label": "restore10-2",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "off11-1",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "hat11-1",
+          "i": 0,
+          "h": 2850900876,
+          "e": 0,
+          "out": 0,
+          "alpha": 7002,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 1,
+          "h": 1633608546,
+          "e": 6,
+          "out": 0,
+          "alpha": 7136,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 2,
+          "h": 2806893083,
+          "e": 6,
+          "out": 0,
+          "alpha": 7457,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 3,
+          "h": 279776682,
+          "e": 6,
+          "out": 0,
+          "alpha": 7480,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 4,
+          "h": 1903805206,
+          "e": 0,
+          "out": 0,
+          "alpha": 7330,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 5,
+          "h": 3250481136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7094,
+          "hat": true
+        },
+        {
+          "label": "restore11-1",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "off11-2",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "hat11-2",
+          "i": 0,
+          "h": 532388038,
+          "e": 7,
+          "out": 0,
+          "alpha": 7576,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 1,
+          "h": 210137903,
+          "e": 7,
+          "out": 0,
+          "alpha": 7643,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 2,
+          "h": 3428014353,
+          "e": 7,
+          "out": 0,
+          "alpha": 7927,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 3,
+          "h": 3804914040,
+          "e": 7,
+          "out": 0,
+          "alpha": 7975,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 4,
+          "h": 1896570304,
+          "e": 7,
+          "out": 0,
+          "alpha": 7888,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 5,
+          "h": 3080758171,
+          "e": 7,
+          "out": 0,
+          "alpha": 7671,
+          "hat": true
+        },
+        {
+          "label": "restore11-2",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "mix0",
+          "i": 0,
+          "h": 1848688704,
+          "e": 0,
+          "out": 0,
+          "alpha": 3378,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 1,
+          "h": 635986422,
+          "e": 0,
+          "out": 0,
+          "alpha": 3556,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 2,
+          "h": 1380936667,
+          "e": 0,
+          "out": 0,
+          "alpha": 3909,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 3,
+          "h": 2246238045,
+          "e": 0,
+          "out": 0,
+          "alpha": 3974,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 4,
+          "h": 2913023539,
+          "e": 0,
+          "out": 0,
+          "alpha": 3538,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 5,
+          "h": 2679891787,
+          "e": 0,
+          "out": 0,
+          "alpha": 3407,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 0,
+          "h": 3955272116,
+          "e": 0,
+          "out": 0,
+          "alpha": 4820,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 1,
+          "h": 3718086167,
+          "e": 0,
+          "out": 0,
+          "alpha": 4917,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 2,
+          "h": 3198549325,
+          "e": 0,
+          "out": 0,
+          "alpha": 5241,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 3,
+          "h": 71562353,
+          "e": 0,
+          "out": 0,
+          "alpha": 5241,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 4,
+          "h": 4198563726,
+          "e": 0,
+          "out": 0,
+          "alpha": 4898,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 5,
+          "h": 2030507733,
+          "e": 0,
+          "out": 0,
+          "alpha": 4856,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 0,
+          "h": 3635640731,
+          "e": 0,
+          "out": 0,
+          "alpha": 5088,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 1,
+          "h": 4057373793,
+          "e": 0,
+          "out": 0,
+          "alpha": 5244,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 2,
+          "h": 2134786881,
+          "e": 0,
+          "out": 0,
+          "alpha": 5436,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 3,
+          "h": 215633519,
+          "e": 0,
+          "out": 0,
+          "alpha": 5403,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 4,
+          "h": 462215639,
+          "e": 0,
+          "out": 0,
+          "alpha": 5203,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 5,
+          "h": 2055966655,
+          "e": 0,
+          "out": 0,
+          "alpha": 5076,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 0,
+          "h": 3784751676,
+          "e": 0,
+          "out": 0,
+          "alpha": 4283,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 1,
+          "h": 2831910778,
+          "e": 0,
+          "out": 0,
+          "alpha": 4439,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 2,
+          "h": 3019406549,
+          "e": 0,
+          "out": 0,
+          "alpha": 4728,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 3,
+          "h": 1877799715,
+          "e": 0,
+          "out": 0,
+          "alpha": 4778,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 4,
+          "h": 1254240649,
+          "e": 0,
+          "out": 0,
+          "alpha": 4366,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 5,
+          "h": 3979406042,
+          "e": 0,
+          "out": 0,
+          "alpha": 4300,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 0,
+          "h": 2881191468,
+          "e": 0,
+          "out": 0,
+          "alpha": 5065,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 1,
+          "h": 2871847362,
+          "e": 0,
+          "out": 0,
+          "alpha": 5109,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 2,
+          "h": 1490628879,
+          "e": 0,
+          "out": 0,
+          "alpha": 5377,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 3,
+          "h": 4108122235,
+          "e": 0,
+          "out": 0,
+          "alpha": 5314,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 4,
+          "h": 696632671,
+          "e": 0,
+          "out": 0,
+          "alpha": 5236,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 5,
+          "h": 3499171418,
+          "e": 0,
+          "out": 0,
+          "alpha": 5023,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 0,
+          "h": 1053199018,
+          "e": 0,
+          "out": 0,
+          "alpha": 4445,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 1,
+          "h": 3885791811,
+          "e": 0,
+          "out": 0,
+          "alpha": 4577,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 2,
+          "h": 4294308488,
+          "e": 0,
+          "out": 0,
+          "alpha": 4873,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 3,
+          "h": 3103817550,
+          "e": 0,
+          "out": 0,
+          "alpha": 4940,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 4,
+          "h": 546547471,
+          "e": 0,
+          "out": 0,
+          "alpha": 4629,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 5,
+          "h": 2676115588,
+          "e": 0,
+          "out": 0,
+          "alpha": 4494,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 0,
+          "h": 1189713712,
+          "e": 0,
+          "out": 0,
+          "alpha": 6824,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 1,
+          "h": 3741062069,
+          "e": 0,
+          "out": 0,
+          "alpha": 6977,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 2,
+          "h": 2799658136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7500,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 3,
+          "h": 3151922709,
+          "e": 0,
+          "out": 0,
+          "alpha": 7247,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 4,
+          "h": 3775527936,
+          "e": 0,
+          "out": 0,
+          "alpha": 6907,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 5,
+          "h": 839454319,
+          "e": 0,
+          "out": 0,
+          "alpha": 6875,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 0,
+          "h": 1961810246,
+          "e": 0,
+          "out": 0,
+          "alpha": 4875,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 1,
+          "h": 3024856449,
+          "e": 0,
+          "out": 0,
+          "alpha": 5039,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 2,
+          "h": 3578629208,
+          "e": 0,
+          "out": 0,
+          "alpha": 5367,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 3,
+          "h": 2810704108,
+          "e": 0,
+          "out": 0,
+          "alpha": 5410,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 4,
+          "h": 3644914925,
+          "e": 0,
+          "out": 0,
+          "alpha": 5033,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 5,
+          "h": 1948328856,
+          "e": 0,
+          "out": 0,
+          "alpha": 4920,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 0,
+          "h": 1768578529,
+          "e": 0,
+          "out": 0,
+          "alpha": 2747,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 1,
+          "h": 2773531783,
+          "e": 0,
+          "out": 0,
+          "alpha": 2870,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 2,
+          "h": 1601925238,
+          "e": 0,
+          "out": 0,
+          "alpha": 3145,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 3,
+          "h": 2954432030,
+          "e": 0,
+          "out": 0,
+          "alpha": 3133,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 4,
+          "h": 2823044610,
+          "e": 0,
+          "out": 0,
+          "alpha": 2862,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 5,
+          "h": 267795235,
+          "e": 0,
+          "out": 0,
+          "alpha": 2775,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 0,
+          "h": 1695884313,
+          "e": 0,
+          "out": 0,
+          "alpha": 3540,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 1,
+          "h": 2196103789,
+          "e": 0,
+          "out": 0,
+          "alpha": 3599,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 2,
+          "h": 3516803261,
+          "e": 0,
+          "out": 0,
+          "alpha": 4033,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 3,
+          "h": 948932337,
+          "e": 0,
+          "out": 0,
+          "alpha": 3988,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 4,
+          "h": 391696833,
+          "e": 0,
+          "out": 0,
+          "alpha": 3674,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 5,
+          "h": 2788064606,
+          "e": 0,
+          "out": 0,
+          "alpha": 3521,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 0,
+          "h": 233176289,
+          "e": 0,
+          "out": 0,
+          "alpha": 3305,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 1,
+          "h": 1654280396,
+          "e": 0,
+          "out": 0,
+          "alpha": 3507,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 2,
+          "h": 4063626690,
+          "e": 0,
+          "out": 0,
+          "alpha": 3774,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 3,
+          "h": 3735481618,
+          "e": 0,
+          "out": 0,
+          "alpha": 3723,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 4,
+          "h": 1896505780,
+          "e": 0,
+          "out": 0,
+          "alpha": 3440,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 5,
+          "h": 1980556482,
+          "e": 0,
+          "out": 0,
+          "alpha": 3313,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 0,
+          "h": 450101974,
+          "e": 0,
+          "out": 0,
+          "alpha": 7155,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 1,
+          "h": 27479206,
+          "e": 6,
+          "out": 0,
+          "alpha": 7188,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 2,
+          "h": 2696046961,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 3,
+          "h": 2536677214,
+          "e": 6,
+          "out": 0,
+          "alpha": 7325,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 4,
+          "h": 1789390590,
+          "e": 0,
+          "out": 0,
+          "alpha": 7278,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 5,
+          "h": 3471326226,
+          "e": 0,
+          "out": 0,
+          "alpha": 7110,
+          "hat": true
+        }
+      ],
+      "tabs": 17,
+      "fails": [],
+      "restore": 24,
+      "restoreFail": 0,
+      "median": 19.5,
+      "p95": 36.300000000046566,
+      "protected": true,
+      "errors": [],
+      "frames360": [
+        {
+          "label": "Quadro 1/6",
+          "width": 144,
+          "height": 144
+        },
+        {
+          "label": "Quadro 2/6",
+          "width": 144,
+          "height": 144
+        },
+        {
+          "label": "Quadro 3/6",
+          "width": 144,
+          "height": 144
+        },
+        {
+          "label": "Quadro 4/6",
+          "width": 144,
+          "height": 144
+        },
+        {
+          "label": "Quadro 5/6",
+          "width": 144,
+          "height": 144
+        },
+        {
+          "label": "Quadro 6/6",
+          "width": 144,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "label": "base",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 1,
+          "h": 1638258598,
+          "e": 0,
+          "out": 0,
+          "alpha": 7147,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 2,
+          "h": 3797989949,
+          "e": 0,
+          "out": 0,
+          "alpha": 7355,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 3,
+          "h": 1837494503,
+          "e": 0,
+          "out": 0,
+          "alpha": 7371,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 4,
+          "h": 1433940774,
+          "e": 0,
+          "out": 0,
+          "alpha": 7228,
+          "hat": null
+        },
+        {
+          "label": "base",
+          "i": 5,
+          "h": 3719762441,
+          "e": 0,
+          "out": 0,
+          "alpha": 7126,
+          "hat": null
+        },
+        {
+          "label": "off0-1",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "hat0-1",
+          "i": 0,
+          "h": 3185433960,
+          "e": 0,
+          "out": 0,
+          "alpha": 7001,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 1,
+          "h": 672380246,
+          "e": 0,
+          "out": 0,
+          "alpha": 7129,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 2,
+          "h": 167446108,
+          "e": 0,
+          "out": 0,
+          "alpha": 7455,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 3,
+          "h": 771683415,
+          "e": 0,
+          "out": 0,
+          "alpha": 7487,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 4,
+          "h": 143446288,
+          "e": 0,
+          "out": 0,
+          "alpha": 7380,
+          "hat": true
+        },
+        {
+          "label": "hat0-1",
+          "i": 5,
+          "h": 1488993550,
+          "e": 0,
+          "out": 0,
+          "alpha": 7094,
+          "hat": true
+        },
+        {
+          "label": "restore0-1",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "off0-2",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "hat0-2",
+          "i": 0,
+          "h": 1263583100,
+          "e": 0,
+          "out": 0,
+          "alpha": 7567,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 1,
+          "h": 103239031,
+          "e": 0,
+          "out": 0,
+          "alpha": 7629,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 2,
+          "h": 1549562703,
+          "e": 0,
+          "out": 0,
+          "alpha": 7960,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 3,
+          "h": 356360846,
+          "e": 0,
+          "out": 0,
+          "alpha": 7981,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 4,
+          "h": 3461818815,
+          "e": 0,
+          "out": 0,
+          "alpha": 7948,
+          "hat": true
+        },
+        {
+          "label": "hat0-2",
+          "i": 5,
+          "h": 375568593,
+          "e": 0,
+          "out": 0,
+          "alpha": 7662,
+          "hat": true
+        },
+        {
+          "label": "restore0-2",
+          "i": 0,
+          "h": 3035050730,
+          "e": 0,
+          "out": 0,
+          "alpha": 6720,
+          "hat": null
+        },
+        {
+          "label": "off1-1",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "hat1-1",
+          "i": 0,
+          "h": 2259023339,
+          "e": 0,
+          "out": 0,
+          "alpha": 7210,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 1,
+          "h": 1486057907,
+          "e": 0,
+          "out": 0,
+          "alpha": 7336,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 2,
+          "h": 1275988766,
+          "e": 0,
+          "out": 0,
+          "alpha": 7604,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 3,
+          "h": 2172479355,
+          "e": 0,
+          "out": 0,
+          "alpha": 7632,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 4,
+          "h": 2245137927,
+          "e": 0,
+          "out": 0,
+          "alpha": 7537,
+          "hat": true
+        },
+        {
+          "label": "hat1-1",
+          "i": 5,
+          "h": 2461699158,
+          "e": 0,
+          "out": 0,
+          "alpha": 7290,
+          "hat": true
+        },
+        {
+          "label": "restore1-1",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "off1-2",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "hat1-2",
+          "i": 0,
+          "h": 3588769825,
+          "e": 0,
+          "out": 0,
+          "alpha": 7802,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 1,
+          "h": 3462459077,
+          "e": 0,
+          "out": 0,
+          "alpha": 7866,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 2,
+          "h": 2972416078,
+          "e": 0,
+          "out": 0,
+          "alpha": 8124,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 3,
+          "h": 2181533011,
+          "e": 0,
+          "out": 0,
+          "alpha": 8148,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 4,
+          "h": 1554665085,
+          "e": 0,
+          "out": 0,
+          "alpha": 8121,
+          "hat": true
+        },
+        {
+          "label": "hat1-2",
+          "i": 5,
+          "h": 2210379439,
+          "e": 0,
+          "out": 0,
+          "alpha": 7883,
+          "hat": true
+        },
+        {
+          "label": "restore1-2",
+          "i": 0,
+          "h": 3673863265,
+          "e": 0,
+          "out": 0,
+          "alpha": 6915,
+          "hat": null
+        },
+        {
+          "label": "off2-1",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "hat2-1",
+          "i": 0,
+          "h": 4140274028,
+          "e": 0,
+          "out": 0,
+          "alpha": 6996,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 1,
+          "h": 3892220664,
+          "e": 0,
+          "out": 0,
+          "alpha": 7125,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 2,
+          "h": 2215082186,
+          "e": 0,
+          "out": 0,
+          "alpha": 7437,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 3,
+          "h": 3719885565,
+          "e": 0,
+          "out": 0,
+          "alpha": 7477,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 4,
+          "h": 3657466743,
+          "e": 0,
+          "out": 0,
+          "alpha": 7341,
+          "hat": true
+        },
+        {
+          "label": "hat2-1",
+          "i": 5,
+          "h": 127067759,
+          "e": 0,
+          "out": 0,
+          "alpha": 7089,
+          "hat": true
+        },
+        {
+          "label": "restore2-1",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "off2-2",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "hat2-2",
+          "i": 0,
+          "h": 2425399984,
+          "e": 0,
+          "out": 0,
+          "alpha": 7533,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 1,
+          "h": 1904896128,
+          "e": 0,
+          "out": 0,
+          "alpha": 7592,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 2,
+          "h": 2642543902,
+          "e": 0,
+          "out": 0,
+          "alpha": 7905,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 3,
+          "h": 2691354192,
+          "e": 0,
+          "out": 0,
+          "alpha": 7946,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 4,
+          "h": 96667391,
+          "e": 0,
+          "out": 0,
+          "alpha": 7875,
+          "hat": true
+        },
+        {
+          "label": "hat2-2",
+          "i": 5,
+          "h": 1744383781,
+          "e": 0,
+          "out": 0,
+          "alpha": 7628,
+          "hat": true
+        },
+        {
+          "label": "restore2-2",
+          "i": 0,
+          "h": 3882941915,
+          "e": 0,
+          "out": 0,
+          "alpha": 7046,
+          "hat": null
+        },
+        {
+          "label": "off3-1",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "hat3-1",
+          "i": 0,
+          "h": 2301503123,
+          "e": 0,
+          "out": 0,
+          "alpha": 7064,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 1,
+          "h": 2672052293,
+          "e": 0,
+          "out": 0,
+          "alpha": 7193,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 2,
+          "h": 3096435571,
+          "e": 0,
+          "out": 0,
+          "alpha": 7437,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 3,
+          "h": 4084183849,
+          "e": 0,
+          "out": 0,
+          "alpha": 7512,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 4,
+          "h": 733332101,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "hat3-1",
+          "i": 5,
+          "h": 3272482733,
+          "e": 0,
+          "out": 0,
+          "alpha": 7157,
+          "hat": true
+        },
+        {
+          "label": "restore3-1",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "off3-2",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "hat3-2",
+          "i": 0,
+          "h": 2029935435,
+          "e": 0,
+          "out": 0,
+          "alpha": 7638,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 1,
+          "h": 945403200,
+          "e": 0,
+          "out": 0,
+          "alpha": 7700,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 2,
+          "h": 260405082,
+          "e": 0,
+          "out": 0,
+          "alpha": 7911,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 3,
+          "h": 553153970,
+          "e": 0,
+          "out": 0,
+          "alpha": 8015,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 4,
+          "h": 2415175661,
+          "e": 0,
+          "out": 0,
+          "alpha": 7993,
+          "hat": true
+        },
+        {
+          "label": "hat3-2",
+          "i": 5,
+          "h": 2998080617,
+          "e": 0,
+          "out": 0,
+          "alpha": 7733,
+          "hat": true
+        },
+        {
+          "label": "restore3-2",
+          "i": 0,
+          "h": 2898370825,
+          "e": 0,
+          "out": 0,
+          "alpha": 6970,
+          "hat": null
+        },
+        {
+          "label": "off4-1",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "hat4-1",
+          "i": 0,
+          "h": 1669182423,
+          "e": 0,
+          "out": 0,
+          "alpha": 7068,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 1,
+          "h": 752727534,
+          "e": 0,
+          "out": 0,
+          "alpha": 7196,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 2,
+          "h": 472102411,
+          "e": 0,
+          "out": 0,
+          "alpha": 7485,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 3,
+          "h": 3619258484,
+          "e": 0,
+          "out": 0,
+          "alpha": 7598,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 4,
+          "h": 1835638819,
+          "e": 0,
+          "out": 0,
+          "alpha": 7392,
+          "hat": true
+        },
+        {
+          "label": "hat4-1",
+          "i": 5,
+          "h": 1352461679,
+          "e": 0,
+          "out": 0,
+          "alpha": 7155,
+          "hat": true
+        },
+        {
+          "label": "restore4-1",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "off4-2",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "hat4-2",
+          "i": 0,
+          "h": 2073211788,
+          "e": 0,
+          "out": 0,
+          "alpha": 7651,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 1,
+          "h": 463764581,
+          "e": 0,
+          "out": 0,
+          "alpha": 7715,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 2,
+          "h": 3034536179,
+          "e": 0,
+          "out": 0,
+          "alpha": 7993,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 3,
+          "h": 1183505650,
+          "e": 0,
+          "out": 0,
+          "alpha": 8117,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 4,
+          "h": 3559350111,
+          "e": 0,
+          "out": 0,
+          "alpha": 7970,
+          "hat": true
+        },
+        {
+          "label": "hat4-2",
+          "i": 5,
+          "h": 2948004586,
+          "e": 0,
+          "out": 0,
+          "alpha": 7741,
+          "hat": true
+        },
+        {
+          "label": "restore4-2",
+          "i": 0,
+          "h": 4120075899,
+          "e": 0,
+          "out": 0,
+          "alpha": 6948,
+          "hat": null
+        },
+        {
+          "label": "off5-1",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "hat5-1",
+          "i": 0,
+          "h": 172737010,
+          "e": 0,
+          "out": 0,
+          "alpha": 7016,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 1,
+          "h": 4238453836,
+          "e": 0,
+          "out": 0,
+          "alpha": 7145,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 2,
+          "h": 4110583099,
+          "e": 0,
+          "out": 0,
+          "alpha": 7444,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 3,
+          "h": 3405982189,
+          "e": 0,
+          "out": 0,
+          "alpha": 7441,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 4,
+          "h": 3121597818,
+          "e": 0,
+          "out": 0,
+          "alpha": 7372,
+          "hat": true
+        },
+        {
+          "label": "hat5-1",
+          "i": 5,
+          "h": 3862469982,
+          "e": 0,
+          "out": 0,
+          "alpha": 7109,
+          "hat": true
+        },
+        {
+          "label": "restore5-1",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "off5-2",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "hat5-2",
+          "i": 0,
+          "h": 3607827462,
+          "e": 0,
+          "out": 0,
+          "alpha": 7581,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 1,
+          "h": 1713719662,
+          "e": 0,
+          "out": 0,
+          "alpha": 7640,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 2,
+          "h": 1312187814,
+          "e": 0,
+          "out": 0,
+          "alpha": 7941,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 3,
+          "h": 3397685913,
+          "e": 0,
+          "out": 0,
+          "alpha": 7894,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 4,
+          "h": 1204238327,
+          "e": 0,
+          "out": 0,
+          "alpha": 7928,
+          "hat": true
+        },
+        {
+          "label": "hat5-2",
+          "i": 5,
+          "h": 392098671,
+          "e": 0,
+          "out": 0,
+          "alpha": 7676,
+          "hat": true
+        },
+        {
+          "label": "restore5-2",
+          "i": 0,
+          "h": 895488510,
+          "e": 0,
+          "out": 0,
+          "alpha": 6710,
+          "hat": null
+        },
+        {
+          "label": "off6-1",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "hat6-1",
+          "i": 0,
+          "h": 1273006434,
+          "e": 0,
+          "out": 0,
+          "alpha": 6972,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 1,
+          "h": 2448614970,
+          "e": 0,
+          "out": 0,
+          "alpha": 7107,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 2,
+          "h": 3819281444,
+          "e": 0,
+          "out": 0,
+          "alpha": 7421,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 3,
+          "h": 4202736042,
+          "e": 0,
+          "out": 0,
+          "alpha": 7471,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 4,
+          "h": 2196077081,
+          "e": 0,
+          "out": 0,
+          "alpha": 7322,
+          "hat": true
+        },
+        {
+          "label": "hat6-1",
+          "i": 5,
+          "h": 3476925929,
+          "e": 0,
+          "out": 0,
+          "alpha": 7065,
+          "hat": true
+        },
+        {
+          "label": "restore6-1",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "off6-2",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "hat6-2",
+          "i": 0,
+          "h": 4108782764,
+          "e": 0,
+          "out": 0,
+          "alpha": 7508,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 1,
+          "h": 1222546716,
+          "e": 0,
+          "out": 0,
+          "alpha": 7574,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 2,
+          "h": 182800260,
+          "e": 0,
+          "out": 0,
+          "alpha": 7887,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 3,
+          "h": 2915893607,
+          "e": 0,
+          "out": 0,
+          "alpha": 7943,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 4,
+          "h": 3494587722,
+          "e": 0,
+          "out": 0,
+          "alpha": 7857,
+          "hat": true
+        },
+        {
+          "label": "hat6-2",
+          "i": 5,
+          "h": 3933042407,
+          "e": 0,
+          "out": 0,
+          "alpha": 7603,
+          "hat": true
+        },
+        {
+          "label": "restore6-2",
+          "i": 0,
+          "h": 1626565110,
+          "e": 0,
+          "out": 0,
+          "alpha": 7029,
+          "hat": null
+        },
+        {
+          "label": "off7-1",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "hat7-1",
+          "i": 0,
+          "h": 4284003220,
+          "e": 0,
+          "out": 0,
+          "alpha": 7073,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 1,
+          "h": 1013767751,
+          "e": 0,
+          "out": 0,
+          "alpha": 7202,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 2,
+          "h": 1869996323,
+          "e": 0,
+          "out": 0,
+          "alpha": 7509,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 3,
+          "h": 1634321284,
+          "e": 0,
+          "out": 0,
+          "alpha": 7521,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 4,
+          "h": 33851136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7411,
+          "hat": true
+        },
+        {
+          "label": "hat7-1",
+          "i": 5,
+          "h": 3438302084,
+          "e": 0,
+          "out": 0,
+          "alpha": 7166,
+          "hat": true
+        },
+        {
+          "label": "restore7-1",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "off7-2",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "hat7-2",
+          "i": 0,
+          "h": 3402828175,
+          "e": 0,
+          "out": 0,
+          "alpha": 7656,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 1,
+          "h": 4106248688,
+          "e": 0,
+          "out": 0,
+          "alpha": 7717,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 2,
+          "h": 218953616,
+          "e": 0,
+          "out": 0,
+          "alpha": 8009,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 3,
+          "h": 3813357485,
+          "e": 0,
+          "out": 0,
+          "alpha": 8023,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 4,
+          "h": 3199903504,
+          "e": 0,
+          "out": 0,
+          "alpha": 7992,
+          "hat": true
+        },
+        {
+          "label": "hat7-2",
+          "i": 5,
+          "h": 1065528696,
+          "e": 0,
+          "out": 0,
+          "alpha": 7751,
+          "hat": true
+        },
+        {
+          "label": "restore7-2",
+          "i": 0,
+          "h": 946500769,
+          "e": 0,
+          "out": 0,
+          "alpha": 7215,
+          "hat": null
+        },
+        {
+          "label": "off8-1",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "hat8-1",
+          "i": 0,
+          "h": 2221585637,
+          "e": 0,
+          "out": 0,
+          "alpha": 7054,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 1,
+          "h": 256390362,
+          "e": 0,
+          "out": 0,
+          "alpha": 7182,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 2,
+          "h": 342346126,
+          "e": 0,
+          "out": 0,
+          "alpha": 7464,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 3,
+          "h": 187416317,
+          "e": 0,
+          "out": 0,
+          "alpha": 7528,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 4,
+          "h": 2551929028,
+          "e": 0,
+          "out": 0,
+          "alpha": 7398,
+          "hat": true
+        },
+        {
+          "label": "hat8-1",
+          "i": 5,
+          "h": 820972519,
+          "e": 0,
+          "out": 0,
+          "alpha": 7147,
+          "hat": true
+        },
+        {
+          "label": "restore8-1",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "off8-2",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "hat8-2",
+          "i": 0,
+          "h": 1503431848,
+          "e": 0,
+          "out": 0,
+          "alpha": 7632,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 1,
+          "h": 1537606004,
+          "e": 0,
+          "out": 0,
+          "alpha": 7693,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 2,
+          "h": 3734675889,
+          "e": 0,
+          "out": 0,
+          "alpha": 7969,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 3,
+          "h": 520607367,
+          "e": 0,
+          "out": 0,
+          "alpha": 8044,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 4,
+          "h": 1327186342,
+          "e": 0,
+          "out": 0,
+          "alpha": 7971,
+          "hat": true
+        },
+        {
+          "label": "hat8-2",
+          "i": 5,
+          "h": 217879415,
+          "e": 0,
+          "out": 0,
+          "alpha": 7727,
+          "hat": true
+        },
+        {
+          "label": "restore8-2",
+          "i": 0,
+          "h": 3430913356,
+          "e": 0,
+          "out": 0,
+          "alpha": 6906,
+          "hat": null
+        },
+        {
+          "label": "off9-1",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "hat9-1",
+          "i": 0,
+          "h": 1268458907,
+          "e": 0,
+          "out": 0,
+          "alpha": 6975,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 1,
+          "h": 2764550066,
+          "e": 0,
+          "out": 0,
+          "alpha": 7105,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 2,
+          "h": 3305621543,
+          "e": 0,
+          "out": 0,
+          "alpha": 7436,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 3,
+          "h": 3312518713,
+          "e": 0,
+          "out": 0,
+          "alpha": 7471,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 4,
+          "h": 2111773129,
+          "e": 0,
+          "out": 0,
+          "alpha": 7328,
+          "hat": true
+        },
+        {
+          "label": "hat9-1",
+          "i": 5,
+          "h": 3183355926,
+          "e": 0,
+          "out": 0,
+          "alpha": 7068,
+          "hat": true
+        },
+        {
+          "label": "restore9-1",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "off9-2",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "hat9-2",
+          "i": 0,
+          "h": 2635546831,
+          "e": 0,
+          "out": 0,
+          "alpha": 7522,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 1,
+          "h": 1672377700,
+          "e": 0,
+          "out": 0,
+          "alpha": 7585,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 2,
+          "h": 1570982,
+          "e": 0,
+          "out": 0,
+          "alpha": 7934,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 3,
+          "h": 2171457217,
+          "e": 0,
+          "out": 0,
+          "alpha": 7951,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 4,
+          "h": 3093467594,
+          "e": 0,
+          "out": 0,
+          "alpha": 7867,
+          "hat": true
+        },
+        {
+          "label": "hat9-2",
+          "i": 5,
+          "h": 3650294095,
+          "e": 0,
+          "out": 0,
+          "alpha": 7617,
+          "hat": true
+        },
+        {
+          "label": "restore9-2",
+          "i": 0,
+          "h": 1757872330,
+          "e": 0,
+          "out": 0,
+          "alpha": 6715,
+          "hat": null
+        },
+        {
+          "label": "off10-1",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "hat10-1",
+          "i": 0,
+          "h": 816245741,
+          "e": 0,
+          "out": 0,
+          "alpha": 7049,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 1,
+          "h": 2461842361,
+          "e": 0,
+          "out": 0,
+          "alpha": 7178,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 2,
+          "h": 2204882516,
+          "e": 0,
+          "out": 0,
+          "alpha": 7486,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 3,
+          "h": 3424467688,
+          "e": 0,
+          "out": 0,
+          "alpha": 7488,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 4,
+          "h": 2255783554,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "hat10-1",
+          "i": 5,
+          "h": 450484510,
+          "e": 0,
+          "out": 0,
+          "alpha": 7142,
+          "hat": true
+        },
+        {
+          "label": "restore10-1",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "off10-2",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "hat10-2",
+          "i": 0,
+          "h": 1119764400,
+          "e": 0,
+          "out": 0,
+          "alpha": 7627,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 1,
+          "h": 4158481123,
+          "e": 0,
+          "out": 0,
+          "alpha": 7692,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 2,
+          "h": 3374858805,
+          "e": 0,
+          "out": 0,
+          "alpha": 7979,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 3,
+          "h": 2071798409,
+          "e": 0,
+          "out": 0,
+          "alpha": 7971,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 4,
+          "h": 3182941372,
+          "e": 0,
+          "out": 0,
+          "alpha": 7994,
+          "hat": true
+        },
+        {
+          "label": "hat10-2",
+          "i": 5,
+          "h": 2970667446,
+          "e": 0,
+          "out": 0,
+          "alpha": 7722,
+          "hat": true
+        },
+        {
+          "label": "restore10-2",
+          "i": 0,
+          "h": 2665172969,
+          "e": 0,
+          "out": 0,
+          "alpha": 6943,
+          "hat": null
+        },
+        {
+          "label": "off11-1",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "hat11-1",
+          "i": 0,
+          "h": 2850900876,
+          "e": 0,
+          "out": 0,
+          "alpha": 7002,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 1,
+          "h": 1633608546,
+          "e": 0,
+          "out": 0,
+          "alpha": 7136,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 2,
+          "h": 2806893083,
+          "e": 0,
+          "out": 0,
+          "alpha": 7457,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 3,
+          "h": 279776682,
+          "e": 0,
+          "out": 0,
+          "alpha": 7480,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 4,
+          "h": 1903805206,
+          "e": 0,
+          "out": 0,
+          "alpha": 7330,
+          "hat": true
+        },
+        {
+          "label": "hat11-1",
+          "i": 5,
+          "h": 3250481136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7094,
+          "hat": true
+        },
+        {
+          "label": "restore11-1",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "off11-2",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "hat11-2",
+          "i": 0,
+          "h": 532388038,
+          "e": 0,
+          "out": 0,
+          "alpha": 7576,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 1,
+          "h": 210137903,
+          "e": 0,
+          "out": 0,
+          "alpha": 7643,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 2,
+          "h": 3428014353,
+          "e": 0,
+          "out": 0,
+          "alpha": 7927,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 3,
+          "h": 3804914040,
+          "e": 0,
+          "out": 0,
+          "alpha": 7975,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 4,
+          "h": 1896570304,
+          "e": 0,
+          "out": 0,
+          "alpha": 7888,
+          "hat": true
+        },
+        {
+          "label": "hat11-2",
+          "i": 5,
+          "h": 3080758171,
+          "e": 0,
+          "out": 0,
+          "alpha": 7671,
+          "hat": true
+        },
+        {
+          "label": "restore11-2",
+          "i": 0,
+          "h": 845589686,
+          "e": 0,
+          "out": 0,
+          "alpha": 6650,
+          "hat": null
+        },
+        {
+          "label": "mix0",
+          "i": 0,
+          "h": 1848688704,
+          "e": 0,
+          "out": 0,
+          "alpha": 3378,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 1,
+          "h": 635986422,
+          "e": 0,
+          "out": 0,
+          "alpha": 3556,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 2,
+          "h": 1380936667,
+          "e": 0,
+          "out": 0,
+          "alpha": 3909,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 3,
+          "h": 2246238045,
+          "e": 0,
+          "out": 0,
+          "alpha": 3974,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 4,
+          "h": 2913023539,
+          "e": 0,
+          "out": 0,
+          "alpha": 3538,
+          "hat": true
+        },
+        {
+          "label": "mix0",
+          "i": 5,
+          "h": 2679891787,
+          "e": 0,
+          "out": 0,
+          "alpha": 3407,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 0,
+          "h": 3955272116,
+          "e": 0,
+          "out": 0,
+          "alpha": 4820,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 1,
+          "h": 3718086167,
+          "e": 0,
+          "out": 0,
+          "alpha": 4917,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 2,
+          "h": 3198549325,
+          "e": 0,
+          "out": 0,
+          "alpha": 5241,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 3,
+          "h": 71562353,
+          "e": 0,
+          "out": 0,
+          "alpha": 5241,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 4,
+          "h": 4198563726,
+          "e": 0,
+          "out": 0,
+          "alpha": 4898,
+          "hat": true
+        },
+        {
+          "label": "mix1",
+          "i": 5,
+          "h": 2030507733,
+          "e": 0,
+          "out": 0,
+          "alpha": 4856,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 0,
+          "h": 3635640731,
+          "e": 0,
+          "out": 0,
+          "alpha": 5088,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 1,
+          "h": 4057373793,
+          "e": 0,
+          "out": 0,
+          "alpha": 5244,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 2,
+          "h": 2134786881,
+          "e": 0,
+          "out": 0,
+          "alpha": 5436,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 3,
+          "h": 215633519,
+          "e": 0,
+          "out": 0,
+          "alpha": 5403,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 4,
+          "h": 462215639,
+          "e": 0,
+          "out": 0,
+          "alpha": 5203,
+          "hat": true
+        },
+        {
+          "label": "mix2",
+          "i": 5,
+          "h": 2055966655,
+          "e": 0,
+          "out": 0,
+          "alpha": 5076,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 0,
+          "h": 3784751676,
+          "e": 0,
+          "out": 0,
+          "alpha": 4283,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 1,
+          "h": 2831910778,
+          "e": 0,
+          "out": 0,
+          "alpha": 4439,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 2,
+          "h": 3019406549,
+          "e": 0,
+          "out": 0,
+          "alpha": 4728,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 3,
+          "h": 1877799715,
+          "e": 0,
+          "out": 0,
+          "alpha": 4778,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 4,
+          "h": 1254240649,
+          "e": 0,
+          "out": 0,
+          "alpha": 4366,
+          "hat": true
+        },
+        {
+          "label": "mix3",
+          "i": 5,
+          "h": 3979406042,
+          "e": 0,
+          "out": 0,
+          "alpha": 4300,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 0,
+          "h": 2881191468,
+          "e": 0,
+          "out": 0,
+          "alpha": 5065,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 1,
+          "h": 2871847362,
+          "e": 0,
+          "out": 0,
+          "alpha": 5109,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 2,
+          "h": 1490628879,
+          "e": 0,
+          "out": 0,
+          "alpha": 5377,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 3,
+          "h": 4108122235,
+          "e": 0,
+          "out": 0,
+          "alpha": 5314,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 4,
+          "h": 696632671,
+          "e": 0,
+          "out": 0,
+          "alpha": 5236,
+          "hat": true
+        },
+        {
+          "label": "mix4",
+          "i": 5,
+          "h": 3499171418,
+          "e": 0,
+          "out": 0,
+          "alpha": 5023,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 0,
+          "h": 1053199018,
+          "e": 0,
+          "out": 0,
+          "alpha": 4445,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 1,
+          "h": 3885791811,
+          "e": 0,
+          "out": 0,
+          "alpha": 4577,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 2,
+          "h": 4294308488,
+          "e": 0,
+          "out": 0,
+          "alpha": 4873,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 3,
+          "h": 3103817550,
+          "e": 0,
+          "out": 0,
+          "alpha": 4940,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 4,
+          "h": 546547471,
+          "e": 0,
+          "out": 0,
+          "alpha": 4629,
+          "hat": true
+        },
+        {
+          "label": "mix5",
+          "i": 5,
+          "h": 2676115588,
+          "e": 0,
+          "out": 0,
+          "alpha": 4494,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 0,
+          "h": 1189713712,
+          "e": 0,
+          "out": 0,
+          "alpha": 6824,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 1,
+          "h": 3741062069,
+          "e": 0,
+          "out": 0,
+          "alpha": 6977,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 2,
+          "h": 2799658136,
+          "e": 0,
+          "out": 0,
+          "alpha": 7500,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 3,
+          "h": 3151922709,
+          "e": 0,
+          "out": 0,
+          "alpha": 7247,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 4,
+          "h": 3775527936,
+          "e": 0,
+          "out": 0,
+          "alpha": 6907,
+          "hat": true
+        },
+        {
+          "label": "mix6",
+          "i": 5,
+          "h": 839454319,
+          "e": 0,
+          "out": 0,
+          "alpha": 6875,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 0,
+          "h": 1961810246,
+          "e": 0,
+          "out": 0,
+          "alpha": 4875,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 1,
+          "h": 3024856449,
+          "e": 0,
+          "out": 0,
+          "alpha": 5039,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 2,
+          "h": 3578629208,
+          "e": 0,
+          "out": 0,
+          "alpha": 5367,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 3,
+          "h": 2810704108,
+          "e": 0,
+          "out": 0,
+          "alpha": 5410,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 4,
+          "h": 3644914925,
+          "e": 0,
+          "out": 0,
+          "alpha": 5033,
+          "hat": true
+        },
+        {
+          "label": "mix7",
+          "i": 5,
+          "h": 1948328856,
+          "e": 0,
+          "out": 0,
+          "alpha": 4920,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 0,
+          "h": 1768578529,
+          "e": 0,
+          "out": 0,
+          "alpha": 2747,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 1,
+          "h": 2773531783,
+          "e": 0,
+          "out": 0,
+          "alpha": 2870,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 2,
+          "h": 1601925238,
+          "e": 0,
+          "out": 0,
+          "alpha": 3145,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 3,
+          "h": 2954432030,
+          "e": 0,
+          "out": 0,
+          "alpha": 3133,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 4,
+          "h": 2823044610,
+          "e": 0,
+          "out": 0,
+          "alpha": 2862,
+          "hat": true
+        },
+        {
+          "label": "mix8",
+          "i": 5,
+          "h": 267795235,
+          "e": 0,
+          "out": 0,
+          "alpha": 2775,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 0,
+          "h": 1695884313,
+          "e": 0,
+          "out": 0,
+          "alpha": 3540,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 1,
+          "h": 2196103789,
+          "e": 0,
+          "out": 0,
+          "alpha": 3599,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 2,
+          "h": 3516803261,
+          "e": 0,
+          "out": 0,
+          "alpha": 4033,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 3,
+          "h": 948932337,
+          "e": 0,
+          "out": 0,
+          "alpha": 3988,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 4,
+          "h": 391696833,
+          "e": 0,
+          "out": 0,
+          "alpha": 3674,
+          "hat": true
+        },
+        {
+          "label": "mix9",
+          "i": 5,
+          "h": 2788064606,
+          "e": 0,
+          "out": 0,
+          "alpha": 3521,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 0,
+          "h": 233176289,
+          "e": 0,
+          "out": 0,
+          "alpha": 3305,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 1,
+          "h": 1654280396,
+          "e": 0,
+          "out": 0,
+          "alpha": 3507,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 2,
+          "h": 4063626690,
+          "e": 0,
+          "out": 0,
+          "alpha": 3774,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 3,
+          "h": 3735481618,
+          "e": 0,
+          "out": 0,
+          "alpha": 3723,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 4,
+          "h": 1896505780,
+          "e": 0,
+          "out": 0,
+          "alpha": 3440,
+          "hat": true
+        },
+        {
+          "label": "mix10",
+          "i": 5,
+          "h": 1980556482,
+          "e": 0,
+          "out": 0,
+          "alpha": 3313,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 0,
+          "h": 450101974,
+          "e": 0,
+          "out": 0,
+          "alpha": 7155,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 1,
+          "h": 27479206,
+          "e": 0,
+          "out": 0,
+          "alpha": 7188,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 2,
+          "h": 2696046961,
+          "e": 0,
+          "out": 0,
+          "alpha": 7420,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 3,
+          "h": 2536677214,
+          "e": 0,
+          "out": 0,
+          "alpha": 7325,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 4,
+          "h": 1789390590,
+          "e": 0,
+          "out": 0,
+          "alpha": 7278,
+          "hat": true
+        },
+        {
+          "label": "mix11",
+          "i": 5,
+          "h": 3471326226,
+          "e": 0,
+          "out": 0,
+          "alpha": 7110,
+          "hat": true
+        }
+      ],
+      "tabs": 17,
+      "fails": [],
+      "restore": 24,
+      "restoreFail": 0,
+      "median": 19.300000000046566,
+      "p95": 38.300000000046566,
+      "protected": true,
+      "errors": [],
+      "frames360": [
+        {
+          "label": "Quadro 1/6",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "label": "Quadro 2/6",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "label": "Quadro 3/6",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "label": "Quadro 4/6",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "label": "Quadro 5/6",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "label": "Quadro 6/6",
+          "width": 288,
+          "height": 288
+        }
+      ]
+    }
+  ],
+  "stress_test_final": [
+    {
+      "n": 60,
+      "edges": 60,
+      "blocked": 60,
+      "ext": 0,
+      "actualOutside": 0,
+      "errors": []
+    },
+    {
+      "n": 60,
+      "edges": 0,
+      "blocked": 0,
+      "ext": 60,
+      "actualOutside": 60,
+      "errors": []
+    }
+  ]
+}

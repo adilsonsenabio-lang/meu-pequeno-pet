@@ -1,0 +1,27 @@
+{
+  "status": "candidata para aprovação; não integrada",
+  "cell": [
+    64,
+    64
+  ],
+  "columns": 6,
+  "rows": 1,
+  "frames": 6,
+  "frame_durations_ms": [
+    420,
+    180,
+    160,
+    160,
+    180,
+    360
+  ],
+  "loop": true,
+  "neck_anchor": [
+    32,
+    53
+  ],
+  "orientation": "frontal, inclinação leve nos frames 3 e 4",
+  "notes": "Pivô de pescoço fixo na base; olhos, boca e acessórios devem acompanhar transformação da cabeça; âncoras faciais finais ainda não homologadas.",
+  "alpha": "binary 0/255",
+  "art_source": "imagem gerada; recorte e limpeza alpha e alinhamento nearest-neighbor"
+}

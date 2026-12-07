@@ -1,0 +1,3 @@
+# Meu Pequeno Pet — Etapa 03/17
+Olhos modulares V1. Oito estilos, dois olhos em células independentes, sprites RGBA e folhas de piscada. Usar 24×24 por célula, 2 colunas na pose estática, 6 colunas e 2 linhas na animação. Linha superior = esquerdo na tela, inferior = direito. Não duplicar olhos por cima dos olhos anteriores. Preserve cabeça, tronco e cenário originais.
+HTML offline: DOM V1.2, duas prévias sincronizadas. Redimensionamento inteiro; DOM de olhos usa contorno nominal de um pixel nas formas preenchidas, formas lineares preservam traço. Ajustes são limitados pela área interna do rosto; redução automática se necessário. Testes de 5.184 bitmaps não vazios/dimensões; Chromium 390px sem erros observados. Não é homologação visual ou de APK.

@@ -1,0 +1,946 @@
+[
+  {
+    "version": "DOM_Bracos64_Lab",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_Bracos64_Lab/Meu_Pequeno_Pet_DOM_Bracos64_Lab.html",
+    "bytes": 1619460,
+    "sha256": "49c33c6f16a33ddb8ddf17450dae69e13b1dc2d29245eea63db460e604341538",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_Bracos64_Lab",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_Bracos64_Lab/Meu_Pequeno_Pet_DOM_Bracos64_Lab_Android.zip",
+    "bytes": 1188844,
+    "sha256": "c22ead67c7842e72514815b182ff9735c18226d72720c22a5f946882088d1f56",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_Bracos64_Lab.html"
+  },
+  {
+    "version": "DOM_V1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1/Meu_Pequeno_Pet_DOM_V1.html",
+    "bytes": 215543,
+    "sha256": "e1e87a82c1b27b9c883a35d90d93baedd3760d42a98e4c1f112988a5992eba15",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1/Meu_Pequeno_Pet_DOM_V1.zip",
+    "bytes": 146732,
+    "sha256": "0962a4b8d830b494ab83750a8d62439c25e3b891a596d7e929a8a7e5a1346881",
+    "verification": "CRC OK; 8 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1.html"
+  },
+  {
+    "version": "DOM_V1_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_1/Meu_Pequeno_Pet_DOM_V1_1.html",
+    "bytes": 215747,
+    "sha256": "99104cbac750f1dfc458972f24395258e3bbba996e63b63352a336d8d6041770",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_1/Meu_Pequeno_Pet_DOM_V1_1.zip",
+    "bytes": 146900,
+    "sha256": "d628d6071cb7909a20168464d37e8d6aac1cf21a8fd5b2bab9e00edbce9c45b5",
+    "verification": "CRC OK; 8 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_1.html"
+  },
+  {
+    "version": "DOM_V1_10",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10/Meu_Pequeno_Pet_DOM_V1_10_Marcas.html",
+    "bytes": 9265,
+    "sha256": "4c40372fab31c231f3323082a752f2a58203f930111e905b1344b24332252d3d",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10/Meu_Pequeno_Pet_DOM_V1_10_Marcas_Android.zip",
+    "bytes": 4201868,
+    "sha256": "445d7c31ae0d8cc155d996d60033046ae85a6544a0da5cacef13116043865cc8",
+    "verification": "CRC OK; 15 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_Marcas.html"
+  },
+  {
+    "version": "DOM_V1_10_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_1/Meu_Pequeno_Pet_DOM_V1_10_1_Marcas.html",
+    "bytes": 1088187,
+    "sha256": "16b40cecc5369a7c8ba0b37d781eb53501f2762d54b02877b47b4a13d3d6f42e",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_1/Meu_Pequeno_Pet_DOM_V1_10_1_Marcas_Android.zip",
+    "bytes": 281017,
+    "sha256": "6016dea889e14846551d3a5f4089d1c0db5c0e638d69ce4855f0a2bc010a7be8",
+    "verification": "CRC OK; 16 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_1_Marcas.html"
+  },
+  {
+    "version": "DOM_V1_10_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_2/Meu_Pequeno_Pet_DOM_V1_10_2_Contato.html",
+    "bytes": 1089223,
+    "sha256": "1d771d4c314b9ae6cad937119f114c3eecaef170212d2c570952ff586e9dca79",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_2/Meu_Pequeno_Pet_DOM_V1_10_2_Contato_Android.zip",
+    "bytes": 281391,
+    "sha256": "a58b5fbe6351ada58ca54f24118cc342afc90e5efad36397785ef1c9574be49f",
+    "verification": "CRC OK; 16 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_2_Contato.html"
+  },
+  {
+    "version": "DOM_V1_10_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_3/Meu_Pequeno_Pet_DOM_V1_10_3_EPI.html",
+    "bytes": 1094464,
+    "sha256": "24f3d7f1430fccb7e103575fa2df4ba3e2d20aed9122c4031c199595c7dc519e",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_3/Meu_Pequeno_Pet_DOM_V1_10_3_EPI_Android.zip",
+    "bytes": 283799,
+    "sha256": "e8c5b15e77dda0bfbb7ff09805437283f138ab59871f3cdef346211b53394bf3",
+    "verification": "CRC OK; 16 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_3_EPI.html"
+  },
+  {
+    "version": "DOM_V1_10_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_4/Meu_Pequeno_Pet_DOM_V1_10_4_EPI.html",
+    "bytes": 1094713,
+    "sha256": "53b2c54979083f7953e00eb22dd0226b29ac9125efe371394762336356a577ed",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_4/Meu_Pequeno_Pet_DOM_V1_10_4_EPI_Android.zip",
+    "bytes": 201949,
+    "sha256": "054bb1cd51354a2e425742d904a9679169616554131889a9590e8f90033caf23",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_4_EPI.html"
+  },
+  {
+    "version": "DOM_V1_10_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_5/Meu_Pequeno_Pet_DOM_V1_10_5_EPI.html",
+    "bytes": 1096500,
+    "sha256": "2c821b4ed049d33992199b25a78a1674f52c973c8906a2986a3672819ca63ef5",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_10_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_10_5/Meu_Pequeno_Pet_DOM_V1_10_5_EPI_Android.zip",
+    "bytes": 284790,
+    "sha256": "3603de8b7588d6a7c0169fc298981930656c9f4ba5e9930f4bd4fc936f554e82",
+    "verification": "CRC OK; 16 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_10_5_EPI.html"
+  },
+  {
+    "version": "DOM_V1_11",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_11/Meu_Pequeno_Pet_DOM_V1_11_Bracos.html",
+    "bytes": 1157583,
+    "sha256": "24e1d6be828b37323c732005689bf0508f6e6265f31833967244dda2e6367bfa",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_11",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_11/Meu_Pequeno_Pet_DOM_V1_11_Bracos_Android.zip",
+    "bytes": 326000,
+    "sha256": "4caf54b10534a65fa93c1c271571d4acdfa0653b83461c404ea60c8e5aac86e7",
+    "verification": "CRC OK; 37 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_11_Bracos.html"
+  },
+  {
+    "version": "DOM_V1_11",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_11/Meu_Pequeno_Pet_DOM_V1_11_Bracos_Android_Index.zip",
+    "bytes": 207570,
+    "sha256": "aa6801218487b67b1c8594fe0402050422caf00ee190544b21f05e2fd31c2dd4",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_11_Bracos.html"
+  },
+  {
+    "version": "DOM_V1_12",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_12/Meu_Pequeno_Pet_DOM_V1_12_Pernas.html",
+    "bytes": 1215883,
+    "sha256": "ca91838e45a9bff2efaa0beb4d9334151f84aa9e547ea10edaff8f2a6250b13b",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_12",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_12/Meu_Pequeno_Pet_DOM_V1_12_Pernas_Android.zip",
+    "bytes": 212767,
+    "sha256": "5b68aa30bdd72516d7887a3450a384db5b41d5acd92e596baf370cb8f6ee517b",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_12_Pernas.html"
+  },
+  {
+    "version": "DOM_V1_13",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13/Meu_Pequeno_Pet_DOM_V1_13_Caudas.html",
+    "bytes": 1423597,
+    "sha256": "7c6eb04983e76f30e2e488479b7b14db918ee98fe5cf14a721176f061b2e3377",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13/Meu_Pequeno_Pet_DOM_V1_13_Caudas_Android.zip",
+    "bytes": 227646,
+    "sha256": "c17cbe69b6be69621a44794b64db30a9217cf34bb371a2d7847d93886060753f",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_Caudas.html"
+  },
+  {
+    "version": "DOM_V1_13_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_1/Meu_Pequeno_Pet_DOM_V1_13_1_Pernas_V2.html",
+    "bytes": 1545362,
+    "sha256": "155a2e45c1a7ae9caccd33a9d92d569059f9d42a7285d0eba53399ad7f8a074c",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_1/Meu_Pequeno_Pet_DOM_V1_13_1_Pernas_V2_Android.zip",
+    "bytes": 234839,
+    "sha256": "7a8d7bc10c4aef6c5fee7d41834fed61928241513842610ffcf20a83d5074fac",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_1_Pernas_V2.html"
+  },
+  {
+    "version": "DOM_V1_13_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_2/Meu_Pequeno_Pet_DOM_V1_13_2_Android.zip",
+    "bytes": 240938,
+    "sha256": "3fadea2bd52f84427512f877117da77ade24efea17a9e075a8b5737b91507804",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_2_Laboratorio.html"
+  },
+  {
+    "version": "DOM_V1_13_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_2/Meu_Pequeno_Pet_DOM_V1_13_2_Laboratorio.html",
+    "bytes": 1629763,
+    "sha256": "d0e21ceeeb94d54a7aa4a0358b5860b89e0d5c7ba5a3d09a66ece59072c84841",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_2/Meu_Pequeno_Pet_DOM_V1_13_2_Laboratorio_proporcional.html",
+    "bytes": 1630175,
+    "sha256": "bd7b8e286c949c3f7ceed7668e86234f5c9d6606aaae91cb274e336d23e9bb5c",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_3/Meu_Pequeno_Pet_DOM_V1_13_3_Android.zip",
+    "bytes": 248352,
+    "sha256": "e8861cdd6f3218642f30ff71b791b5b829cbd6c256e5dc93231964746a334885",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_3_Bracos_V3.html"
+  },
+  {
+    "version": "DOM_V1_13_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_3/Meu_Pequeno_Pet_DOM_V1_13_3_Bracos_V3.html",
+    "bytes": 1610381,
+    "sha256": "344e86a012157cc2a3affab66c87f18487b2cb23716900829bcb78acbd0e99e2",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_4/Meu_Pequeno_Pet_DOM_V1_13_4.html",
+    "bytes": 1610381,
+    "sha256": "7b3eb780b6d7b6c26a6cb5932cbe7c16baef7068c9cfc4bba9fb50c74d4415cc",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_4/Meu_Pequeno_Pet_DOM_V1_13_4_Android.zip",
+    "bytes": 248350,
+    "sha256": "c79766a374f5af88e353955233332877702d6aaf9fe13f8189683c619207f409",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_4.html"
+  },
+  {
+    "version": "DOM_V1_13_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_5/Meu_Pequeno_Pet_DOM_V1_13_5.html",
+    "bytes": 1610900,
+    "sha256": "186359b47457ee3c34cb1bc22c444f79cff6ee83d613b5877e2d5a7e122da84a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_5/Meu_Pequeno_Pet_DOM_V1_13_5_Android.zip",
+    "bytes": 248566,
+    "sha256": "4ccf26f6f30d15ae718a9cf41ef9bbc191cbc1914ab3ad1adbb0378c04865a67",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_5.html"
+  },
+  {
+    "version": "DOM_V1_13_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_6/Meu_Pequeno_Pet_DOM_V1_13_6.html",
+    "bytes": 1611821,
+    "sha256": "b4cd0941f97305984bbdd8dab457a0be171d9379df029fb8cfcdd147bb129a78",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_13_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_13_6/Meu_Pequeno_Pet_DOM_V1_13_6_Android.zip",
+    "bytes": 243769,
+    "sha256": "20a6f81df07324bf81c8031011b0ae908580ecf68e0e6714f50776e9291fc25e",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_13_6.html"
+  },
+  {
+    "version": "DOM_V1_14",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_14/Meu_Pequeno_Pet_DOM_V1_14_Asas.html",
+    "bytes": 1757626,
+    "sha256": "ab82fb2c83081f021f7c990d65b479f9a94815fe9b7936e6df5172a6908cfa43",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_14",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_14/Meu_Pequeno_Pet_DOM_V1_14_Asas_Android.zip",
+    "bytes": 261973,
+    "sha256": "83015936859750413fbe0c32792691c1ffa557a25082923801d429b4d4d76c5a",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_14_Asas.html"
+  },
+  {
+    "version": "DOM_V1_14_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_14_1/Meu_Pequeno_Pet_DOM_V1_14_1_Asas.html",
+    "bytes": 1758225,
+    "sha256": "9dbfdf43a9ccd0944654e0983ed79be79adb9d5b312374d7640d9ade27c111d8",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_14_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_14_1/Meu_Pequeno_Pet_DOM_V1_14_1_Asas_Android.zip",
+    "bytes": 262283,
+    "sha256": "496fe124d3d2e513e6fa6eb0350ac2c9db411b1ae2edd13ab3c1686eec5bb866",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_14_1_Asas.html"
+  },
+  {
+    "version": "DOM_V1_15",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_15/Meu_Pequeno_Pet_DOM_V1_15_Acessorios.html",
+    "bytes": 1796811,
+    "sha256": "cc54d77f88121a597cba1554dbcb12f305d339192d55ed757a3b3b726bea11b4",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_15",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_15/Meu_Pequeno_Pet_DOM_V1_15_Acessorios_Android(1).zip",
+    "bytes": 267301,
+    "sha256": "89b13ea6cfa4420a8108607b78e609a815194a164ef5fbab9dc315e4a89d35ca",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_15_Acessorios.html"
+  },
+  {
+    "version": "DOM_V1_15",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_15/Meu_Pequeno_Pet_DOM_V1_15_Acessorios_Android.zip",
+    "bytes": 267301,
+    "sha256": "89b13ea6cfa4420a8108607b78e609a815194a164ef5fbab9dc315e4a89d35ca",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_15_Acessorios.html"
+  },
+  {
+    "version": "DOM_V1_15_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_15_2/Meu_Pequeno_Pet_DOM_V1_15_2_Acessorios.html",
+    "bytes": 1798699,
+    "sha256": "26ca7933f12b3916691a3ea0a4efca6fa5c7df4d6f7af046d73ef952e5e7a190",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_15_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_15_2/Meu_Pequeno_Pet_DOM_V1_15_2_Acessorios_Android.zip",
+    "bytes": 267952,
+    "sha256": "e14257a7bfb69b07e8d00c7acff8cca2b5efe4ed8902220f8f2d64debea799e0",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_15_2_Acessorios.html"
+  },
+  {
+    "version": "DOM_V1_16",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_16/Meu_Pequeno_Pet_DOM_V1_16_Roupas.html",
+    "bytes": 1839439,
+    "sha256": "0cee1c080eb0bd2cd94526af85372b7195b89fd834193af334fe8d52b7d1db0f",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_16",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_16/Meu_Pequeno_Pet_DOM_V1_16_Roupas_Android(1).zip",
+    "bytes": 270121,
+    "sha256": "d1ba3e22326c1bf57f987453db4570daca7baccf3cad7651bf8e88e40d60f32c",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_16_Roupas.html"
+  },
+  {
+    "version": "DOM_V1_16",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_16/Meu_Pequeno_Pet_DOM_V1_16_Roupas_Android.zip",
+    "bytes": 270121,
+    "sha256": "d1ba3e22326c1bf57f987453db4570daca7baccf3cad7651bf8e88e40d60f32c",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_16_Roupas.html"
+  },
+  {
+    "version": "DOM_V1_17",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_17/Meu_Pequeno_Pet_DOM_V1_17_Calcados.html",
+    "bytes": 1881525,
+    "sha256": "fb35a15907b035f0cdeb5a32d77093aaee09ae198d80b3a9d577de78c2610287",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_17",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_17/Meu_Pequeno_Pet_DOM_V1_17_Calcados_Android.zip",
+    "bytes": 281761,
+    "sha256": "0eae78d263d0cc947161f4e3deb06f81678a5c911ab5ca5b5eb1377a259b16e4",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_17_Calcados.html"
+  },
+  {
+    "version": "DOM_V1_17_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_17_1/Meu_Pequeno_Pet_DOM_V1_17_1_Calcados.html",
+    "bytes": 1882051,
+    "sha256": "8e9d97d451f263ce93e74e82720f792dfee509446d28687638a469d726807756",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_17_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_17_1/Meu_Pequeno_Pet_DOM_V1_17_1_Calcados_Android.zip",
+    "bytes": 281872,
+    "sha256": "85e282c490512b7becd1bf28e490633fccd4887aaa1d2e2b3db851546738a2bf",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_17_1_Calcados.html"
+  },
+  {
+    "version": "DOM_V1_18",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18/Meu_Pequeno_Pet_DOM_V1_18_Chapeus.html",
+    "bytes": 1924786,
+    "sha256": "e0a9a2df0ea597b7d4bdd6e55824c6d6a9b98309f9baf12acfbf1857ceefcd7a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_18",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18/Meu_Pequeno_Pet_DOM_V1_18_Chapeus_Android.zip",
+    "bytes": 283980,
+    "sha256": "beeb80f934834d663529aea48f78dca570d3c1ab9971459913158a826716c8f5",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_18_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_1/Meu_Pequeno_Pet_DOM_V1_18_1_Chapeus.html",
+    "bytes": 1926621,
+    "sha256": "8e485865d62c1e0266c8a7c7984d12ca08072df8fe0cda25fe4c275b2aa74d3a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_18_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_1/Meu_Pequeno_Pet_DOM_V1_18_1_Chapeus_Android.zip",
+    "bytes": 289609,
+    "sha256": "25bded08ec6d578bf0738513ef15223427cba7dc104a29d8551f8a9278108e68",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_1_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_18_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_2/Meu_Pequeno_Pet_DOM_V1_18_2_Chapeus.html",
+    "bytes": 1930744,
+    "sha256": "29fe5d8f992a0b032c0ba23d518ad1b7f827810838724d2934d41451e9fdf51e",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_18_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_2/Meu_Pequeno_Pet_DOM_V1_18_2_Chapeus_Android(1).zip",
+    "bytes": 291279,
+    "sha256": "ebbc7ff1af49b7ca3442c051d6873def0f6fb8bc70f41bb8dd2f2051b2b88848",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_2_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_18_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_2/Meu_Pequeno_Pet_DOM_V1_18_2_Chapeus_Android.zip",
+    "bytes": 291279,
+    "sha256": "d683f7a9daf87a79a663876bec296bba7f4d21c3ff000840658ae0dbd71d7779",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_2_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_18_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_3/Meu_Pequeno_Pet_DOM_V1_18_3_Chapeus.html",
+    "bytes": 1931525,
+    "sha256": "7f2b993a8d2c2d02a0a60c7ac44f629c260873e130ed3f1d98d27cc9d8b117c8",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_18_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_18_3/Meu_Pequeno_Pet_DOM_V1_18_3_Chapeus_Android.zip",
+    "bytes": 291611,
+    "sha256": "e5ba75e4d474f18e688880516777fd88f3ee81a963c14e6f70fb0dfb2890517f",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_3_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_18_4",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V1_18_4/Meu_Pequeno_Pet_DOM_V1_18_4_Chapeus.html",
+    "bytes": 1932055,
+    "sha256": "3850795bb52c38c6c6183a6f32f23ceac5d76772cfc3976a340fad926ca5fe46",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_18_4",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V1_18_4/Meu_Pequeno_Pet_DOM_V1_18_4_Chapeus_Android.zip",
+    "bytes": 291779,
+    "sha256": "24255afeca7d734b3e34f4385254cf2c7aa4e24f6bd61a1f055691abb5b8a63d",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_18_4_Chapeus.html"
+  },
+  {
+    "version": "DOM_V1_19",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V1_19/Meu_Pequeno_Pet_DOM_V1_19_Android.zip",
+    "bytes": 293938,
+    "sha256": "ed281fdb7199d520b30885a3ed8454a5c9e5f98ce5026cca4a5cb8943ebb693f",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V1_19_Cores.html"
+  },
+  {
+    "version": "DOM_V1_19",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V1_19/Meu_Pequeno_Pet_DOM_V1_19_Cores.html",
+    "bytes": 1938096,
+    "sha256": "34440c8579750e482d93398e4fc26fef016bb5f1bd83fe9ba467f83229337b0a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_2/Meu_Pequeno_Pet_DOM_V1_2_Olhos.html",
+    "bytes": 276327,
+    "sha256": "d979c94af0e6aaadc7d70421ddb4ece7fc423d2d9abb5b28bea3df1639b1adfa",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_3/Meu_Pequeno_Pet_DOM_V1_3_Olhos.html",
+    "bytes": 281418,
+    "sha256": "c50c4473d154a2177712ee2fa21a6244538295997032e52775209cbef6eb2e66",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_4/Meu_Pequeno_Pet_DOM_V1_4_Boca.html",
+    "bytes": 298306,
+    "sha256": "0352e87b5333cb4b39a9aeabe3ff9c5e5ee5e9b991286ae446fc7e0db1226b7f",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_4/Meu_Pequeno_Pet_DOM_V1_4_Boca.zip",
+    "bytes": 150617,
+    "sha256": "15ef9960252f12324bf6c282d7082702443d16ca7f942680ebed9af4b3323415",
+    "verification": "CRC OK; 22 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_4_Boca.html"
+  },
+  {
+    "version": "DOM_V1_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_5/Meu_Pequeno_Pet_DOM_V1_5_Boca.html",
+    "bytes": 308727,
+    "sha256": "035803958f36ed091335b135d613936f1a7e5f3d689fc2ef6c653c3b007172b9",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_5",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_5/Meu_Pequeno_Pet_DOM_V1_5_Boca_Android.zip",
+    "bytes": 178247,
+    "sha256": "255c3ccc3e8cbf89cd700e941b6b0dc3a91d096ee6a557d26774937fa0c92ec9",
+    "verification": "CRC OK; 22 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_5_Boca.html"
+  },
+  {
+    "version": "DOM_V1_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_6/Meu_Pequeno_Pet_DOM_V1_6_Orelhas.html",
+    "bytes": 388988,
+    "sha256": "8da315473c6d28237310f1684caff3c9bc9c90660c2addcb9d28f99d0032110f",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_6/Meu_Pequeno_Pet_DOM_V1_6_Orelhas_Android.zip",
+    "bytes": 510036,
+    "sha256": "ab079800b94397800865ec8cb6aba99d2768bbca985c6a771cae3b6c174b1bfe",
+    "verification": "CRC OK; 79 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_6_Orelhas.html"
+  },
+  {
+    "version": "DOM_V1_7",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_7/Meu_Pequeno_Pet_DOM_V1_7_Focinhos.html",
+    "bytes": 470728,
+    "sha256": "6078860ce00e9d120f437ce3944e6d8db2740fcecb3aeae16ecb1f686961a68a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_7",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_7/Meu_Pequeno_Pet_DOM_V1_7_Focinhos_Android.zip",
+    "bytes": 550910,
+    "sha256": "f53f957d28a8d397f0a79aa72c42daa526e684d8f7815ed926e5aa704caa4ab8",
+    "verification": "CRC OK; 99 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_7_Focinhos.html"
+  },
+  {
+    "version": "DOM_V1_8",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_8/Meu_Pequeno_Pet_DOM_V1_8_Cabelos_V2.html",
+    "bytes": 675449,
+    "sha256": "9e5d50501af0bdbe31f6b450d8e241b17b2ebac269bf44fab5a359377aeb5f75",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_8",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_8/Meu_Pequeno_Pet_DOM_V1_8_Cabelos_V2_Android.zip",
+    "bytes": 770653,
+    "sha256": "18998a22b1e5678e00a75d58ad49302ea8e228d0e7d8465253008b93bf5588c0",
+    "verification": "CRC OK; 119 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_8_Cabelos_V2.html"
+  },
+  {
+    "version": "DOM_V1_9",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_9/Meu_Pequeno_Pet_DOM_V1_9_Pelos_Animais.html",
+    "bytes": 879857,
+    "sha256": "36c9328c4456f9509f116b55dff48918102aa0eb631580f0c2260446f3cdef9e",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V1_9",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V1_9/Meu_Pequeno_Pet_DOM_V1_9_Pelos_Animais_Android.zip",
+    "bytes": 965252,
+    "sha256": "b9bd8d23ce9e0b69a1a9244f3ccac5421678040b09b38eb7eb72f5ed3005f1fc",
+    "verification": "CRC OK; 140 entradas; index idêntico a Meu_Pequeno_Pet_DOM_V1_9_Pelos_Animais.html"
+  },
+  {
+    "version": "DOM_V2_0",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_0/Meu_Pequeno_Pet_DOM_V2_0_Android.zip",
+    "bytes": 294166,
+    "sha256": "e8d896f50ba3cafabd5d4893fa4746102c4b68f7ecb1ff302acfb14f131cecdb",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_0_Experimental.html"
+  },
+  {
+    "version": "DOM_V2_0",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_0/Meu_Pequeno_Pet_DOM_V2_0_Experimental.html",
+    "bytes": 1938677,
+    "sha256": "d1172ab3af8a1322da87e041b9a9177f9855b60c7b2e131bd86709444f58dfa8",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_1",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_1/Meu_Pequeno_Pet_DOM_V2_1_Android.zip",
+    "bytes": 294933,
+    "sha256": "3f7b1e91cc175ecaa408e6e6614ed527c9090079b974b3fc7c4d2792078c9cda",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_1_Zoom.html"
+  },
+  {
+    "version": "DOM_V2_1",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_1/Meu_Pequeno_Pet_DOM_V2_1_Zoom.html",
+    "bytes": 1940669,
+    "sha256": "357d77109fe2c9f4e2de1e5a74e727c29072a4f272e0b04742a56d8be58e9dd1",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_2",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_2/Meu_Pequeno_Pet_DOM_V2_2_Android.zip",
+    "bytes": 296053,
+    "sha256": "880710dcf25910be988b9f316a97e3f362d55237ec302b1c47166da7df2301cd",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_2_Experimental.html"
+  },
+  {
+    "version": "DOM_V2_2",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_2/Meu_Pequeno_Pet_DOM_V2_2_Experimental.html",
+    "bytes": 1943716,
+    "sha256": "4e2c469fcd5e93eeb69aca4af2f2a0cd31aece0be291279387b9ec4f24274f29",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_3/Meu_Pequeno_Pet_DOM_V2_3_Android(1).zip",
+    "bytes": 298761,
+    "sha256": "46f681e3d4ee4fa97fa4cbc4574058e6d5c3cb28854052dffe69e2eac11f3987",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_3_Animacoes.html"
+  },
+  {
+    "version": "DOM_V2_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_3/Meu_Pequeno_Pet_DOM_V2_3_Android.zip",
+    "bytes": 298761,
+    "sha256": "46f681e3d4ee4fa97fa4cbc4574058e6d5c3cb28854052dffe69e2eac11f3987",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_3_Animacoes.html"
+  },
+  {
+    "version": "DOM_V2_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_3/Meu_Pequeno_Pet_DOM_V2_3_Animacoes.html",
+    "bytes": 1952540,
+    "sha256": "5545d5af6bfed7ce7dd42299f5b21c84198c31c811be016c67b7eb24e2235826",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_3_CORRIGIDO",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_3_CORRIGIDO/Meu_Pequeno_Pet_DOM_V2_3_CORRIGIDO.zip",
+    "bytes": 300263,
+    "sha256": "77578cbcf65c9bcca236f52422985a7d10ffa85d65707bfb4790755e6a0d07b0",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_3_CORRIGIDO_index_EXTRAIDO.html"
+  },
+  {
+    "version": "DOM_V2_3_CORRIGIDO",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_3_CORRIGIDO/Meu_Pequeno_Pet_DOM_V2_3_CORRIGIDO_index_EXTRAIDO.html",
+    "bytes": 1952772,
+    "sha256": "8d9f19db48b51596aa85f6f1358f442337a15adfa9184d4c687eefb479757f8d",
+    "verification": "index.html extraído byte a byte do ZIP (não é entrega independente original)"
+  },
+  {
+    "version": "DOM_V2_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4/Meu_Pequeno_Pet_DOM_V2_4_Aceno.html",
+    "bytes": 1952881,
+    "sha256": "74433178c77c2e7b7116131dda39b9167ce8a68da26bc939bbd0bded890b8e49",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_4",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4/Meu_Pequeno_Pet_DOM_V2_4_Android.zip",
+    "bytes": 298919,
+    "sha256": "84cd436fe129d7a4823f2c92dc2c1b94de982a96059acf14a92320ea674b1fa5",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_4_Aceno.html"
+  },
+  {
+    "version": "DOM_V2_4_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_1/Meu_Pequeno_Pet_DOM_V2_4_1_Android.zip",
+    "bytes": 300126,
+    "sha256": "642c642979c8be6e01dd1dae656ca565e504d6cea2fefb811e6f69cfbccb284a",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_4_1_Android_index_EXTRAIDO.html"
+  },
+  {
+    "version": "DOM_V2_4_1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_1/Meu_Pequeno_Pet_DOM_V2_4_1_Android_index_EXTRAIDO.html",
+    "bytes": 1955856,
+    "sha256": "1eee2f012754faee41a96a8dd7ec9cc4e17f365a7e3984323df524e12a5eb26e",
+    "verification": "index.html extraído byte a byte do ZIP (não é entrega independente original)"
+  },
+  {
+    "version": "DOM_V2_4_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_2/Meu_Pequeno_Pet_DOM_V2_4_2_Android.zip",
+    "bytes": 300305,
+    "sha256": "d195c9e35c77c1cbae102f57d4279004286c6459c2297974bd8c03edf87242dd",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_4_2_Unificado.html"
+  },
+  {
+    "version": "DOM_V2_4_2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_2/Meu_Pequeno_Pet_DOM_V2_4_2_Unificado.html",
+    "bytes": 1956511,
+    "sha256": "8de7f0f8d0e6b93fc259d2fa46d3f27ee75dcbca8c4911f99dc74a536787fd2c",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_4_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_3/Meu_Pequeno_Pet_DOM_V2_4_3_Android.zip",
+    "bytes": 301379,
+    "sha256": "3b3f934e0e628b028d50b299570673b0597b8a5d8a667bfb9e703e86a8097d4d",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_4_3_Compacto.html"
+  },
+  {
+    "version": "DOM_V2_4_3",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_4_3/Meu_Pequeno_Pet_DOM_V2_4_3_Compacto.html",
+    "bytes": 1960586,
+    "sha256": "44c40c9600c11a6c6e3ceb847c2f853f6a8ddb05bbe497d7adfa20d573c1587c",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_4_4",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_4_4/Meu_Pequeno_Pet_DOM_V2_4_4_Android.zip",
+    "bytes": 297456,
+    "sha256": "6d5b623da8f8f33c2bc92b80cc25d9bba438f8b9d102ec2121f82212c6ba3bbf",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_4_4_Exportacao.html"
+  },
+  {
+    "version": "DOM_V2_4_4",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_4_4/Meu_Pequeno_Pet_DOM_V2_4_4_Exportacao.html",
+    "bytes": 1963370,
+    "sha256": "b2dfffe38b4f048e91cefc94ee1b252f1218f891ff29bb97c9d0dd1e5a7bca6a",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_5",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_5/Meu_Pequeno_Pet_DOM_V2_5_Android.zip",
+    "bytes": 298466,
+    "sha256": "0d4ab26542735e4fc0b460d98f8fe4fb6db5e3bc1a20d8b41b81b16225bd4da4",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_5_Animacoes.html"
+  },
+  {
+    "version": "DOM_V2_5",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_5/Meu_Pequeno_Pet_DOM_V2_5_Animacoes.html",
+    "bytes": 1966984,
+    "sha256": "4ffe279820acabbdd83694b9b0def700907e7a1e657af589e7345f980b2aa7a4",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_6/Meu_Pequeno_Pet_DOM_V2_6_Android.zip",
+    "bytes": 305647,
+    "sha256": "15e409de3079f7cacdcf41e678af9e5cef99361103c798fd4607d925eb79e6f9",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_6_Animacoes.html"
+  },
+  {
+    "version": "DOM_V2_6",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/DOM_V2_6/Meu_Pequeno_Pet_DOM_V2_6_Animacoes.html",
+    "bytes": 1974898,
+    "sha256": "fa862fdac4d647e9c463b8cd634df962b91624c46977e2d50268552b142a481f",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_6_1",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_6_1/Meu_Pequeno_Pet_DOM_V2_6_1_Android.zip",
+    "bytes": 305667,
+    "sha256": "5d0f9120b5ff40a5170f523b624f6097a01fe7f0c294c46be5c22bda91abc9cf",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_6_1_Animacoes.html"
+  },
+  {
+    "version": "DOM_V2_6_1",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_6_1/Meu_Pequeno_Pet_DOM_V2_6_1_Animacoes.html",
+    "bytes": 1974948,
+    "sha256": "e087dd737fd1a9ee8d4a8a12961e164e403e73cc28119be1c9a79d94e04edfc4",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_6_2",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_6_2/Meu_Pequeno_Pet_DOM_V2_6_2_Android.zip",
+    "bytes": 306391,
+    "sha256": "917eccb9678b1bdaa77d466a8f8f4edd7765d1be1232632a93b24a9717fbbca9",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_6_2_Lateral.html"
+  },
+  {
+    "version": "DOM_V2_6_2",
+    "status": "HOMOLOGADA — aprovação explícita registrada",
+    "path": "releases/DOM_V2_6_2/Meu_Pequeno_Pet_DOM_V2_6_2_Lateral.html",
+    "bytes": 1977643,
+    "sha256": "cdccf3a5bdb7b20050c606670c154f4bc1f24b0382adf29a5ee1eb6e496cdce6",
+    "verification": "HTML original"
+  },
+  {
+    "version": "DOM_V2_7",
+    "status": "CANDIDATA — aguardando aprovação",
+    "path": "candidatas/DOM_V2_7/Meu_Pequeno_Pet_DOM_V2_7_Android.zip",
+    "bytes": 303689,
+    "sha256": "a94f4d1d2ee6f12c96c27e613a4d12a882f15e652ddac732ec1660fa63e72465",
+    "verification": "CRC OK; 1 entradas; somente index.html na raiz; index idêntico a Meu_Pequeno_Pet_DOM_V2_7_Cuidados.html"
+  },
+  {
+    "version": "DOM_V2_7",
+    "status": "CANDIDATA — aguardando aprovação",
+    "path": "candidatas/DOM_V2_7/Meu_Pequeno_Pet_DOM_V2_7_Cuidados.html",
+    "bytes": 1984310,
+    "sha256": "93633ffd6d974b9aad1c8948bf6a0504b6f8031d0fb045cdfbc13a61fd4489a1",
+    "verification": "HTML original"
+  },
+  {
+    "version": "Laboratorio_V1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Laboratorio_V1/Meu_Pequeno_Pet_Laboratorio_V1.zip",
+    "bytes": 10221,
+    "sha256": "2ea0c46bbfeea4da90ec6e3956c2f6c3d924304575aa71b6cd5d38e38ce3ce23",
+    "verification": "CRC OK; 3 entradas; index idêntico a Meu_Pequeno_Pet_Laboratorio_V1_index_EXTRAIDO.html"
+  },
+  {
+    "version": "Laboratorio_V1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Laboratorio_V1/Meu_Pequeno_Pet_Laboratorio_V1_index_EXTRAIDO.html",
+    "bytes": 19926,
+    "sha256": "971263e9ba8d0a6c8b7bfd1551baaf89f3b41f2639ed4886c91cd99a346657b7",
+    "verification": "index.html extraído byte a byte do ZIP (não é entrega independente original)"
+  },
+  {
+    "version": "Laboratorio_V2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Laboratorio_V2/Meu_Pequeno_Pet_Laboratorio_V2.html",
+    "bytes": 904182,
+    "sha256": "747e4ca06462330f5ff11d12a63b8b1a873dd03de34b5bbef108efc90a7225ec",
+    "verification": "HTML original"
+  },
+  {
+    "version": "Laboratorio_V2",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Laboratorio_V2/Meu_Pequeno_Pet_Laboratorio_V2.zip",
+    "bytes": 1460161,
+    "sha256": "f3d704559c8ba3a25a44d6e3552b9ca034610c27b3f8259568b633db73d31a93",
+    "verification": "CRC OK; 98 entradas; index idêntico a Meu_Pequeno_Pet_Laboratorio_V2.html"
+  },
+  {
+    "version": "Olhos_V1",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Olhos_V1/Meu_Pequeno_Pet_Olhos_V1.zip",
+    "bytes": 236000,
+    "sha256": "505f82efb5a1263717c10f1d392a3d5cf46748a810de5b6e67e85f58e8cc270f",
+    "verification": "CRC OK; 20 entradas; sem HTML correspondente byte a byte nesta pasta"
+  },
+  {
+    "version": "Pernas_V2_Sprites",
+    "status": "HISTÓRICA — não equivale a nova homologação",
+    "path": "laboratorios/Pernas_V2_Sprites/Meu_Pequeno_Pet_Pernas_V2_Sprites.zip",
+    "bytes": 90392,
+    "sha256": "4e9c2bfb5b40da08d02bcf641044fe1377a5f2236d0e9297b4ac3cddff0c5a6d",
+    "verification": "CRC OK; 33 entradas"
+  }
+]
