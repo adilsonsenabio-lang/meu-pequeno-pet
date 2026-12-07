@@ -1,0 +1,26 @@
+# Histórico técnico — recuperação inicial do chat
+Registro retrospectivo das decisões e entregas relatadas na conversa; não constitui confirmação independente de integridade dos arquivos. Binários antigos ainda pendentes de recuperação e arquivamento.
+
+| Versão | Evolução | Homologação registrada |
+|---|---|---|
+| V1.18.4 | Chapéus, encaixe proporcional, aberturas para chifres, franja adaptativa volumosa | Aprovada |
+| V1.19 | 17 categorias, paletas corporais, DOM + EPI | Aprovada |
+| V2.0 | Canvas 288×288, unidade de pixel e proporções preservadas | Base evoluída |
+| V2.1 | Zoom facial considera chapéus e chifres nos seis quadros | Aprovada |
+| V2.2 | Cache e limites internos de peças, proteção do chão | Aprovada |
+| V2.3 | Motor modular, idle vivo, aceno e dança | Base evoluída |
+| V2.4–2.4.2 | Aceno expressivo, pulso independente, correção visual; base do proprietário com zoom 60% e exportação 576 px; início automático | Base evoluída |
+| V2.4.3–2.4.4 | Editor compacto, telas 320×568, exportação idle independente da ação | V2.4.4 aprovada |
+| V2.5 | Caminhada frontal e salto/pouso | Aprovada |
+| V2.6–2.6.1 | Corrida, cauda e asas sincronizadas; orientação 3/4 experimental | Corrida V2.6.1 aprovada |
+| V2.6.2 | Caminhada direcional 3/4 com profundidade e passadas refinadas | Aprovada |
+| V2.7 | Comer e beber, objetos provisórios | Aguardando homologação |
+
+## Decisões do proprietário
+- Não integrar o 2.0 ao original; criar jogo separado reaproveitando tudo que for aplicável.
+- Preservar as 17 categorias e sprites aprovadas; não redesenhar mãos para corrigir orientação. Três dedos.
+- Chapéus não encolhem por causa do cabelo; franja adaptativa acompanha aba, cabelo original retorna ao remover. Chifres saem por aberturas; coroa/tiara mantêm volume.
+- Priorizar animações expressivas: mão protagonista no aceno, duas oscilações; asas e cauda discretas. Na corrida, asas e cauda acompanham ritmo das passadas.
+- Preservar a escala de 60% e exportações maiores da versão corrigida pelo proprietário.
+- Ações selecionadas começam imediatamente; editor compacto; exportar idle sempre igual para o mesmo pet, sem interromper a prévia.
+- Cada aprovação futura exige arquivamento do ZIP real, relatório, resumo técnico e contexto no GitHub.
