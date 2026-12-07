@@ -9,3 +9,6 @@ DOM V2.8 — dormir, despertar e banho, produzida e testada em Chromium. Aguarda
 Avaliar V2.8.1 e revisar artisticamente as mãos: formato/estilo e largura dos dedos incomodam o proprietário; resolver antes da versão comercial. As duas referências enviadas são opções de postura de sono (sentado com cabeça inclinada e pernas à frente, ou deitado de lado), não referências para mãos. Não exigem duas animações obrigatórias; priorizar a opção sentada para avaliação, sem alterar o idle. Manter as artes aprovadas até validação da nova mão. Antes de avançar para expressões emocionais, obter homologação e arquivar os arquivos originais conforme AGENTS.md. Testes Android físico e necessidades pendentes.
 ## Direção
 Jogo independente; original intacto. Reaproveitar sistemas, cenários, objetos, áudio, álbum, UI, controle parental, minijogos e demais conteúdos aplicáveis mediante inventário. Acervo: [CATALOGO.md](CATALOGO.md).
+
+## Estudo artístico ativo
+[Laboratório de anatomia das mãos V1](candidatas/LAB_ANATOMIA_MAOS_V1/RELATORIO.md): três famílias candidatas com quatro poses cada, originais mantidos. Avaliação do proprietário pendente. ZIP/HTML locais com hashes registrados; ainda não arquivados. Não avançar para versão comercial sem resolver mãos, sono e banho.
