@@ -1,0 +1,70 @@
+{
+  "id": "PAL-PET-V1.0.0",
+  "status": "CANDIDATA / não padrão",
+  "common": {
+    "contorno": [
+      "24152F"
+    ],
+    "cabelo": [
+      "753A3D",
+      "C46A46",
+      "ECA169",
+      "FFE0B6"
+    ],
+    "asas": [
+      "73649B",
+      "C9B8CE",
+      "FFF2E4"
+    ],
+    "rosto": [
+      "612B50",
+      "B84F83",
+      "E78A9E",
+      "F6B6BC"
+    ]
+  },
+  "skin": {
+    "padrao": [
+      "A52C69",
+      "D94B88",
+      "F16BAB",
+      "F8A6CD"
+    ],
+    "claro": [
+      "77839E",
+      "A6B3CC",
+      "D3DCE9",
+      "E7ECF3"
+    ],
+    "escuro": [
+      "493247",
+      "624359",
+      "79566C",
+      "A77F94"
+    ]
+  },
+  "cloth": [
+    "AC366D",
+    "E6649D",
+    "F6B6BC",
+    "FFF2E4"
+  ],
+  "scene": [
+    "50B5E9",
+    "8BD9F2",
+    "B5E8F1",
+    "FFF2E4",
+    "5CAAB8",
+    "76C4C6",
+    "8DD4CF",
+    "A5D985",
+    "8EC875",
+    "6CAB72",
+    "318F83",
+    "21645C",
+    "8A5140",
+    "E78A9E",
+    "F8D66D",
+    "AC517D"
+  ]
+}
