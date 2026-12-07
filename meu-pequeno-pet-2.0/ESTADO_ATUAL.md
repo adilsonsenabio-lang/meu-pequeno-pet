@@ -18,3 +18,6 @@ Jogo independente; original intacto. Reaproveitar sistemas, cenários, objetos, 
 
 ## Encerramento do laboratório — direção aprovada
 Proprietário rejeitou redução cromática drástica (PAL-PET V1.0.0), prefere A com brilho sutilmente reduzido. Prancha conceitual aprovada; pediu apenas aproximar cor do braço à do tronco. [V2.8.3 — harmonia final](candidatas/DOM_V2_8_3/RELATORIO.md): candidata funcional entregue, três famílias de braços harmonizadas, 117 pares de renderizações e cinco exportações idle validados. Binários locais pendentes de transferência. Após homologação explícita e arquivo verificado, congelar laboratório e iniciar o jogo independente, inventariar recursos do original e produzir sprites/conteúdo. Não prolongar experimentos de paleta. V2.7 segue última release arquivada.
+
+## Candidata final atual — V2.8.4
+[Banho livre](candidatas/DOM_V2_8_4/RELATORIO.md): substitui a banheira por chuva, lavagem alternada, espuma, enxágue e reação alegre; preserva a harmonia A.1.0 e demais ações. 128 quadros sem recorte, 42 regressões idênticas, cinco exportações idle iguais. Candidata em avaliação; arquivos locais pendentes de arquivamento. Após aprovação, homologar conforme AGENTS.md e iniciar construção do jogo separado.
