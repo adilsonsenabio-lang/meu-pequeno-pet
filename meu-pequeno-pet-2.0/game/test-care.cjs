@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict'), C=require('./care-core.js');let count=0;const test=(n,f)=>{f();count++;console.log('PASS',n)};const t=1000000;const born=()=>C.hatch(C.create(t),'Pet',t);
+test('eight needs & valid initial',()=>{assert.equal(C.NEEDS.length,8);assert(C.valid(C.create(t)))});
+test('hatch once',()=>{let s=born();assert.equal(s.phase,'baby');assert.equal(C.hatch(s,'other',t),s)});
+test('all care types and side effects',()=>{for(const [k,v] of Object.entries(C.CARE)){let s=born(),r=C.apply(s,k,t+4000);assert(r.changed,k);assert.equal(r.save.needs[v.need],Math.min(100,80+v.gain));for(const [n,d] of Object.entries(v.side||{}))assert.equal(r.save.needs[n],80+d);assert(C.valid(r.save));}});
+test('cooldown / duplicate care',()=>{const s=C.apply(born(),'bath',t+4000).save;assert.equal(C.apply(s,'bath',t+4001).changed,false);assert.equal(s.actionCount,1)});
+test('food and water excess reduce health',()=>{for(const k of ['food','water']){let s=born();s.needs[k]=95;assert(C.apply(s,k,t+4000).save.needs.health<80)}});
+test('low energy prevents play',()=>{let s=born();s.needs.energy=29;assert.equal(C.apply(s,'play',t+4000).reason,'low-energy')});
+test('sleep recovery and blocked care',()=>{let s=C.sleep(born(),true,t);assert.equal(C.can(s,'food',t+4000),'unavailable');assert(C.advance(s,1000,t+1000).needs.energy>80);assert.equal(C.sleep(s,false,t+2000).sleeping,false)});
+test('no offline time advance',()=>{let s=born();assert.equal(C.advance(s,3600000,t+3600000),s);assert.equal(C.advance(s,-1,t),s)});
+test('need floors and health decay',()=>{let s=born();s.needs.food=20;s.needs.health=0;let r=C.advance(s,1000,t+1000);assert.equal(r.needs.food,20);assert.equal(r.needs.health,0)});
+test('evolution active time',()=>{let s=born();s.activeMs=299999;s=C.advance(s,1,t+1);assert.equal(s.phase,'young');s.activeMs=s.youngAtActiveMs+599999;s=C.advance(s,1,t+2);assert.equal(s.phase,'adult')});
+test('v1 migration with preserved name, needs, skin, sleep',()=>{let s={version:1,born:true,name:'Amigo',skin:3,sleeping:true,needs:{food:10,water:20,clean:30,energy:40,affection:50,fun:60}};let m=C.migrate(s,t);assert(C.valid(m));assert.equal(m.needs.food,10);assert.equal(m.legacySkin,3);assert.equal(m.sleeping,true)});
+test('JSON reload and invalid save rejection',()=>{let s=born();assert.deepEqual(C.migrate(JSON.parse(JSON.stringify(s))),s);assert.throws(()=>C.migrate({version:2}));assert.throws(()=>C.migrate({version:1,skin:0}))});
+test('separate key',()=>assert.equal(C.KEY,'ninobit.meu-pequeno-pet-2.0.save.v1'));console.log(count+'/'+count+' PASS');

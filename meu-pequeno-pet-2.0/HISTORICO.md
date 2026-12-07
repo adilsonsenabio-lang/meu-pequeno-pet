@@ -36,3 +36,6 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 
 ## Início de produção — 07/12/2026
 - Candidata 0.1.0 de código: shell de jogo, motor DOM V2.8.4, nascimento, cuidados iniciais e chave de save própria. Validação estática PASS, teste de navegador bloqueado. Não é nova versão de laboratório nem homologação.
+
+## Produção V0.2.0 — 07/12/2026
+- M1–M3: criador 17 categorias e configuração persistente; regras de oito cuidados adaptadas do original, evolução de estado e migração. 13/13 testes Node PASS. Browser bloqueado; aceite e arte final pendentes. Sem alteração à DOM congelada ou main.

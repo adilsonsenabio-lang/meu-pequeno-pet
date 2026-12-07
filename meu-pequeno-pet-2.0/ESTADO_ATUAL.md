@@ -11,3 +11,6 @@ Commit de arquivamento b38b1e92872dfa42602d69795952fe0792264f2a. ZIP e HTML recu
 
 ## Produção — candidata 0.1.0
 Primeira integração de código em [game/](game/README_CANDIDATA.md): motor V2.8.4 preservado, interface de nascimento e seis cuidados ligados ao motor, armazenamento isolado. JS e scripts inline verificados por Node; CRC do pacote de desenvolvimento PASS. Execução Chromium bloqueada por política administrativa (file:// e localhost); não homologar candidata nem afirmar QA funcional. Próxima etapa: QA funcional, integração do criador completo e reaproveitamento dos recursos originais. Sem APK ou publicação.
+
+## Candidata V0.2.0 — M1–M3
+Implementação candidata: motor preservado, criador de 17 categorias, persistência de aparência e migração de save, oito necessidades e cuidados, regras de evolução por tempo ativo. Node 13/13 PASS; origem SHA-256 e CRC PASS; Chromium bloqueado (ERR_BLOCKED_BY_ADMINISTRATOR), Android físico e QA visual pendentes. UI provisória; banheiro e saúde com feedback provisório. Não declarar M1–M3 homologadas. ZIP local SHA-256 46110696981dd023eb6b669775f018fcf7b6468f4dd59e1d118803fc428fbf8b (não arquivado como release aprovada). Ver game/README_CANDIDATA.md. Não avançar M4 antes da validação.
