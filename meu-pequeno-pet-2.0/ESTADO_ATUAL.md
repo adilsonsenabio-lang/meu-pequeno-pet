@@ -12,3 +12,6 @@ Jogo independente; original intacto. Reaproveitar sistemas, cenários, objetos, 
 
 ## Estudo artístico e candidata atual
 [Anatomia das mãos V1](candidatas/LAB_ANATOMIA_MAOS_V1/RELATORIO.md): aprovação provisória das novas mãos, binários pendentes de transferência. [DOM V2.8.2](candidatas/DOM_V2_8_2/RELATORIO.md): candidata funcional, mãos novas como padrão, cuidados refinados. Binários locais ainda não arquivados. Última release homologada continua V2.7.
+
+## Piloto cromático em avaliação
+[PAL-PET V1.0.0](candidatas/PAL_PET_V1_0_0/RELATORIO.md): comparação A/B por material com 3 pets, 6 poses, 16/16/18 cores por pet e 30/30/32 por cena enxuta. Não é padrão nem alteração do DOM. Fundo enxuto apresentou faixas; avaliar pet no fundo original antes de decidir. HTML/ZIP locais e hashes registrados, binários ainda não arquivados. V2.8.2 permanece pendente de homologação.
