@@ -26,3 +26,7 @@ Registro retrospectivo das decisões e entregas relatadas na conversa; não cons
 - Preservar a escala de 60% e exportações maiores da versão corrigida pelo proprietário.
 - Ações selecionadas começam imediatamente; editor compacto; exportar idle sempre igual para o mesmo pet, sem interromper a prévia.
 - Cada aprovação futura exige arquivamento do ZIP real, relatório, resumo técnico e contexto no GitHub.
+
+## Encerramento do laboratório — 07/12/2026
+- V2.8.1–2.8.4: refinamentos de sono/banho, mãos provisórias, paleta A suavizada, braços harmonizados, retirada da banheira.
+- V2.8.5: banho mágico com nuvem companheira e oito sprites, aprovada explicitamente; ZIP/HTML originais arquivados. Base congelada. Fase seguinte: jogo independente.

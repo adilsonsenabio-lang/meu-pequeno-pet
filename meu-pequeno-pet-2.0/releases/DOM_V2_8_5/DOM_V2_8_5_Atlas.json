@@ -1,0 +1,143 @@
+{
+  "cell": [
+    64,
+    64
+  ],
+  "sheet": [
+    256,
+    128
+  ],
+  "sprites": {
+    "cloud_hello": {
+      "cell": 0,
+      "rect": [
+        6,
+        3,
+        52,
+        38
+      ],
+      "pivot": [
+        26,
+        19
+      ]
+    },
+    "cloud_ready": {
+      "cell": 1,
+      "rect": [
+        70,
+        3,
+        52,
+        40
+      ],
+      "pivot": [
+        26,
+        20
+      ]
+    },
+    "cloud_rain": {
+      "cell": 2,
+      "rect": [
+        134,
+        3,
+        52,
+        49
+      ],
+      "pivot": [
+        26,
+        24
+      ]
+    },
+    "cloud_happy": {
+      "cell": 3,
+      "rect": [
+        198,
+        3,
+        52,
+        41
+      ],
+      "pivot": [
+        26,
+        20
+      ]
+    },
+    "foam": {
+      "cell": 4,
+      "rect": [
+        10,
+        79,
+        44,
+        33
+      ],
+      "pivot": [
+        22,
+        16
+      ]
+    },
+    "bubble": {
+      "cell": 5,
+      "rect": [
+        81,
+        81,
+        30,
+        30
+      ],
+      "pivot": [
+        15,
+        15
+      ]
+    },
+    "drop": {
+      "cell": 6,
+      "rect": [
+        147,
+        78,
+        26,
+        35
+      ],
+      "pivot": [
+        13,
+        17
+      ]
+    },
+    "splash": {
+      "cell": 7,
+      "rect": [
+        202,
+        79,
+        44,
+        33
+      ],
+      "pivot": [
+        22,
+        16
+      ]
+    }
+  },
+  "palette": [
+    "#113486",
+    "#1D2574",
+    "#231A66",
+    "#311D65",
+    "#371C63",
+    "#452761",
+    "#64C9FC",
+    "#675F90",
+    "#6AADEE",
+    "#79DAFC",
+    "#89C0F5",
+    "#97C1F7",
+    "#AEB8E5",
+    "#B0C8EE",
+    "#C2DDFB",
+    "#D3E0FB",
+    "#D7E3FB",
+    "#D8E7FC",
+    "#DDE6FB",
+    "#E1EAFC",
+    "#E2E9FA",
+    "#EDE8B7",
+    "#F2F6FC",
+    "#FDFCFD"
+  ],
+  "source": "Arte gerada para V2.8.5, alpha binário, nearest, paleta compartilhada."
+}

@@ -1,0 +1,105 @@
+{
+  "base_sha256": "ef4e83e82be9543d769787ad929a6fc55a3d6fef9f29960b25c3d04aef9e4628",
+  "regression": {
+    "total": 78,
+    "identical": 78,
+    "failures": []
+  },
+  "bath": {
+    "tested": 128,
+    "pass": 128,
+    "failures": []
+  },
+  "exports": [
+    {
+      "mode": "legacy",
+      "t": 0,
+      "hash": "5a42e59cfef3a683fffcb28245f7e0e3d60ff0971c976f065a9d36b433228f1f",
+      "dimensions": [
+        3456,
+        576
+      ],
+      "state_equal": true
+    },
+    {
+      "mode": "bath",
+      "t": 600,
+      "hash": "5a42e59cfef3a683fffcb28245f7e0e3d60ff0971c976f065a9d36b433228f1f",
+      "dimensions": [
+        3456,
+        576
+      ],
+      "state_equal": true
+    },
+    {
+      "mode": "bath",
+      "t": 2000,
+      "hash": "5a42e59cfef3a683fffcb28245f7e0e3d60ff0971c976f065a9d36b433228f1f",
+      "dimensions": [
+        3456,
+        576
+      ],
+      "state_equal": true
+    },
+    {
+      "mode": "bath",
+      "t": 3750,
+      "hash": "5a42e59cfef3a683fffcb28245f7e0e3d60ff0971c976f065a9d36b433228f1f",
+      "dimensions": [
+        3456,
+        576
+      ],
+      "state_equal": true
+    },
+    {
+      "mode": "sleep",
+      "t": 1200,
+      "hash": "5a42e59cfef3a683fffcb28245f7e0e3d60ff0971c976f065a9d36b433228f1f",
+      "dimensions": [
+        3456,
+        576
+      ],
+      "state_equal": true
+    }
+  ],
+  "exports_identical": true,
+  "auto_start": true,
+  "return_idle": true,
+  "tabs": [
+    "Cabelo",
+    "Focinho",
+    "Orelhas",
+    "Boca",
+    "Olhos",
+    "Cabeça",
+    "Tronco",
+    "Marcas",
+    "Braços",
+    "Pernas",
+    "Caudas",
+    "Asas",
+    "Acessórios",
+    "Roupas",
+    "Calçados",
+    "Chapéus",
+    "Cores do pet"
+  ],
+  "errors": [],
+  "external_requests": [],
+  "files": {
+    "Meu_Pequeno_Pet_DOM_V2_8_5_Banho_Magico.html": {
+      "bytes": 2147105,
+      "sha256": "f9b48522f302fb07781429d9cf3393c1b64834478aadb62a3d9dce56dfd19703"
+    },
+    "Meu_Pequeno_Pet_DOM_V2_8_5_Android.zip": {
+      "bytes": 346348,
+      "sha256": "6fe323f11cfea853dcb3877d1881f13b1985aa94a9229afad1ad8bd19f8621dc"
+    },
+    "DOM_V2_8_5_Atlas_Banho.png": {
+      "bytes": 3416,
+      "sha256": "a0f2df40612200f632f86e1a101ab302f780fe170f99decdd34ed02345cda694"
+    }
+  },
+  "environment": "Chromium mobile emulation, not Android physical",
+  "notes": "8 separate sprites; no new anatomy; 16 poses and 48 effects beats, 4.8s"
+}

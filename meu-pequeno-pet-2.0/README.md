@@ -11,4 +11,4 @@ Cada aprovação deve gerar uma pasta em releases/DOM_Vx_y_z/ contendo o ZIP de 
 
 Para retomar em outro chat: "Acesse adilsonsenabio-lang/meu-pequeno-pet, branch meu-pequeno-pet-2.0, pasta meu-pequeno-pet-2.0. Leia AGENTS.md e ESTADO_ATUAL.md, confira a última homologação e continue a partir dela."
 
-Última homologação: [DOM V2.7](releases/DOM_V2_7/RELATORIO.md).
+Última homologação e base congelada: [DOM V2.8.5](releases/DOM_V2_8_5/RELATORIO.md). Laboratório encerrado. [Inventário inicial M0](game/INVENTARIO_ORIGINAL.md).
