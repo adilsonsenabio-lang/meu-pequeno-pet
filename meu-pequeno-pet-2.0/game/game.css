@@ -28,3 +28,5 @@ html,body{height:auto!important;min-height:100%;overflow:auto!important;backgrou
 /* Integer multiples of the authored sprite grid. */
 #game-actions .pixel-icon{width:48px;height:48px}#game-actions button{min-height:76px}#game-needs label{grid-template-columns:24px 1fr}#game-needs .need-icon{width:24px;height:24px}#game-needs span{grid-column:1/-1;grid-row:2}#game-needs output{grid-column:2;grid-row:1}#game-needs progress{grid-row:3}
 @media(max-height:780px){#game-actions .pixel-icon{width:24px;height:24px}#game-actions button{min-height:52px}}@media(max-height:620px){#game-actions button{min-height:48px}}
+/* V0.2.2 — canvas buffer independent of pet size and world position. */
+#game-world .stage canvas#modified{left:var(--pet-x,50%);top:var(--pet-ground,93.5666667%);width:var(--pet-buffer-size,180%);height:var(--pet-buffer-size,180%);max-width:none;max-height:none;transform:translate(-50%,var(--pet-anchor-y,-66.2037037%));transform-origin:0 0;object-fit:contain;image-rendering:pixelated;pointer-events:none}

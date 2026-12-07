@@ -1,3 +1,19 @@
+# Meu Pequeno Pet 2.0 — candidata V0.2.2 (encaixes M2)
+
+## Correções solicitadas após OWNER_TEST V0.2.1 (12/14)
+- Orelhas normais: âncora lateral no crânio, abaixo do cabelo, com oclusão natural; sem modificar os sprites.
+- Chifres: âncora anterior preservada, seção exposta desenhada depois do cabelo e antes do chapéu, raiz protegida pelo crânio; preserva o algoritmo original de aberturas do chapéu.
+- Topete de ave: elevação automática em pixels inteiros com otimização de contato/cobertura da coroa, sem substituir a arte. Ajuste manual continua disponível.
+- Alterações isoladas em head-fit.js; HTML base permanece byte a byte preservado quando removidos os includes da produção.
+
+## Área de renderização
+- Canvas de prévia 432×432 (2,25× a área anterior), mesma escala por pixel, mesma linha de chão e posição horizontal inicial. Exportações canônicas 576×576 e 3456×576 preservadas. API de âncora no cenário independente do tamanho do buffer; não desloca automaticamente o pet. O cenário continua delimitando o que é visível, e os limites anatômicos internos homologados permanecem. Não é promessa de dimensões infinitas nem de locomocão implementada.
+
+## Validação
+- Node 27/27 regressões anteriores PASS; teste adicional da geometria real indexada (não navegador) verificou 540 montagens de orelhas laterais com contato e área exposta, 540 âncoras de chifres idênticas, 90 topetes com cobertura da faixa central da coroa, 223/223 pixels de chifres em sobreposição ao cabelo frontal em combinação representativa. A cobertura central do topete já era completa na métrica anterior; a elevação foi confirmada nas amostras crown, não melhoria visual medida. Teste adicional de buffer/escala/âncora e dimensões de exportação PASS em Node com DOM simulado. Não equivale à validação visual de todas as combinações nem de chapéus no navegador.
+- Interface geral ainda não reformulada nesta entrega focada nos encaixes. M2 não homologada; M4 bloqueada. OWNER_TEST: testar os três encaixes, inclusive sem cabelo, com cabelo longo e com chapéu; comparar topete antes/depois nos seis quadros e em tamanhos diferentes; verificar aparência após reload. Android físico pendente.
+
+## Registro anterior (V0.2.1)
 # Meu Pequeno Pet 2.0 — candidata V0.2.1 (acabamento M1–M3)
 Base DOM V2.8.4, SHA-256 do HTML ef4e83e82be9543d769787ad929a6fc55a3d6fef9f29960b25c3d04aef9e4628. Derivação exclusivamente por inclusão de game.css, care-core.js, ui-art.js, care-fx.js e game.js; arte e scripts inline originais preservados. Não é APK; abra index.html em navegador/servidor local autorizado. Não consulta salvamento do original.
 
