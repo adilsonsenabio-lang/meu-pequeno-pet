@@ -1,0 +1,67 @@
+[
+  {
+    "path": "album-guide-beta19.css",
+    "size": 1430,
+    "sha256": "fd4d059429b51766210fb6eb3915bbbf23a1fa87977622a4415293fceb6f6a6a"
+  },
+  {
+    "path": "album-v73.js",
+    "size": 37664,
+    "sha256": "f18c6ce327d2d26b9035dd95006a61b5c0e83b0dfd97f7241dcb50c915c98831"
+  },
+  {
+    "path": "album-v87.css",
+    "size": 1651,
+    "sha256": "c847c9f2bf74f0f5fd39a75a09d880d94b69bff21c1c2fd1d5b10baf8390004f"
+  },
+  {
+    "path": "album-v87.js",
+    "size": 1065,
+    "sha256": "58b1b7f19e104289fed143cbcc5323b177dbab1a7b8428643b19a3a2e162b1aa"
+  },
+  {
+    "path": "app.js",
+    "size": 153833,
+    "sha256": "d6b9fb44005580e2b1b4bfb0a7ff04ec783a65db9477d68d71eb7a1eda36e6a4"
+  },
+  {
+    "path": "index.html",
+    "size": 214452,
+    "sha256": "1a6944ae9597c6476f1abc4a20b4f27f78ea7762eee00d4b612b964de1a68392"
+  },
+  {
+    "path": "interactions.js",
+    "size": 690,
+    "sha256": "0e22e8dd5b53e4c27a6df18c69cbd41d2509eefda703e2319f16637960b4644b"
+  },
+  {
+    "path": "native-storage.js",
+    "size": 1810,
+    "sha256": "fffccb2f17b006864b3075eb50fff00c19286df23515d879a5dc2a7fc7d401bd"
+  },
+  {
+    "path": "pet-frame-engine.js",
+    "size": 2814,
+    "sha256": "f952293c3b8bd939acb503fecec36dcd1262cec65aab8cf00784c33df2f6fa1a"
+  },
+  {
+    "path": "pet-frames.js",
+    "size": 4098,
+    "sha256": "3f383614ffe277e525ebb9661fce1e7559e15c26402ad6dc33ffd78405c28642"
+  },
+  {
+    "path": "pixel-motion.css",
+    "size": 19059,
+    "sha256": "2c0c301329ea8cd988e7506da74df4c6448a8817682e1af36e5ca7a04765d1e8"
+  },
+  {
+    "path": "pixel-pet.js",
+    "size": 48057,
+    "sha256": "03d30fed7e1a0ecdf20553e8381da63d85b82d36ce56743ce680e3b8f6c4e2bc"
+  },
+  {
+    "path": "storage.js",
+    "size": 1785,
+    "sha256": "b79f467fdf272738ba7aba7eefb3639b8a3229d55634a9a6ce42778803440085"
+  }
+]
